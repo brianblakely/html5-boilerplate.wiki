@@ -28,6 +28,8 @@ Versions 8 and 9 of Internet Explorer contain multiple rendering engines, this m
 
 The meta tag simply tells the IE rending engine that; firstly, it should be using the latest, or edge, version of the IE rending enviroment, and that secondly, if already installed, it should use the Chrome frame’s rending engine. This just ensures that anyone browsing your site in IE is treated to the best possible user experience that their browser can offer.
 
+This line breaks validation. The Chromeframe part won't work inside a conditional comment. You can avoid this by using the apache/nginx/IIS/lighthttpd configuration to send these as headers instead. But if you're really concerned about validation you might want to also read [[Validating: X-UA-Compatible |http://groups.google.com/group/html5boilerplate/browse_thread/thread/6d1b6b152aca8ed2#]]
+
 ### Mobile Viewport – Creating a mobile version
 
 The next key line that’s worth looking at is the Viewport meta tag:
