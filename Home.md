@@ -1,5 +1,7 @@
 # HTML5 Boilerplate Documentation *(beta)*
 
+## [Get Started!]
+
 * [[the markup]] - a walk through the techniques in the markup
 * [[the style]] - a walk through the techniques in the stylesheets
 * [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it's used for and why
