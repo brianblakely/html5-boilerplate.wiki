@@ -34,7 +34,7 @@ This line breaks validation. The Chromeframe part won't work inside a conditiona
 
 The next key line that’s worth looking at is the Viewport meta tag:
 
-    <meta name="viewport" content="width=device-width; initial-scale=1.0; maximum-scale=1.0;">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 As the comments above it (see the commented and online versions of the boilerplate) explain there are a few different options that you can use with this meta tag, if you’re interested you can find out more at j.mp/mobileviewport (the Apple developer docs).
 
