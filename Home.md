@@ -1,6 +1,6 @@
 # HTML5 Boilerplate Documentation *(beta)*
 
-## [Get Started!]
+## [[Get Started!]]
 
 * [[the markup]] - a walk through the techniques in the markup
 * [[the style]] - a walk through the techniques in the stylesheets
