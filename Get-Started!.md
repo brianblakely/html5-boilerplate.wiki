@@ -9,7 +9,7 @@ After you have downloaded the boilerplate zip file by clicking the funky Downloa
 * On production environment, you should remove the link to the profiling script. If you are comfortable using the command line, consider giving the [[Build Script]] a try to make it easier.  
 * Edit the Google Analytics snippet at the bottom with the analytics ID for your project.  
 * If you are creating only static pages, then duplicate index.html as many times as you want (after you have adjusted it to your satisfaction), and then add your markup for each page. 
-* If you are wondering about the ?v=2 stuff, read this post on [[Cache Busting]]
+* If you are wondering about the ?v=2 stuff, read [[Version Control with Cachebusting]]
 
 ### CSS
 * Put all the styles you need in your project within the style.css file, right after the comment line that begins with 'Primary Styles'. 
