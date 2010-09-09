@@ -2,7 +2,7 @@
 
 * combines and minifies javascript (via yui compressor)
 * combines and minifies css
-* optimizing jpgs (with jpgtran) and pngs (with optipng)
+* optimizing jpgs and pngs (with jpegtran & optipng)
 * removes development only code
 * basic to agressive html minification (via htmlcompressor)
 
