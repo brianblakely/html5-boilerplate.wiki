@@ -6,6 +6,10 @@
 * removes development only code
 * (basic to agressive) html minification
 
+All this stuff is currently going on in the `build` branch:
+[[http://github.com/paulirish/html5-boilerplate/commits/build]]
+
+All conversation about it is going on in issue #16: [[http://github.com/paulirish/html5-boilerplate/issues/#issue/16]]
 
 ## How to Use
 
