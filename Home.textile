@@ -4,3 +4,4 @@ Pages:
 * [[experimental]] - experimental boilerplate stuff you can try out
 * [[scriptloading]] - integrating html5 boilerplate with a script loader
 * [[960gs]] - integrating html5boilerplate with 960.gs
+* [[build script]] - intro and how to use the build script
