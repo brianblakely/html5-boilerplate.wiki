@@ -1,3 +1,14 @@
+## What it does 
+
+* combines and minifies javascript
+* combines and minifies css
+* optimizing jpgs (with jpgtran) and pngs (with optipng)
+* removes development only code
+* (basic to agressive) html minification
+
+
+## How to Use
+
 navigate into the build folder:
 
     cd build
@@ -9,7 +20,24 @@ build your site:
 
 there are a few different build options:
 
-    ant build # minor html optimizations (extra quotes removed). inline script/style minified 
-    ant buildkit # all html whitespace retained. inline script/style minified 
-    ant minify # above optimizations plus full html minification
-    ant text # same as build but without image (png/jpg) optimizing
+    ant build     # minor html optimizations (extra quotes removed). inline script/style minified 
+    ant buildkit  # all html whitespace retained. inline script/style minified 
+    ant minify    # above optimizations plus full html minification
+    ant text      # same as build but without image (png/jpg) optimizing
+
+your build will be added to the `publish/` folder.
+
+## Platforms
+
+It should work fine on windows, mac and linux. Being cross-platform is a goal
+
+## Future
+
+* allow more flexible inclusion of js and css  (right now css is hardcoded to only style.css)
+* more flexible html files inclusion
+* user configuration
+
+
+## Ports
+
+It has been roughly ported to Rake:  http://github.com/avdgaag/html5-boilerplate/commits/rake
