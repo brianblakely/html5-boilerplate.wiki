@@ -4,7 +4,9 @@
 * combines and minifies css
 * optimizing jpgs (with jpgtran) and pngs (with optipng)
 * removes development only code
-* (basic to agressive) html minification
+* basic to agressive html minification (via htmlcompressor)
+
+### Check it out
 
 All this stuff is currently going on in the `build` branch:
 [[http://github.com/paulirish/html5-boilerplate/commits/build]]
