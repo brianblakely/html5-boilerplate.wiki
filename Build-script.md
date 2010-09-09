@@ -50,4 +50,4 @@ On linux/mac the image tasks assume you have jpegtran (part of the libjpeg-progs
 
 ## Ports
 
-It has been roughly ported to Rake:  http://github.com/avdgaag/html5-boilerplate/commits/rake
+It has been roughly ported to Rake:  [[http://github.com/avdgaag/html5-boilerplate/commits/rake]]
