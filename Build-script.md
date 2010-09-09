@@ -1,6 +1,6 @@
 ## What it does 
 
-* combines and minifies javascript
+* combines and minifies javascript (via yui compressor)
 * combines and minifies css
 * optimizing jpgs (with jpgtran) and pngs (with optipng)
 * removes development only code
