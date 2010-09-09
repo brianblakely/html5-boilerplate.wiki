@@ -31,6 +31,10 @@ your build will be added to the `publish/` folder.
 
 It should work fine on windows, mac and linux. Being cross-platform is a goal
 
+### Dependencies
+
+On linux/mac the image tasks assume you have jpegtran (part of the libjpeg-progs package [[http://www.ijg.org/ ]]) and optipng ([[http://optipng.sourceforge.net/]]) installed and on your path. The binaries are included for windows users. 
+
 ## Future
 
 * allow more flexible inclusion of js and css  (right now css is hardcoded to only style.css)
