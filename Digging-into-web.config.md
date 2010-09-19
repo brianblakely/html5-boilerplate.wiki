@@ -106,7 +106,7 @@ Required for SVG Webfonts on iPad
 Remove default IIS mime type for .eot which is application/octet-stream. Add the proper MIME types.
 
 
-**10. Migration Validation**
+**8. Migration Validation**
 
 ```xml
 <validation validateIntegratedModeConfiguration="false" />
