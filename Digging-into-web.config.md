@@ -1,0 +1,115 @@
+Many settings inside web.config file embraces best practices for better web performance. Let's dig into the file and see the list of practices:
+
+**1. Add Expires or Cache-Control Header**
+
+```xml
+<clientCache cacheControlMode="UseMaxAge" cacheControlMaxAge="30.00:00:00" />
+```
+
+The code above set expire headers to 30 days for static content.
+
+Web page designs are getting richer and richer, which means more scripts, stylesheets, images, and Flash in the page. A first-time visitor to your page may have to make several HTTP requests, but by using the Expires header you make those components cacheable. This avoids unnecessary HTTP requests on subsequent page views. Expires headers are most often used with images, but they should be used on all components including scripts, stylesheets, and Flash components.
+
+
+**2. Gzip Components**
+
+```xml
+<httpCompression directory="%SystemDrive%\websites\_compressed" minFileSizeForComp="1024">
+	<scheme name="gzip" dll="%Windir%\system32\inetsrv\gzip.dll" />
+	<staticTypes>
+		<add mimeType="text/*" enabled="true" />
+		<add mimeType="message/*" enabled="true" />
+		<add mimeType="application/javascript" enabled="true" />
+		<add mimeType="application/json" enabled="true" />
+		<add mimeType="*/*" enabled="false" />
+	</staticTypes>
+</httpCompression>
+```
+GZip static file content. The code above overrides the server default which only compresses static files over 2700 bytes by setting the minimum file size for compression to 1024.
+
+
+**3. Static Compression**
+
+```xml
+<urlCompression doStaticCompression="true" />
+```
+
+The doStaticCompression attribute of the urlCompression element enables static content compression at the site, application, or folder level. 
+
+
+**4. Custom 404 page**
+
+```xml
+<customErrors mode="RemoteOnly" defaultRedirect="GenericErrorPage.htm">
+	<error statusCode="404" redirect="404.html" />
+</customErrors>
+```
+When there is an error, a custom error page is defined as 404.html will be served to show customized error message.
+
+
+**5. Force the latest IE version**
+
+```xml
+<add name="X-UA-Compatible" value="IE=Edge,chrome=1" />
+```
+Force the latest IE version, in various cases when it may fall back to IE7 mode
+
+
+**6. Use UTF-8 encoding**
+
+```xml
+<remove fileExtension=".css" />
+<mimeMap fileExtension=".css" mimeType="text/css; charset=UTF-8" />
+<remove fileExtension=".js" />
+<mimeMap fileExtension=".js" mimeType="text/javascript; charset=UTF-8" />
+<remove fileExtension=".json" />
+<mimeMap fileExtension=".json" mimeType="application/json; charset=UTF-8" />
+<remove fileExtension=".rss" />
+<mimeMap fileExtension=".rss" mimeType="application/rss+xml; charset=UTF-8" />
+<remove fileExtension=".html" />
+<mimeMap fileExtension=".html" mimeType="text/html; charset=UTF-8" />
+<remove fileExtension=".xml" />
+<mimeMap fileExtension=".xml" mimeType="application/xml; charset=UTF-8" />
+```
+
+Use UTF-8 encoding for CSS,JavaScript,JSON,RSS,HTML and XML serve text/plain or text/html.
+
+
+**7. Add HTML5 Video MIME Types**
+
+```xml
+<mimeMap fileExtension=".mp4" mimeType="video/mp4" />
+<mimeMap fileExtension=".m4v" mimeType="video/m4v" />
+<mimeMap fileExtension=".ogg" mimeType="video/ogg" />
+<mimeMap fileExtension=".ogv" mimeType="video/ogg" />
+<mimeMap fileExtension=".webm" mimeType="video/webm" />
+```					
+
+**8. Proper SVG Serving**
+
+```xml
+<mimeMap fileExtension=".svg" mimeType="images/svg+xml" />
+<mimeMap fileExtension=".svgz" mimeType="images/svg+xml" />
+
+Required for SVG Webfonts on iPad 
+```				
+	
+**9. HTML4 Web font MIMEtypes**
+
+```xml
+<remove fileExtension=".eot" />
+<mimeMap fileExtension=".eot" mimeType="application/vnd.ms-fontobject" />
+<mimeMap fileExtension=".otf" mimeType="font/otf" />
+<mimeMap fileExtension=".woff" mimeType="font/x-woff" />
+```
+
+Remove default IIS mime type for .eot which is application/octet-stream. Add the proper MIME types.
+
+
+**10. Migration Validation**
+
+```xml
+<validation validateIntegratedModeConfiguration="false" />
+```
+
+Some problems might be overseen while moving an application from classic mode to integrated mode. Code above can eliminate harmless errors with caused by migration.
