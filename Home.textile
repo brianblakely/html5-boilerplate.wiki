@@ -5,5 +5,5 @@ Pages:
 * [[scriptloading]] - integrating html5 boilerplate with a script loader
 * [[960gs]] - integrating html5boilerplate with 960.gs
 * [[build script]] - intro and how to use the build script
-* [[Digging into web.config]] - explains settings inside web.config that improves web performance
+* [[Digging into web.config|web.config]] - explains settings inside web.config that improves web performance
 * [[Hidden side of web.config]] - unleash the hidden control of web.config
