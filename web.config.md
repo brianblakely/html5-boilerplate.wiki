@@ -1,3 +1,5 @@
+# Digging into web.config
+
 Many settings inside web.config file embraces best practices for better web performance. Let's dig into the file and see the list of practices:
 
 **1. Add Expires or Cache-Control Header**
@@ -106,7 +108,7 @@ Required for SVG Webfonts on iPad
 Remove default IIS mime type for .eot which is application/octet-stream. Add the proper MIME types.
 
 
-**8. Migration Validation**
+**10. Migration Validation**
 
 ```xml
 <validation validateIntegratedModeConfiguration="false" />
@@ -116,8 +118,7 @@ Some problems might be overseen while moving an application from classic mode to
 
 
 
-Web.config is the main settings and configuration file for an ASP.NET web application. Boilerplate comes with a web.config file that has a lot of best practices.
-
+# Beyond the basics
 
 We can see several things one can configure which are by default commented out:
 
