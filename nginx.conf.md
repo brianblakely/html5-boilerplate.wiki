@@ -1,6 +1,6 @@
 Nginx ("engine x") is a high-performance HTTP server and reverse proxy server. It's one of the three most popular HTTP servers in terms of popularity, the other two being Apache HTTP Server and IIS.
 
-nginx.conf is the server configuration file. The configurations comes with Boilerplate HTML5 helps one to setup a server that enables exceptional front-end performance.
+nginx.conf is the server configuration file. The configuration that comes with Boilerplate HTML5 helps one to setup a server that enables exceptional front-end performance.
 
 This article will help you to gain insights about what it does by studying the settings inside the file: 
 
@@ -19,7 +19,7 @@ keepalive_timeout 65 - Timeout values specify the amount of time in seconds that
 sendfile on;
 ```
 
-sendfile on enables the use of sendfile(). This function can greatly increase overall system performance since sendfile() can do an entire data transfer without switching context. Enable if you allow downloads of large to medium sized files. You need to be careful about using sendfile if the file being sent has any possibility of being modified ( especially truncated ) while the operation is in progress since some very odd things ( like the process crashing ) can happen on some platforms.
+sendfile on enables the use of sendfile(). This function can greatly increase overall system performance since sendfile() can do an entire data transfer without switching context. Enable if you allow downloads of large to medium sized files. You need to be careful about using sendfile if the file being sent has any possibility of being modified (especially truncated) while the operation is in progress since some very odd things (like the process crashing) can happen on some platforms.
 
 
 ##TCP options :   These options say how we should use the TCP stack. 
