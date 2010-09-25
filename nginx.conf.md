@@ -55,3 +55,15 @@ gzip_vary           on;
 **gzip on** - turn compression on.
 
 **gzip_http_version 1.0** - allows the server to send compressed data to HTTP/1.0 clients. HTTP/1.1 clients use the proper headers so they can always ask for compressed data.
+
+**gzip_comp_level 2** - compresses files to the second fastest/lowest compression level. Level 1 is the fastest/lowest compression and level 9 is the slowest/best compression. During testing the time difference between level 1 and 9 was around 2 hundredths of a second per file on a P3 500MHz.
+
+**gzip_min_length 1100** - this means that nginx should compress files have minimum size of 1100 bytes. The value is the size in bytes. You can always set this value to something higher if you do not wish to compress small files.
+
+**gzip_buffers     4 8k** - gzip_buffers 4 8k allows 4 slots of 8k buffers used to respond to clients with a gzip'd response. This means the max size of our compressed responses can be no larger than 4*8= 32 kilobytes. By default Nginx limits compressed responses to 4*8k= 32 kilobytes. If you expect to return responses which compressed size is more than 32KB in size then increase the number of buffers (e.g. 16). The single buffer size of 8K can not be increased.
+
+**gzip_proxied any** - enables the response header "Vary: Accept-Encoding". This way clients know that our server has the ability to send out compressed data.
+
+**gzip_types text/html...** - are the only files types to be compressed. For example, JPG's are already compressed so it would be useless for us to try to compress them again. Text files compress very well at an average of 250% smaller. Smaller files mean less bandwidth used and less time to transmit the same amount of data. This makes your site "feel" significantly faster.
+
+**gzip_static on** -  allows one to have pre-compressed .gz files served instead of compressing files on the fly. This is the most efficient method of serving compressed data. To use this option simply have a compressed copy of the same .html file in document root. For example, if we have the index.html file in place we will also have a pre-compressed index.html.gz file.
