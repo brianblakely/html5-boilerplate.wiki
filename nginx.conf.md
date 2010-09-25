@@ -6,7 +6,7 @@ This article will help you to gain insights about what it does by studying the s
 
 ##Timeouts
 
-```nignx
+```nginx
 keepalive_timeout  65;
 ```
 
@@ -36,7 +36,7 @@ tcp_nodelay off;
 
 ##Compression
 
-```nignx
+```nginx
 gzip  on;
 gzip_http_version 1.0;
 gzip_comp_level 2;
