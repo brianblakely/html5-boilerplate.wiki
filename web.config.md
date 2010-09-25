@@ -113,3 +113,56 @@ Remove default IIS mime type for .eot which is application/octet-stream. Add the
 ```
 
 Some problems might be overseen while moving an application from classic mode to integrated mode. Code above can eliminate harmless errors with caused by migration.
+
+
+
+Web.config is the main settings and configuration file for an ASP.NET web application. Boilerplate comes with a web.config file that has a lot of best practices.
+
+
+We can see several things one can configure which are by default commented out:
+
+**1. Custom Errors Page**
+
+```xml
+	 <customErrors mode="RemoteOnly" defaultRedirect="GenericErrorPage.htm">
+		<error statusCode="403" redirect="NoAccess.htm" />
+		<error statusCode="404" redirect="FileNotFound.htm" />
+	</customErrors>
+```
+
+One can comment this portion to enable configuration of what to do if/when an unhandled error occurs during the execution of a request. Specifically, it enables developers to configure html error pages to be displayed in place of a error stack trace.
+
+
+**2. Serve Cross-domain Ajax Requests**
+
+```xml
+<add name="Access-Control-Allow-Origin" value="*" />
+```
+
+For security reasons, cross-domain Ajax requests are denied default , to enable it, uncomment the code above. 
+
+
+**3. Remove the WWW from the URL**
+
+```xml
+<rewrite>
+	<rules>
+		<rule name="Remove WWW" stopProcessing="true">
+		        <match url="^(.*)$" />
+			<conditions>
+				<add input="{HTTP_HOST}" pattern="^(www\.)(.*)$" />
+			</conditions>
+			<action type="Redirect" url="http://nayyeri.net{PATH_INFO}" redirectType="Permanent" />
+		</rule>
+	</rules>
+</rewrite>
+```
+
+
+**4. Allow Cookies to be Set from iFrames**
+
+```xml
+<add name="P3P" value="policyref="/w3c/p3p.xml", CP="IDC DSP COR ADM DEVi TAIi PSA PSD IVAi IVDi CONi HIS OUR IND CNT"" />
+```
+
+To allow cookies to be set from iframes (for IE only), uncomment and specify a path or regex in the Location directive.
