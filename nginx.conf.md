@@ -62,8 +62,20 @@ gzip_vary           on;
 
 **gzip_buffers     4 8k** - gzip_buffers 4 8k allows 4 slots of 8k buffers used to respond to clients with a gzip'd response. This means the max size of our compressed responses can be no larger than 4*8= 32 kilobytes. By default Nginx limits compressed responses to 4*8k= 32 kilobytes. If you expect to return responses which compressed size is more than 32KB in size then increase the number of buffers (e.g. 16). The single buffer size of 8K can not be increased.
 
-**gzip_proxied any** - enables the response header "Vary: Accept-Encoding". This way clients know that our server has the ability to send out compressed data.
-
 **gzip_types text/html...** - are the only files types to be compressed. For example, JPG's are already compressed so it would be useless for us to try to compress them again. Text files compress very well at an average of 250% smaller. Smaller files mean less bandwidth used and less time to transmit the same amount of data. This makes your site "feel" significantly faster.
 
 **gzip_static on** -  allows one to have pre-compressed .gz files served instead of compressing files on the fly. This is the most efficient method of serving compressed data. To use this option simply have a compressed copy of the same .html file in document root. For example, if we have the index.html file in place we will also have a pre-compressed index.html.gz file.
+
+
+**gzip_disable** - Disable gzip compression for User-Agents matching the given regular expression. Requires PCRE library. Introduced in Nginx 0.6.23.
+You can use "msie6" to disable gzip for Internet Explorer 5.5 and Internet Explorer 6. "SV1" (Service Pack 2) will be ignored since Nginx 0.7.63. In this example, it matches Internet Explorer 1-6.
+
+**gzip_proxied        expired no-cache no-store private auth;** - It allows the compression if:
+
+the "Expires" header prevents caching
+"Cache-Control" header is set to "no-cache" 
+"Cache-Control" header is set to "no-store" 
+"Cache-Control" header is set to "private"
+there is an "Authorization" header 
+
+**gzip_vary** - enables the response header "Vary: Accept-Encoding". This way clients know that our server has the ability to send out compressed data.
