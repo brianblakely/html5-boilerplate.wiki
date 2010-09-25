@@ -1,5 +1,3 @@
-# Digging into web.config
-
 Many settings inside web.config file embraces best practices for better web performance. Let's dig into the file and see the list of practices:
 
 **1. Add Expires or Cache-Control Header**
