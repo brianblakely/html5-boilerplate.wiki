@@ -79,3 +79,50 @@ the "Expires" header prevents caching
 there is an "Authorization" header 
 
 **gzip_vary** - enables the response header "Vary: Accept-Encoding". This way clients know that our server has the ability to send out compressed data.
+
+
+##Server Expiration
+
+```nginx
+listen 80 default deferred;
+server_name example.com;
+expires 1M;
+root /sites/example.com/public;
+```
+
+**listen 80** - Listen to port 80. 
+The listen directive specifies the address and port accepted by the enclosing server {...} block. It is possible to specify only an address, only a port, or a server name as the address. In this case, it listens to port 80.
+
+** default deferred** - indicates to use that postponed accept(2) on Linux with. The listen directive accepts several parameters, specific to the system calls listen(2) and bind(2). These parameters must follow the default parameter.
+
+**server_name example.com** - The name becomes the basic name of server. By default the name of the machine (hostname) is used. In this case, it's specified as example.com
+
+**expires 1M** - expires in 1 minute
+
+**root** - root specifies the document root for the requests. For example, with this configuration, /sites/example.com/public is the root. 
+
+```nginx
+location ~* ^.+\.(manifest)$ {
+  expires -1D;
+  root   /sites/example.com/public;
+  access_log logs/static.log;
+}
+```
+
+**location** - This directive allows different configurations depending on the URI. It can be configured using both literal strings and regular expressions. To use regular expressions, you must use a prefix: 
+
+1.  "~" for case sensitive matching
+2. "~*" for case insensitive matching 
+
+In the above case, we force files to always expire by setting expiration date to a day before.
+
+```nginx
+location ~* ^.+\.(ico|ogg|ogv|svg|svgz|eot|otf|woff|mp4|ttf|css|rss|atom|js|jpg|jpeg|gif|png|ico|zip|tgz|gz|rar|bz2|doc|xls|exe|ppt|tar|mid|midi|wav|bmp|rtf)$ {
+  if (-f $request_filename) {
+    expires max;
+    root   /sites/example.com/public;
+    access_log logs/static.log;
+  }
+}
+```
+Only set expires max if the file is a static file and exists
