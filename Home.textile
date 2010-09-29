@@ -1,8 +1,13 @@
-Welcome to the frontend-pro-template wiki!
+Welcome to HTML5 BoilerPlate Wiki
 
-Pages:
+
+* [[build script]] - intro and how to use the build script
+* [[web.config]] -  intro and how to use settings inside web.config to improve web server performance on IIS server.
+* [[.htaccess]] -  intro and how to use settings inside .htaccess to improve web performance on Apache server.
+* [[nginx.conf]] -  intro and how to use settings inside nginx.conf to improve web performance on nginx server.
+
+
+Experiments:
 * [[experimental]] - experimental boilerplate stuff you can try out
 * [[scriptloading]] - integrating html5 boilerplate with a script loader
 * [[960gs]] - integrating html5boilerplate with 960.gs
-* [[build script]] - intro and how to use the build script
-* [[web.config]] - explains settings inside web.config that improves web performance
