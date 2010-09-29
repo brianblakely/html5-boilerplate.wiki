@@ -1,6 +1,6 @@
 Nginx ("engine x") is a high-performance HTTP server and reverse proxy server. It's one of the three most popular HTTP servers in terms of popularity, the other two being Apache HTTP Server and IIS.
 
-nginx.conf is the server configuration file. The configuration that comes with Boilerplate HTML5 helps one to setup a server that enables exceptional front-end performance.
+In Nginx server, nginx.conf is the configuration file that allows for web server configuration. HTML5 Boilerplate team has identified a number of best practice server rules for making web pages fast and secure, these rules can be applied by configuring nginx.conf file.
 
 This article will help you to gain insights about what it does by studying the settings inside the file: 
 
