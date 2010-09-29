@@ -5,7 +5,7 @@ Welcome to HTML5 BoilerPlate Wiki
 * [[web.config]] -  intro and how to use settings inside web.config to improve IIS server performance
 * [[.htaccess]] -  intro and how to use settings inside .htaccess to improve Apache server performance
 * [[nginx.conf]] -  intro and how to use settings inside nginx.conf to improve nginx server performance
-*[[Version Control with Cachebusting]] - intro and how to use ?v=1
+* [[Version Control with Cachebusting]] - intro and how to use ?v=1
 
 
 Experiments:
