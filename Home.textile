@@ -1,5 +1,7 @@
 Welcome to HTML5 BoilerPlate Wiki
 
+* [[the markup]] - a walk through the techniques in the markup
+* [[the style]] - a walk through the techniques in the stylesheets
 
 * [[build script]] - intro and how to use the build script
 * [[web.config]] -  intro and how to use settings inside web.config to improve IIS server performance
