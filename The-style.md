@@ -6,7 +6,7 @@
 * `abbr[title], dfn[title]` does not specify a border color so it defaults to the text color it inherits (which would be `color` specified or inherited.
 
 ### Font Styles
-* Uses [[Yahoo’s CSS Fonts|developer.yahoo.com/yui/3/cssfonts/]].
+* Uses [[Yahoo’s CSS Fonts|http://developer.yahoo.com/yui/3/cssfonts/]].
 * Yahoo also has a font-reset for `table` element but it is already covered in Reset styles above, so it has been removed.
 * Finding a font that does not alter radically in size across all browsers is a nightmare solved with `font-family: monospace, sans-serif;`
 
