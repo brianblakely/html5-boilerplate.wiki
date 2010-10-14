@@ -1,16 +1,20 @@
-Welcome to HTML5 BoilerPlate Wiki
+Some documentation...
 
 * [[the markup]] - a walk through the techniques in the markup
 * [[the style]] - a walk through the techniques in the stylesheets
 
+### build tools
+* [[createproject.sh]] bash script for creating a new project from the git clone easily.
 * [[build script]] - intro and how to use the build script
+
+### Web server configuration
 * [[web.config]] -  intro and how to use settings inside web.config to improve IIS server performance
 * [[.htaccess]] -  intro and how to use settings inside .htaccess to improve Apache server performance
 * [[nginx.conf]] -  intro and how to use settings inside nginx.conf to improve nginx server performance
 * [[Version Control with Cachebusting]] - intro and how to use ?v=1
 
 
-Experiments:
+### Experiments:
 * [[experimental]] - experimental boilerplate stuff you can try out
 * [[scriptloading]] - integrating html5 boilerplate with a script loader like [[yepnope.js |http://github.com/SlexAxton/yepnope.js]]
 * [[960gs]] - integrating html5boilerplate with 960.gs
