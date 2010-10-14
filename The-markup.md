@@ -33,6 +33,8 @@ The next few lines reference both the favicon and apple touch icon:
 
 Both of these are used by multiple browsers and devices. The favicon.ico file is used on tabs, in title bars and bookmark menus of all the major browsers whilst the Apple Touch icon is used on all Apple’s iOS devices as well as by some, ironically enough, Android devices.
 
+If you put the icon files in the root of the domain, you can delete these.. unless you want this to show up for Android. Android needs the hardcoded reference to the touch-icon.  However the 'shortcut icon' can be remove if its in the root. Read more about [[rel=shortcut icon with Mathias| http://mathiasbynens.be/notes/rel-shortcut-icon]]
+
 ### CSS Media and Caching
 
 The CSS link is fairly straight-forward though it is worth mentioning that the media=”all” tag is implied simply by not including it. The interesting part of this link is the use of a query string ?v=1 on the end of the CSS url. This serves to force the browser to refresh its cache of the CSS each time this number is incremented as, so far as the browser can tell, a different file is being served.
