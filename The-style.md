@@ -22,6 +22,13 @@
 * Radio and Checkboxes need to be aligned correctly with their labels. So, `vertical-align: text-bottom;` and the rest of the `vertical-align`s do that. 
 * Webkit browsers add a 2px margin outside the chrome of form elements, so if you stack a label with an input or textarea, they are out of line (literally!), so use `margin: 0;` to reset the form elements. 
 * A subtle `box-shadow` adds some zing to mark elements that are invalid (this works only for browsers that support the new form elements). The browsers that do not support box-shadow are given a slightly orange-white background. 
+* Webkit provides a vendor-prefixed property to indicate if a link has been "tapped", so we use that for all anchor links: `-webkit-tap-highlight-color`
+* [[IE stacks padding for buttons|http://www.viget.com/inspire/styling-the-button-element-in-internet-explorer/]], so adding `width: auto; overflow: visible;` fixes that. 
+* `.ir` is a class you can add to any element you are applying image replacement to. Just be sure to use `background-image: url(pathtoimage.png);` for that specific element so that image replacement can occur.
+* `.hidden` is to be used for hiding elements that you do not want to show both website users and screen readers. It could be an element that will be populated later with JavaScript or an element you will hide with JavaScript. Do not use this for SEO keyword stuffing. That is just not cool. 
+* `.visuallyhidden` hides text from browsers but is available for screen readers. You can [[use this to hide text that are specific to screen readers that users should not see|http://adaptivethemes.com/using-css-clip-as-an-accessible-method-of-hiding-content]]. 
+* Clearfix: If you have floated elements, you apply the `clearfix` class to the immediate parent container of the floated elements ([[More information here|http://www.paulrhayes.com/2010-08/useful-css-snippets/]]). The original clearfix solution fails in certain cases because of the ".", so it has been [[updated to output a single whitespace|http://blueprintcss.lighthouseapp.com/projects/15318/tickets/5-extra-margin-padding-bottom-of-page]].
+
 
 
 
