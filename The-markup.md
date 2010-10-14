@@ -7,7 +7,7 @@ A series of ‘if’ statements detecting the IE browser version and applying th
 Which are commonly used to overcome bugs in the IE6 rendering engine and can be replaced, when using Modernizr, with:
 
     div.this_element { float:right; margin-top: 10px; }
-    html.ie6 div.this_element { margin-top: 5px; }
+    .ie6 div.this_element { margin-top: 5px; }
 
 **Why?**
 
