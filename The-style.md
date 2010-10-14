@@ -10,9 +10,12 @@
 * Yahoo also has a font-reset for `table` element but it is already covered in Reset styles above, so it has been removed.
 * Finding a font that does not alter radically in size across all browsers is a nightmare solved with `font-family: monospace, sans-serif;`
 
-### base styles
+### Base Styles
 
-* ` -ms-interpolation-mode: bicubic;` does much better image resizing. It is a default in IE8 and unimplemented in IE6, so we only need it on IE7. Firefox has a similar style `image-rendering:optimizeQuality;` but it is a default, so we don't need to include it in the styles.
+* ` -ms-interpolation-mode: bicubic;` does much better image resizing on IE. It is on by default in IE8 and is not unimplemented in IE6, so we only need it on IE7. Firefox has a similar style `image-rendering:optimizeQuality;` but it is a default, so we don't need to include it in the styles.
+*  Because of the reset, all headings do not have `font-weight: bold` on, so we define it here.
+* IE removes a scrollbar area if, the page is smaller than the viewport height, so when you click into a page which is longer, it appears as though there is a pixel shift but only a scrollbar appears on the right. So, `overflow-y: scroll` forces it to display the scrollbar even on pages which are smaller than the viewport height.
+* Remove the outlines for links when hovering or clicking. Make it available only if it is tabbed into or gains keyboard focus. 
 
 
 
