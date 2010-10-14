@@ -9,7 +9,16 @@ Which are commonly used to overcome bugs in the IE6 rendering engine and can be 
     div.this_element { float:right; margin-top: 10px; }
     html.ie6 div.this_element { margin-top: 5px; }
 
-Please note: It doesn't validate in html4 but is fine in html5. Deal with it.
+**Why?**
+
+* This fixes a [file blocking issue](http://webforscher.wordpress.com/2010/05/20/ie-6-slowing-down-ie-8/) discovered by Stoyan Stefanov and Markus Leptien.
+* It avoids an empty comment that also fixes the above issue.
+* CMSes like Wordpress and Drupal use the body class more heavily. This makes integrating there a touch simpler
+* It doesn't validate in html4 but is fine in html5. Deal with it.
+* It plays nicely with a technique to kick off your page-specific javascript [based on your markup](http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/).
+* It uses the same element as Modernizr (and Dojo). That feels nice.
+
+If the extra comments around that last tag look weird to you, blame Dreamweaver, which chokes on normal !IE conditional comments.
 
 ### Making sure the latest version of IE is used
 
