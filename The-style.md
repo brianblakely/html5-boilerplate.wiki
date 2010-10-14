@@ -45,6 +45,8 @@
 * We also apply a default margin for the page specified in cm.
 * We do not want [[orphans and widows|http://en.wikipedia.org/wiki/Widows_and_orphans]] to appear on pages you print. So, by defining `orphans: 3` and `widows: 3` you define the minimal number of words that every line should contain. 
 
-
-
 ### Media Queries
+* You would typically want to use it for [[Responsive Web Design|http://www.alistapart.com/articles/responsive-web-design/]], if not, for smart phone design targeting.
+* Most large smart phones offer two modes for rendering pages: landscape and portrait. You can apply custom styles for each display mode within `@media all and (orientation:portrait)` and `@media all and (orientation:landscape)`.
+* `@media screen and (max-device-width: 480px)` is what you would use to target mobile devices like iOS Safari, Android Chrome, Opera Mobile. 
+* Also, if you want to do responsive web design, you might want to look into this: [[CSS Media Query for Mobile is Fool's Gold|http://www.cloudfour.com/css-media-query-for-mobile-is-fools-gold/]].
