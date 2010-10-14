@@ -1,6 +1,7 @@
-
 ### reset
-
+* The Reset styles are based on Eric Meyer's reset styles updated for HTML5 elements by Rich Clarke.  
+* Set 'display: block' for HTML5 elements as browsers treat them as inline elements.
+* quotes and blockquotes http://www.paulchaplin.com/blog/css-reset-and-quirky-quotes
 
 ### base styles
 
