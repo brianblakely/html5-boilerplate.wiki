@@ -1,12 +1,15 @@
-The first few lines the file will probably be a fairly common sight by now, the html5 doctype, the language defined on the html element and the new html5 charset declaration.
+### IE html tag classes
 
-### IE Comment – Fixing a performance issue
+A series of ‘if’ statements detecting the IE browser version and applying the relevant class to the html tag. The benefit of this is it allows CSS fixes for specific IE version without hacks such as:
 
-The first interesting snippet we come across is an empty html comment containing an if statement. This line of code simple checks if the browser is, in this case, any version of IE and if so executes whatever is inside the comments. That being, nothing.
+    div.this_element { float:right; margin-top: 10px; *margin-top: 5px; }
 
-    <!--[if IE] >< ![endif]-->
+Which are commonly used to overcome bugs in the IE6 rendering engine and can be replaced, when using Modernizr, with:
 
-This is simply to prevent a performance issue where a conditional comment would, in IE, cause the browser to download one file at a time rather than simultaneously, thus slowing page load times.
+    div.this_element { float:right; margin-top: 10px; }
+    html.ie6 div.this_element { margin-top: 5px; }
+
+Please note: It doesn't validate in html4 but is fine in html5. Deal with it.
 
 ### Making sure the latest version of IE is used
 
@@ -58,18 +61,8 @@ As well as improving HTML5 support, Modernizr also adds a series of class names 
 The Modernizr script is the only Javascript file loaded at the top of the document simply to keep page load times down, if a script is slow to load from an external server, it may cause the whole page to hang, this is avoided by calling any Javascript at the end of the page. That said, the Modernizr script needs to run before the browser begins rendering the page so that browsers lacking support for some of the new HTML5 elements are able to handle them properly.
 
 # After the Head Tag
-###IE body tag classes
 
-The final part of the pre-content boilerplate is a series of ‘if’ statements detecting the IE browser version and applying the relevant class to the body tag. The benefit of this is that it allows CSS fixes for specific IE version without hacks such as:
-
-    div.this_element { float:right; margin-top: 10px; *margin-top: 5px; }
-
-Which are commonly used to overcome bugs in the IE6 rendering engine and can be replaced, when using Modernizr, with:
-
-    div.this_element { float:right; margin-top: 10px; }
-    body.ie6 div.this_element { margin-top: 5px; }
-
-The content of the boilerplate
+### The content of the boilerplate
 
 The central part of the boilerplate template is pretty much empty. Paul Irish, one of the creators, explains that this is intentional in order to make the boilerplate suitable for both web page and web app development.
 
