@@ -1,4 +1,4 @@
-Some documentation...
+# Some documentation...
 
 * [[the markup]] - a walk through the techniques in the markup
 * [[the style]] - a walk through the techniques in the stylesheets
@@ -23,3 +23,9 @@ Some documentation...
 ### Experiments:
 * [[experimental]] - experimental boilerplate stuff you can try out
 * [[scriptloading]] - integrating html5 boilerplate with a script loader like [[yepnope.js |http://github.com/SlexAxton/yepnope.js]]
+
+
+
+<center>
+<img src="http://paulirish.com/i/b530.png" align="center" >
+</center>
