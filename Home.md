@@ -2,6 +2,7 @@ Some documentation...
 
 * [[the markup]] - a walk through the techniques in the markup
 * [[the style]] - a walk through the techniques in the stylesheets
+* [[FAQs]] - Some questions that come up often
 
 ### Integration with other frameworks
 * [[960.gs]]
