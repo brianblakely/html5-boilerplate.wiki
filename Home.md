@@ -9,8 +9,8 @@ Some documentation...
 * [[960.gs]]
 * [[Blueprint]]
 
-### build tools
-* [[createproject.sh]] bash script for creating a new project from the git clone easily.
+### Build tools
+* [[makep.sh]] bash script for creating a new project from the git clone easily.
 * [[build script]] - intro and how to use the build script
 
 ### Web server configuration
