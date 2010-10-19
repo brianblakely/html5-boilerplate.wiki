@@ -1,7 +1,7 @@
 Some documentation...
 
-* [[Markup]] - a walk through the techniques in the markup
-* [[Style]] - a walk through the techniques in the stylesheets
+* [[the markup]] - a walk through the techniques in the markup
+* [[the style]] - a walk through the techniques in the stylesheets
 * [[FAQs]] - Some questions that come up often
 * [[Make it Better]] - Tips and techniques to make it better
 
