@@ -22,4 +22,3 @@ Some documentation...
 ### Experiments:
 * [[experimental]] - experimental boilerplate stuff you can try out
 * [[scriptloading]] - integrating html5 boilerplate with a script loader like [[yepnope.js |http://github.com/SlexAxton/yepnope.js]]
-* [[960gs]] - integrating html5boilerplate with 960.gs
