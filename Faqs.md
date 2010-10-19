@@ -6,7 +6,7 @@
 
 * If you've given up on IE6 users, you could [[prompt for chromeframe install|http://www.chromium.org/developers/how-tos/chrome-frame-getting-started#TOC-Detecting-Google-Chrome-Frame-and-P]].
 
-## Why are the analytics codes at the bottom? Google recommends we put it in the head
+## Why is the analytics code at the bottom? Google recommends we put it in the head
 
 * The advantage to placing it in the head is that you will track a users' pageview even if they leave the page before it has been fully loaded. It would not be a good idea to count that as a page view.
 
