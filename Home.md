@@ -3,6 +3,10 @@ Some documentation...
 * [[the markup]] - a walk through the techniques in the markup
 * [[the style]] - a walk through the techniques in the stylesheets
 
+### Integration with other frameworks
+* [[960.gs]]
+* [[Blueprint]]
+
 ### build tools
 * [[createproject.sh]] bash script for creating a new project from the git clone easily.
 * [[build script]] - intro and how to use the build script
