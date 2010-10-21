@@ -79,9 +79,10 @@ The central part of the boilerplate template is pretty much empty. Paul Irish, o
 
 ### The Javascript
 
-Towards the bottom of the page we find the final few lines of code, beginning with the jQuery library. Regardless of which Javascript library you make use of in your projects it is well worth the time and effort to look up and reference the Google CDN (Content Developer Network) version. In part because your users may already have this version cached in their browsers and also because the CDN will be far faster then your server could ever even dream of being.
+Towards the bottom of the page we find the final few lines of code, beginning with the jQuery library. Regardless of which Javascript library you make use of in your projects it is well worth the time and effort to look up and reference the Google CDN (Content Developer Network) version. In part because your users may already have this version cached in their browsers and also because the CDN will be far faster then your server could ever even dream of being. **Note:** We load a protocol-independent absolute path of jQuery so you're good to go on secure and non-secure pages. This works on all browsers as long as there is no redirection to a different url after switching protocols.
 
 The following line provides the page with a fallback should the CDN version of the jQuery library not be available, likely only if you are offline, this is one part you really can feel free to include or leave out at your leisure.
+
 
 The next few line of code wrapped within the IE conditional statement:
 
