@@ -47,7 +47,7 @@ Both of these are used by multiple browsers and devices. The favicon.ico file is
 
 If you put the icon files in the root of the domain, you can delete these… Unless you want this to show up for Android. Android 2.2 needs the hardcoded reference to the touch-icon. If you want to support Android 2.1 too, you’ll even have to use `rel="apple-touch-icon-precomposed"`. Read [more about this on Rob’s blog](http://www.ravelrumba.com/blog/android-apple-touch-icon/).
 
-The 'shortcut icon' reference can safely be removed from the HTML if it’s in the root, unless you want it to work in Seamonkey. Read more about [[`rel="shortcut icon"` with Mathias| http://mathiasbynens.be/notes/rel-shortcut-icon]]
+The 'shortcut icon' reference can safely be removed from the HTML if it’s in the root, unless you want it to work in Seamonkey. Mathias [wrote some more about `rel="shortcut icon"`](http://mathiasbynens.be/notes/rel-shortcut-icon), if you’re interested.
 
 ### CSS Media and Caching
 
