@@ -45,7 +45,9 @@ The next few lines reference both the favicon and apple touch icon:
 
 Both of these are used by multiple browsers and devices. The favicon.ico file is used on tabs, in title bars and bookmark menus of all the major browsers whilst the Apple Touch icon is used on all Apple’s iOS devices as well as by some, ironically enough, Android devices.
 
-If you put the icon files in the root of the domain, you can delete these.. unless you want this to show up for Android. Android needs the hardcoded reference to the touch-icon.  However the 'shortcut icon' can be remove if its in the root. Read more about [[rel=shortcut icon with Mathias| http://mathiasbynens.be/notes/rel-shortcut-icon]]
+If you put the icon files in the root of the domain, you can delete these… Unless you want this to show up for Android. Android 2.2 needs the hardcoded reference to the touch-icon. If you want to support Android 2.1 too, you’ll even have to use `rel="apple-touch-icon-precomposed"`. Read [more about this on Rob’s blog](http://www.ravelrumba.com/blog/android-apple-touch-icon/).
+
+The 'shortcut icon' reference can safely be removed from the HTML if it’s in the root, unless you want it to work in Seamonkey. Read more about [[`rel="shortcut icon"` with Mathias| http://mathiasbynens.be/notes/rel-shortcut-icon]]
 
 ### CSS Media and Caching
 
