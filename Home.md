@@ -8,6 +8,11 @@
 ### Integration with other frameworks
 * [[960.gs]]
 * [[Blueprint]]
+* [[Compass| http://github.com/sporkd/compass-html5-boilerplate ]]
+
+### HTML5 Boilerplate Themes for different CMSes
+* [[Wordpress | http://wordpress.org/extend/themes/boilerplate]]
+* [[Umbraco | http://our.umbraco.org/projects/starter-kits/html5-boilerplate-v091-html5-backbone-starter-kit]]
 
 ### Build tools
 * [[makep.sh]] bash script for creating a new project from the git clone easily.
