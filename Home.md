@@ -14,6 +14,7 @@
 ### HTML5 Boilerplate Themes for different CMSes
 * [[Wordpress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
 * [[Wordpress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
+* [[Wordpress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
 * [[Umbraco | http://our.umbraco.org/projects/starter-kits/html5-boilerplate-v091-html5-backbone-starter-kit]]
 
 ### Build tools
