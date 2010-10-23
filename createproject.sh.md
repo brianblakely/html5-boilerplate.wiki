@@ -29,4 +29,3 @@ If all goes smoothly, you will see the following messages:
 Success! You now have a clean project to being making the next HTML5 wunderkind demo!
 
 
-
