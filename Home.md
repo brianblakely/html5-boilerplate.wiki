@@ -9,9 +9,11 @@
 * [[960.gs]]
 * [[Blueprint]]
 * [[Compass| http://github.com/sporkd/compass-html5-boilerplate ]]
+* [[Less.js| http://github.com/DominikGuzei/flawless.css]]
 
 ### HTML5 Boilerplate Themes for different CMSes
-* [[Wordpress | http://wordpress.org/extend/themes/boilerplate]]
+* [[Wordpress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
+* [[Wordpress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
 * [[Umbraco | http://our.umbraco.org/projects/starter-kits/html5-boilerplate-v091-html5-backbone-starter-kit]]
 
 ### Build tools
