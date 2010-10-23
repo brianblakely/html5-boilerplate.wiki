@@ -16,6 +16,8 @@
 * [[Wordpress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
 * [[Wordpress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
 * [[Umbraco theme | http://our.umbraco.org/projects/starter-kits/html5-boilerplate-v091-html5-backbone-starter-kit]]
+* [[HTML5Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
+* [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
 
 ### Build tools
 * [[makep.sh]] bash script for creating a new project from the git clone easily.
