@@ -20,7 +20,7 @@
 * [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
 
 ### Build tools
-* [[makep.sh]] bash script for creating a new project from the git clone easily.
+* [[createproject.sh]] bash script for creating a new project from the git clone easily.
 * [[build script]] - intro and how to use the build script
 
 ### Web server configuration
