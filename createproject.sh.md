@@ -3,11 +3,11 @@
 After you've cloned your fork of html5-boilerplate from github:
 
     $ cd  html5-boilerplate
-    $ sudo chmod a+x makep.sh
+    $ sudo chmod a+x createproject.sh
 
 Once you've done this, makep.sh can be run directly from the command line, like this:
 
-    $ ./makep.sh
+    $ ./createproject.sh
 
 The terminal will prompt with this message: 
 
@@ -15,7 +15,7 @@ The terminal will prompt with this message:
 
 Type the name of the new project you are creating, ideally in lowercase letters, with no spaces - this will be the directory name that your new project lives in. Press <enter> to continue.
 
-If you attempt to create a directory that already exists, makep.sh will warn you and stop running. 
+If you attempt to create a directory that already exists, createproject.sh will warn you and stop running. 
 
 If all goes smoothly, you will see the following messages:
 
