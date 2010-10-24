@@ -18,4 +18,4 @@
 
 ## What if I want a different JavaScript Library?
 
-## What are the print styles and why do you need them?
+## What are print styles and why do you need them?
