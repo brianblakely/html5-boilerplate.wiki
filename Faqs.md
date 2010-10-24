@@ -1,8 +1,15 @@
+## wtf is this thing?
+* boilerplate ships with some default configuration for **web servers** like  [[.htaccess]] ,  [[web.config]] and [[nginx.conf]]
+* **Modernizr** detects HTML5 and CSS3 features and adds classes to the html tag to let you style accordingly. http://modernizr.com/docs/
+* the `?v=2` thing in the asset URLs freak you out? read [[Version Control with Cachebusting]]
+
+
+
 ## If I don't want to support IE6 and I don't want my sites to be IE6 compatible so I can make them lighter, what parts should I remove?
 
-* The conditional comments around the body (or in the latest builds the html) tag and the conditional include of support for transparent pngs at the bottom should be sufficient in the HTML.  
+* The conditional comments around  the html tag and the conditional include of support for transparent pngs at the bottom should be sufficient in the HTML.  
 * In the CSS, just remove all selectors that start with .ie6.
-* If you've given up on IE6 users, you could [[prompt for chromeframe install|http://www.chromium.org/developers/how-tos/chrome-frame-getting-started#TOC-Detecting-Google-Chrome-Frame-and-P]].
+* If you've given up on IE6 users, you should [[prompt for chromeframe install|http://www.chromium.org/developers/how-tos/chrome-frame-getting-started#TOC-Detecting-Google-Chrome-Frame-and-P]] so other people get the benefit of upgraded users.
 
 ## Why is the analytics code at the bottom? Google recommends we put it in the head
 
@@ -20,6 +27,10 @@ Firebug and Chrome Dev tools offer profiling, but there is no easy way to profil
 ## What if I want a different JavaScript Library?
 
 Remove the two lines of jQuery stuff from the `index.html` and the little bit inside `plugins.js`. I think you can handle that. :)
+
+## What is the `document.write()` catch stuff?
+
+If `document.write()` is executed after the page's HTML has been read, it breaks your page. Whenever this happens, it's very frustrating. This bit of code prevents that from happening, but it gives you a regular expression that you can use to whitelist any specific scripts to do the native `document.write()`. If you've never had a problem with `document.write()` blowing away your page, feel free to delete this. :)
 
 ## What are print styles and why do you need them?
 
