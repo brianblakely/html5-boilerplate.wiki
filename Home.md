@@ -1,25 +1,11 @@
-# Some documentation...
+# HTML5 Boilerplate Documentation *(beta)*
 
 * [[the markup]] - a walk through the techniques in the markup
 * [[the style]] - a walk through the techniques in the stylesheets
 * [[FAQs]] - Some questions that come up often
 * [[Make it Better]] - Tips and techniques to make it better
 
-### Integration with other frameworks
-* [[960.gs]]
-* [[Blueprint]]
-* [[Compass| http://github.com/sporkd/compass-html5-boilerplate ]]
-* [[Less.js| http://github.com/DominikGuzei/flawless.css]]
-
-### HTML5 Boilerplate Themes for different CMSes
-* [[Wordpress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
-* [[Wordpress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
-* [[Wordpress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
-* [[Umbraco theme | http://our.umbraco.org/projects/starter-kits/html5-boilerplate-v091-html5-backbone-starter-kit]]
-* [[HTML5Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
-* [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
-
-### Build tools
+### Build tools *(beta)*
 * [[createproject.sh]] bash script for creating a new project from the git clone easily.
 * [[build script]] - intro and how to use the build script
 
@@ -32,3 +18,20 @@
 
 ### Experiments:
 * [[experimental]] - experimental boilerplate stuff you can try out
+
+
+
+
+### Integration with other frameworks
+* [[960.gs]] how to use the 960gs with boilerplate
+* [[Blueprint]]
+* [[Compass| http://github.com/sporkd/compass-html5-boilerplate ]] a boilerplate fork written in compass
+* [[Less.js | http://github.com/DominikGuzei/flawless.css]] flawless.css : a boilerplate-based project using less.js
+
+### HTML5 Boilerplate Themes for different CMSes
+* [[Wordpress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
+* [[Wordpress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
+* [[Wordpress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
+* [[Umbraco theme | http://our.umbraco.org/projects/starter-kits/html5-boilerplate-v091-html5-backbone-starter-kit]]
+* [[HTML5Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
+* [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
