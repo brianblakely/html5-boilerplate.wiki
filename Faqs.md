@@ -1,21 +1,26 @@
 ## If I don't want to support IE6 and I don't want my sites to be IE6 compatible so I can make them lighter, what parts should I remove?
 
 * The conditional comments around the body (or in the latest builds the html) tag and the conditional include of support for transparent pngs at the bottom should be sufficient in the HTML.  
-
 * In the CSS, just remove all selectors that start with .ie6.
-
 * If you've given up on IE6 users, you could [[prompt for chromeframe install|http://www.chromium.org/developers/how-tos/chrome-frame-getting-started#TOC-Detecting-Google-Chrome-Frame-and-P]].
 
 ## Why is the analytics code at the bottom? Google recommends we put it in the head
 
-* The advantage to placing it in the head is that you will track a users' pageview even if they leave the page before it has been fully loaded. It would not be a good idea to count that as a page view.
-
-* There could be some cases where very customized analytics is in place and you want that level of control and visibility. But I don't think that is the 80% case.
+* The advantage to placing it in the head is that you will track a users' pageview even if they leave the page before it has been fully loaded. You probably don't want to count that as a page view. Probably. Additionally this keeps all the scripts together and reinforces that scripts at the bottom are the right move.
+* There could be some cases where very customized analytics is in place and you want that level of control and visibility. But that is not the 80% case. If you are an analytics power user than I'm sure you can adjust the script as necessary. 
 
 ## How should script.js and plugin.js be used? What should go in these files?
 
+* Script.js should hold your primary application script. It might make sense to store it in an [object literal and execute it based on body classes| http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/]]. Plugins I use for jQuery plugins and other 3rd party scripts myself. I put the jQuery plugins inside of the `(function($){ ... })(jQuery);` closure to make sure they're in the jQuery namespace safety blanket, especially if they were written by more amateur developers. 
+
 ## What is profiling, and how do I use it, why do I want it?
+
+Firebug and Chrome Dev tools offer profiling, but there is no easy way to profile IE6 and IE7. The YUI profiling script that is integrated can identify parts of your code that take an extra long time to run. If you're focused on providing the most responsive experience possible (you should be!) then profiling should be part of your development workflow. Boilerplate ships with the profiler watching the jQuery object, but you should change the `config.js` to have it monitor a more appropriate object or method.
 
 ## What if I want a different JavaScript Library?
 
+Remove the two lines of jQuery stuff from the `index.html` and the little bit inside `plugins.js`. I think you can handle that. :)
+
 ## What are print styles and why do you need them?
+
+These styles are used when the page is printed. In fact all browsers (IE6+) can support the `@media print {` syntax within a file. Boilerplate ships with a set of styles that reduce complexity and make the printed page more obvious.
