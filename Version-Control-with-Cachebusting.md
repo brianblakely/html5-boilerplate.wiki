@@ -17,3 +17,5 @@ Traditionally, if you use a far future Expires header you have to change the com
 **How to use cachebusting?**
 If you update your JavaScript or CSS, just update the "?v=1" to "?v=2", "?v=3" ... This will trick the browser think you are trying to load a new file, therefore, solve the cache problem.
 
+## You should use the build script
+If you use the [[build script]], all of this is automated for you, optimally. These query params that cache bust are removed because the filename is revised each time you publish a new version.
