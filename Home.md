@@ -6,8 +6,8 @@
 * [[Make it Better]] - Tips and techniques to make it better
 
 ### Build tools *(beta)*
-* [[createproject.sh]] bash script for creating a new project from the git clone easily.
 * [[build script]] - intro and how to use the build script
+* [[createproject.sh]] bash script for creating a new project from the git clone easily.
 
 ### Web server configuration
 * [[web.config]] -  intro and how to use settings inside web.config to improve IIS server performance
