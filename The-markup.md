@@ -67,9 +67,12 @@ Modernizr is a Javascript library which hooks into the class attribute of the ht
 
 You would be forgiven for wondering why the HTML5 Shiv or Shim project hasn’t been included in this template, after all it uses Javascript to fix the issues IE and others have with rending HTML5. Actually the HTML5 Shiv is included, it’s a part of the Modernizr project, but that’s not all Modernizr does.
 
+#### `no-js`
+I prefer writing explicit styles for the user without javascript. Most of my sites expect javascript so that would mean prefixing a good 60% of my sites with .js. Alternatively I can have a few targeted .no-js overrides and tackle that case. More here: [[http://paulirish.com/2009/avoiding-the-fouc-v3/]] and [[http://paulirish.com/2009/avoiding-the-fouc-v3/#comment-34951]]
+
 As well as improving HTML5 support, Modernizr also adds a series of class names to the html tag, where it initially says no-js, according to the browsers support for CSS3 and HTML5. This allows you to target parts of your CSS at only supporting browsers, leaving the rest to serve the plainer, albeit functional, version.
 
-The Modernizr script is the only Javascript file loaded at the top of the document simply to keep page load times down, if a script is slow to load from an external server, it may cause the whole page to hang, this is avoided by calling any Javascript at the end of the page. That said, the Modernizr script needs to run before the browser begins rendering the page so that browsers lacking support for some of the new HTML5 elements are able to handle them properly.
+The Modernizr script is the only Javascript file loaded at the top of the document simply to keep page load times down, if a script is slow to load from an external server, it may cause the whole page to hang, this is avoided by calling any Javascript at the end of the page. That said, the Modernizr script *needs* to run before the browser begins rendering the page so that browsers lacking support for some of the new HTML5 elements are able to handle them properly.
 
 # After the Head Tag
 
@@ -79,24 +82,33 @@ The central part of the boilerplate template is pretty much empty. Paul Irish, o
 
 ### The Javascript
 
-Towards the bottom of the page we find the final few lines of code, beginning with the jQuery library. Regardless of which Javascript library you make use of in your projects it is well worth the time and effort to look up and reference the Google CDN (Content Developer Network) version. In part because your users may already have this version cached in their browsers and also because the CDN will be far faster then your server could ever even dream of being. **Note:** We load a protocol-independent absolute path of jQuery so you're good to go on secure and non-secure pages. This works on all browsers as long as there is no redirection to a different url after switching protocols.
 
-The following line provides the page with a fallback should the CDN version of the jQuery library not be available, likely only if you are offline, this is one part you really can feel free to include or leave out at your leisure.
+#### Google CDN for jQuery
+Towards the bottom of the page we find the final few lines of code, beginning with the jQuery library. Regardless of which Javascript library you make use of in your projects it is well worth the time and effort to look up and reference the Google CDN (Content Developer Network) version. In part because your users may already have this version cached in their browsers and also because the CDN will be far faster then your server could ever even dream of being.  More on [[6,953 reasons why I still let Google host jQuery for me |http://encosia.com/2010/09/15/6953-reasons-why-i-still-let-google-host-jquery-for-me/]]
+
+**Why not version `/1/` so you always get the latest version?** The `/1/` version is [[only cached for 1 hour |http://paulirish.com/2009/caching-and-googles-ajax-libraries-api/]]. Also there can be breaking changes in jQuery 1.5 or whatever. You will want to deliberately upgrade your users. 
+
+
+**Note:** We load a protocol-independent absolute path of jQuery so you're good to go on secure and non-secure pages. This works on all browsers as long as there is no redirection to a different url after switching protocols.
+
+The following line provides the page with a fallback should the CDN version of the jQuery library not be available, likely only if you are offline or developing from a `file://` protocol.
 
 
 The next few line of code wrapped within the IE conditional statement:
 
-    <script src="js/dd_belatedpng.js?v=1">
+    <script src="js/dd_belatedpng.js">
 
 Are a common fix for the IE6 issue with .png images, again if you aren’t bothered about supporting IE6 you can drop this part like a hot potato. If you do want so support IE6 then you can find more information on using this fix over at [[Diller Design|http://www.dillerdesign.com/experiment/DD_belatedPNG/]]. This PNGfix also includes the code to correctly cache background images: (the `document.execCommand( 'BackgroundImageCache', false, true );` thing.. it's already in DD_belatedPNG.
 
-Next up we get some code from Yahoo – we really are going round the houses today – which allows site profiling, like in Firebug or the Safari/Chrome developer panel, but which works cross-browser, including IE.
+Next up we get some code from Yahoo which allows site profiling, like in Firebug or the Safari/Chrome developer panel, but which works cross-browser, including IE6-7.
 
-Finally we get the latest version of the Google Analytics tracking code, this latest version not only includes a few new handy tricks from an Analytics perspective but it also loads faster than the previous version. Google recommends that this script be placed at the top of the page, however it’s a matter of personal preference and whilst placing the script at the top will count users who don’t fully load the page, it does mean your page load time will take a slight hit, at least until anything shows on screen.
+#### analytics code.
+Finally we get the latest version of the Google Analytics tracking code, this latest version not only includes a few new handy tricks from an Analytics perspective but it also loads faster than the previous version. Google recommends that this script be placed at the top of the page, however it’s a matter of personal preference and whilst placing the script at the top will count users who don’t fully load the page, it does mean your page load time will take a slight hit, at least until anything shows on screen. At the bottom, the DOMContentLoaded event doesnt wait for the script to download anymore, so the page is definitely loading faster than had it been placed at the top. At the top you'd incur the max number of simultaneous connections of the browser.
+
 
 # thanks!
 
 Much of this guide was extracted from [[an unofficial guide to html5 boilerplate |http://designreviver.com/articles/an-unofficial-guide-to-the-html5-boilerplate/]] -- thank you!
 
 
-If you have also contributed to this guide.. please drop your name here:  
+*If you have also contributed to this guide.. please drop your name here:  Design Reviver, Paul Irish, Divya Manian *
