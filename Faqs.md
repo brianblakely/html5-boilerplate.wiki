@@ -11,3 +11,11 @@
 * The advantage to placing it in the head is that you will track a users' pageview even if they leave the page before it has been fully loaded. It would not be a good idea to count that as a page view.
 
 * There could be some cases where very customized analytics is in place and you want that level of control and visibility. But I don't think that is the 80% case.
+
+## How should script.js and plugin.js be used? What should go in these files?
+
+## What is profiling, and how do I use it, why do I want it?
+
+## What if I want a different JavaScript Library?
+
+## What are the print styles and why do you need them?
