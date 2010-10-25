@@ -19,7 +19,9 @@
 
 ## How should script.js and plugin.js be used? What should go in these files?
 
-* Script.js should hold your primary application script. It might make sense to store it in an [object literal and execute it based on body classes| http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/]]. Plugins I use for jQuery plugins and other 3rd party scripts myself. I put the jQuery plugins inside of the `(function($){ ... })(jQuery);` closure to make sure they're in the jQuery namespace safety blanket, especially if they were written by more amateur developers. 
+Script.js should hold your primary application script. It might make sense to store it in an [[object literal and execute it based on body classes| http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/]]. 
+
+Plugins I use for jQuery plugins and other 3rd party scripts myself. I put the jQuery plugins inside of the `(function($){ ... })(jQuery);` closure to make sure they're in the jQuery namespace safety blanket, especially if they were written by more amateur developers. See also [[jQuery Plugin Authoring|http://docs.jquery.com/Plugins/Authoring#Getting_Started]]
 
 ## What is profiling, and how do I use it, why do I want it?
 
