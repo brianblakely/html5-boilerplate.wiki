@@ -2,12 +2,12 @@
 
 After you've cloned your fork of html5-boilerplate from github:
 
-    $ cd  html5-boilerplate/build
-    $ sudo chmod a+x createproject.sh
+    $ cd  html5-boilerplate
+    $ sudo chmod a+x build/createproject.sh
 
-Once you've done this, makep.sh can be run directly from the command line, like this:
+Once you've done this, createproject.sh can be run directly from the command line, like this:
 
-    $ ./createproject.sh
+    $ ./build/createproject.sh
 
 The terminal will prompt with this message: 
 
