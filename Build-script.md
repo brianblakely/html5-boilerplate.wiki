@@ -45,7 +45,21 @@ It should work fine on windows, mac and linux. Being cross-platform is a goal
 
 ### Dependencies
 
-On linux/mac the image tasks assume you have jpegtran (part of the libjpeg-progs package [[http://www.ijg.org/ ]]) and optipng ([[http://optipng.sourceforge.net/]]) installed (you can use brew, yum or gem to install it) and on your path. The binaries are included for windows users. 
+On linux/mac the image tasks assume you have jpegtran (part of the libjpeg-progs package [[http://www.ijg.org/ ]]) and optipng ([[http://optipng.sourceforge.net/]]) installed and on your path. The binaries are included for Windows users.
+
+#### On Mac OSX
+
+Using [homebrew](http://mxcl.github.com/homebrew/), install the
+following packages:
+
+    brew install libjpeg optipng
+
+#### On Ubuntu
+
+Using apt, install the following packages:
+
+    apt-get install libjpeg-progs optipng
+
 
 ## Future
 
