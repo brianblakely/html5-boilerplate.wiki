@@ -38,3 +38,8 @@ If `document.write()` is executed after the page's HTML has been read, it breaks
 ## What are print styles and why do you need them?
 
 These styles are used when the page is printed. In fact all browsers (IE6+) can support the `@media print {` syntax within a file. Boilerplate ships with a set of styles that reduce complexity and make the printed page more obvious.
+
+
+# Your questions
+
+#### edit this page and ask your own questions below and they will be answered.
