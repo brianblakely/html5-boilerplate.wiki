@@ -2,9 +2,9 @@
 
 * [[the markup]] - a walk through the techniques in the markup
 * [[the style]] - a walk through the techniques in the stylesheets
+* [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it's used for and why
 * [[FAQs]] - Some questions that come up often
 * [[Make it Better]] - Tips and techniques to make it better
-* [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it's used for and why
 
 ### Build tools *(beta)*
 * [[build script]] - intro and how to use the build script
