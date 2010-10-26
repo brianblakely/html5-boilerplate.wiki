@@ -1,28 +1,26 @@
-<ul>
-   <li>Use <code>rel="prefetch"</code> for <a href="http://www.stevesouders.com/blog/2010/02/15/browser-performance-wishlist/#link_prefetch">documents to pre-fetch</a>.</li>
-    <li>Using border-radius with a border in Webkit? Try <a href="http://tumble.sneak.co.nz/post/928998513/fixing-the-background-bleed">-webkit-background-clip</a> to fix the bleed.</li>
-    <li>Write <a href="http://css-tricks.com/efficiently-rendering-css/">efficient CSS</a> for optimum browser performance.</li>
-    <li>Kick off your page-specific javascript <a href="http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/">based on your markup</a>.</li>
-    <li>Know your available <a href="http://paulirish.com/2009/browser-specific-css-hacks/">browser CSS hacks</a>.</li>
-    <li>Get your team hooked using the same <a href="http://molecularvoices.molecular.com/standards/">front-end coding standards and best practices.</a></li>
-    <li>Use <a href="http://microformats.org/wiki/Main_Page">Microformats</a> (via <a href="http://microformats.org/wiki/microdata">microdata</a>) for optimum search results <a href="http://googlewebmastercentral.blogspot.com/2009/05/introducing-rich-snippets.html">visibility</a>.</li>
-    <li>You can use the <a href="http://camendesign.com/code/developpeurs_sans_frontieres">body element as a wrapper</a>, so you need not use a div#container.</li>
-</ul>
-* [[CSS3please.com|http://css3please.com]] to assist in writing CSS3
+* Use a script loader like [[yepnope.js |http://github.com/SlexAxton/yepnope.js]] in combo with your  [[HTML5 polyfills |http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills]] to bring the future to all browsers.
+* Consider [[CSS3please.com|http://css3please.com]] to assist in writing CSS3
 * [[css3pie.com|http://css3pie.com/]] and all the other [[HTML5 polyfills |http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills]]
 * Learn HTML5 elements better: [[HTML5 Doctor Glossary |http://html5doctor.com/glossary/]] and [[Dive Into HTML5 : semantic elements|http://diveintohtml5.org/semantics.html#new-elements]]
-* [[More `meta` tag tracks for your `<head>` |http://gist.github.com/581868]]
+* [[More `meta` tag tracks for your `&lt;head>` |http://gist.github.com/581868]]
 * if you're a photo gallery site you might want this for ie6 to not show that stupid thing on <img> tags:
 
     `<!--[if IE]><meta http-equiv="imagetoolbar" content="no" /><![endif]-->`
 
-* [[CSS Spriting tips | http://blog.mozilla.com/webdev/2009/03/27/css-spriting-tips]] or you could use [[Lemonade|http://www.hagenburger.net/BLOG/Lemonade-CSS-Sprites-for-Sass-Compass.html]] if you are using [[Sass|http://sass-lang.com]].
+* Read some [[CSS Spriting tips | http://blog.mozilla.com/webdev/2009/03/27/css-spriting-tips]] or you could use [[Lemonade|http://www.hagenburger.net/BLOG/Lemonade-CSS-Sprites-for-Sass-Compass.html]] if you are using [[Sass|http://sass-lang.com]].
 * [[Tell your users to Enable JavaScript | http://github.com/paulirish/html5-boilerplate/issues/closed#issue/115/comment/439219]]
 * [[Color considerations for printing | http://www.merttol.com/articles/css/too-light-for-print.html]]
-* Use Script Loaders such as  [[yepnope.js |http://github.com/SlexAxton/yepnope.js]] in combo with your  [[HTML5 polyfills |http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills]]
 * Use Google's recommendations for SEO: [[the Google SEO Starter Guide |http://googlewebmastercentral.blogspot.com/2008/11/googles-seo-starter-guide.html]]
 * Use <a href="http://microformats.org/wiki/Main_Page">Microformats</a> (via <a href="http://microformats.org/wiki/microdata">microdata</a>) for optimum search results <a href="http://googlewebmastercentral.blogspot.com/2009/05/introducing-rich-snippets.html">visibility</a>
 * Dig into the new [[link relations|http://blog.whatwg.org/the-road-to-html-5-link-relations]]
-* Some opinionated [[web do's and web dont's |http://webdosanddonts.com/]]
+* Consider some opinionated [[web do's and web dont's |http://webdosanddonts.com/]]
 * To remove gloss from iPhone home screen rel value should be "apple-touch-icon-precomposed"
 * [[Simulate link printing in IE with JS |http://beckelman.net/post/2009/02/16/Use-jQuery-to-Show-a-Linke28099s-Address-After-its-Text-When-Printing-In-IE6-and-IE7.aspx]]
+ * Use <code>rel="prefetch"</code> for <a href="http://www.stevesouders.com/blog/2010/02/15/browser-performance-wishlist/#link_prefetch">documents to pre-fetch</a>.
+ * Using border-radius with a border in Webkit? Try <a href="http://tumble.sneak.co.nz/post/928998513/fixing-the-background-bleed">-webkit-background-clip</a> to fix the bleed.
+ * Write <a href="http://css-tricks.com/efficiently-rendering-css/">efficient CSS</a> for optimum browser performance.
+ * Kick off your page-specific javascript <a href="http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/">based on your markup</a>.
+ * Know your available <a href="http://paulirish.com/2009/browser-specific-css-hacks/">browser CSS hacks</a>.
+ * Get your team hooked using the same <a href="http://molecularvoices.molecular.com/standards/">front-end coding standards and best practices.</a>
+ * Use <a href="http://microformats.org/wiki/Main_Page">Microformats</a> (via <a href="http://microformats.org/wiki/microdata">microdata</a>) for optimum search results <a href="http://googlewebmastercentral.blogspot.com/2009/05/introducing-rich-snippets.html">visibility</a>.
+ * You can use the <a href="http://camendesign.com/code/developpeurs_sans_frontieres">body element as a wrapper</a>, so you need not use a div#container.
