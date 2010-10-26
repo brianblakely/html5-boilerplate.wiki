@@ -3,15 +3,15 @@
 * combines and minifies javascript (via yui compressor)
 * combines and minifies css
 * optimizing jpgs and pngs (with jpegtran & optipng)
-* removes development only code
+* removes development only code (any remaining console.log's, profiling, test suite)
 * basic to agressive html minification (via htmlcompressor)
+* rev's the filenames of your assets so you can use heavy caching (1yr expires) because the filename will be different every deployment.
+* updates your HTML to references these new hyper-optimized css + js files.
+* updates your HTML to use the minified jQuery instead of the development version
 
 ### Check it out
 
-All this stuff is currently going on in the `build` branch:
-[[http://github.com/paulirish/html5-boilerplate/commits/build]]
-
-All conversation about it is going on in issue #16: [[http://github.com/paulirish/html5-boilerplate/issues/#issue/16]]
+All of this was just added to the boilerplate. Look in the build folder.
 
 ## How to Use
 
@@ -26,12 +26,18 @@ build your site:
 
 there are a few different build options:
 
-    ant build     # minor html optimizations (extra quotes removed). inline script/style minified 
+    ant build     # minor html optimizations (extra quotes removed). inline script/style minified (default)
     ant buildkit  # all html whitespace retained. inline script/style minified 
     ant minify    # above optimizations plus full html minification
     ant text      # same as build but without image (png/jpg) optimizing
 
-your build will be added to the `publish/` folder.
+Your build will be added to the `publish/` folder. **BOOM!** You're done.
+
+## Configuration
+
+You can override some configurable stuff in `build.properties`. All the default configuration is in `default.properties`. 
+
+You might also need to dig into the `build.xml` to make stuff happen. It's still a work in progress so this is not a place for newbs. :)
 
 ## Platforms
 
@@ -43,9 +49,9 @@ On linux/mac the image tasks assume you have jpegtran (part of the libjpeg-progs
 
 ## Future
 
-* allow more flexible inclusion of js and css  (right now css is hardcoded to only style.css)
+* allow more flexible inclusion of other css  (right now css is hardcoded to only style.css)
 * more flexible html files inclusion
-* user configuration
+* more documenation!
 
 
 ## Ports
