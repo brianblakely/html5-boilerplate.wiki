@@ -1,3 +1,13 @@
+<ul>
+   <li>Use <code>rel="prefetch"</code> for <a href="http://www.stevesouders.com/blog/2010/02/15/browser-performance-wishlist/#link_prefetch">documents to pre-fetch</a>.</li>
+    <li>Using border-radius with a border in Webkit? Try <a href="http://tumble.sneak.co.nz/post/928998513/fixing-the-background-bleed">-webkit-background-clip</a> to fix the bleed.</li>
+    <li>Write <a href="http://css-tricks.com/efficiently-rendering-css/">efficient CSS</a> for optimum browser performance.</li>
+    <li>Kick off your page-specific javascript <a href="http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/">based on your markup</a>.</li>
+    <li>Know your available <a href="http://paulirish.com/2009/browser-specific-css-hacks/">browser CSS hacks</a>.</li>
+    <li>Get your team hooked using the same <a href="http://molecularvoices.molecular.com/standards/">front-end coding standards and best practices.</a></li>
+    <li>Use <a href="http://microformats.org/wiki/Main_Page">Microformats</a> (via <a href="http://microformats.org/wiki/microdata">microdata</a>) for optimum search results <a href="http://googlewebmastercentral.blogspot.com/2009/05/introducing-rich-snippets.html">visibility</a>.</li>
+    <li>You can use the <a href="http://camendesign.com/code/developpeurs_sans_frontieres">body element as a wrapper</a>, so you need not use a div#container.</li>
+</ul>
 * [[CSS3please.com|http://css3please.com]] to assist in writing CSS3
 * [[css3pie.com|http://css3pie.com/]] and all the other [[HTML5 polyfills |http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills]]
 * Learn HTML5 elements better: [[HTML5 Doctor Glossary |http://html5doctor.com/glossary/]] and [[Dive Into HTML5 : semantic elements|http://diveintohtml5.org/semantics.html#new-elements]]
