@@ -2,7 +2,7 @@
 
 After you've cloned your fork of html5-boilerplate from github:
 
-    $ cd  html5-boilerplate/build
+    $ cd  html5-boilerplate
     $ sudo chmod a+x build/createproject.sh
 
 Once you've done this, createproject.sh can be run directly from the command line, like this:
