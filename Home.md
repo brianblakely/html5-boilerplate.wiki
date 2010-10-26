@@ -25,7 +25,6 @@
 
 ### Integration with other frameworks
 * [[960.gs]] how to use the 960gs with boilerplate
-* [[Blueprint]]
 * [[Compass| http://github.com/sporkd/compass-html5-boilerplate ]] a boilerplate fork written in compass
 * [[Less.js | http://github.com/DominikGuzei/flawless.css]] flawless.css : a boilerplate-based project using less.js
 
