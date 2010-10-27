@@ -54,6 +54,11 @@ following packages:
 
     brew install libjpeg optipng
 
+Using [MacPorts](http://www.macports.org/), install the following
+packages:
+
+    port install jpeg optipng
+
 #### On Ubuntu
 
 Using apt, install the following packages:
