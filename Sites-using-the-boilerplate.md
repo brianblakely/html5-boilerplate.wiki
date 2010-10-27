@@ -8,7 +8,3 @@
 * [[http://www.10-la-serie.ch/]]
 * [[http://sirupsen.com/]]
 * [[http://mothereffingtextshadow.com/]]
-
-
-### articles about building with it 
-* [[http://raventools.com/blog/building-the-new-raven-tools-marketing-site/]]
