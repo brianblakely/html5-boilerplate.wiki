@@ -43,3 +43,5 @@ These styles are used when the page is printed. In fact all browsers (IE6+) can 
 # Your questions
 
 #### edit this page and ask your own questions below and they will be answered.
+
+## Is this thing HTML4 / XHTML compatible?
