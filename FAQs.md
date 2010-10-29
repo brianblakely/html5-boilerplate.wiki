@@ -35,6 +35,8 @@ Remove the two lines of jQuery stuff from the `index.html` and the little bit in
 
 If `document.write()` is executed after the page's HTML has been read, it breaks your page. Whenever this happens, it's very frustrating. This bit of code prevents that from happening, but it gives you a regular expression that you can use to whitelist any specific scripts to do the native `document.write()`. If you've never had a problem with `document.write()` blowing away your page, feel free to delete this. :)
 
+If you're adding Google Maps to a page, that script actually uses document.write(). Sad, I know.. So to enable such a thing, you just change `/docwriteregexwhitelist/.test(q)` to `/maps\.gstatic./.test(q)` and that specific document.write() will be let through. 
+
 ## What are print styles and why do you need them?
 
 These styles are used when the page is printed. In fact all browsers (IE6+) can support the `@media print {` syntax within a file. Boilerplate ships with a set of styles that reduce complexity and make the printed page more obvious.
@@ -45,3 +47,5 @@ These styles are used when the page is printed. In fact all browsers (IE6+) can 
 #### edit this page and ask your own questions below and they will be answered.
 
 ## Is this thing HTML4 / XHTML compatible?
+
+Why sure it is. The markup is a bit more friendly to validation in HTML4, but with enough tweaks you can make it validate fine in either. An important thing to point out is that the browser doesn't really care which doctype you have (just as long as you have one). It won't render a page differently just because you switch it from the html5 doctype to XHTML. So it's only for declaring your relationship with the validator.
