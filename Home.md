@@ -18,6 +18,7 @@
 * [[.htaccess]] -  intro and how to use settings inside .htaccess to improve Apache server performance
 * [[nginx.conf]] -  intro and how to use settings inside nginx.conf to improve nginx server performance
 * [[Version Control with Cachebusting]] - intro and how to use ?v=1
+* [[Grails UiPerformance Plugin | http://www.grails.org/plugin/ui-performance]] - A Grails plugin that aims at addressing some of the 14 rules from Steve Souders and the Yahoo performance team.
 
 
 ### Experiments:
