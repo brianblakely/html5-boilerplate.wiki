@@ -1,8 +1,8 @@
 ### sites using boilerplate in the wild
-* [[http://www.oi.co.za/]]
+* [[Ogilvy South Africa|http://www.oi.co.za/]]
 * [[http://www.waiterontheway.biz]]
 * [[http://coleman.depaul.edu/]]
-* [[http://lostworldsfairs.com/]]
+* [[Lost Worlds Fairs |http://lostworldsfairs.com/]] IE9 typography demo site 
 * [[http://mocc.pnca.edu]]
 * [[http://cal.pnca.edu]]
 * [[http://www.10-la-serie.ch/]]
@@ -11,9 +11,8 @@
 * [[http://www.mixamail.com/]]
 * [[http://www.thseedscolorado.com/]]
 * [[http://www.whodribbled.com/]]
-* [[http://yourfuckingpollingplace.com/]]
-* [[http://farbicka.com/]]
+* [[http://yourfuckingpollingplace.com/]] for voting.
 * [[http://conceptspace.at/]]
-* [[http://keynoteux.com/]]
-* [[http://www.heritageofscotland.com/]]
+* [[Keynote UX |http://keynoteux.com/]] wireframing product
+* [[Heritage of Scotland |http://www.heritageofscotland.com/]] ecommerce
 * [[Chukar Cherries |http://www.chukar.com/]] ecommerce
