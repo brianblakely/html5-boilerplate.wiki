@@ -43,3 +43,4 @@
 * [[HTML5Boilerplate Extension for Contao|http://www.contao.org/extension-list/view/html5boilerplate.90053.en.html]]
 
 ## [[Sites using the boilerplate]]
+Add your site in there if you're using boilerplate and its Awesome. (Don't if its not awesome.. :)
