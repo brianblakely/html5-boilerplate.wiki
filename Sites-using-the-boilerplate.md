@@ -7,7 +7,7 @@
 * [[http://cal.pnca.edu]]
 * [[http://www.10-la-serie.ch/]]
 * [[http://sirupsen.com/]]
-* [[http://mothereffingtextshadow.com/]]
+* [[mother effing text-shadow.com |http://mothereffingtextshadow.com/]]
 * [[http://www.mixamail.com/]]
 * [[http://www.thseedscolorado.com/]]
 * [[http://www.whodribbled.com/]]
@@ -16,3 +16,4 @@
 * [[http://conceptspace.at/]]
 * [[http://keynoteux.com/]]
 * [[http://www.heritageofscotland.com/]]
+* [[Chukar Cherries |http://www.chukar.com/]] ecommerce
