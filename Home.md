@@ -31,6 +31,7 @@
 * [[960.gs]] how to use the 960gs with boilerplate
 * [[Compass| http://github.com/sporkd/compass-html5-boilerplate ]] a boilerplate fork written in compass
 * [[Less.js | http://github.com/DominikGuzei/flawless.css]] flawless.css : a boilerplate-based project using less.js
+* [[Node.js & Expressjs | https://github.com/robrighter/node-boilerplate]] node-boilerplate : joins html5-boilerplate with Node.js, Expressjs and Socket.io
 
 ### HTML5 Boilerplate Themes for different CMSes
 * [[Wordpress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
