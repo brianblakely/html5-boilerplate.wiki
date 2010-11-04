@@ -37,6 +37,7 @@
 * [[Wordpress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
 * [[Wordpress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
 * [[Wordpress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
+* [[django template with boilerplate |https://github.com/HowlingEverett/django-html5boilerplate]]
 * [[Umbraco theme | http://our.umbraco.org/projects/starter-kits/html5-boilerplate-v091-html5-backbone-starter-kit]]
 * [[HTML5Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
 * [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
