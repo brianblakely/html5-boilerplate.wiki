@@ -23,8 +23,8 @@
 ### Experiments:
 * [[experimental]] - experimental boilerplate stuff you can try out
 
-
-
+### This looks great, but I don't think I can use all of it
+* If you think so, look into [[tips for customizing boilerplate]]
 
 ### Integration with other frameworks
 * [[960.gs]] how to use the 960gs with boilerplate
