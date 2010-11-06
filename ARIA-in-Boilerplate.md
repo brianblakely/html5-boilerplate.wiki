@@ -1,3 +1,3 @@
-http://sandbox.thewikies.com/html-templates/html5_aria_microdata.html
+[http://sandbox.thewikies.com/html-templates/html5_aria_microdata.html]
 
-http://pastie.org/877825
+[http://pastie.org/877825]
