@@ -42,5 +42,8 @@
 * [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
 * [[HTML5Boilerplate Extension for Contao|http://www.contao.org/extension-list/view/html5boilerplate.90053.en.html]]
 
+### Translations
+* [[Most of the docs in Francias |http://blog.mklog.fr/2010/11/06/introduction-a-html5-boilerplate/]]
+
 ## [[Sites using the boilerplate]]
 Add your site in there if you're using boilerplate and its Awesome. (Don't if its not awesome.. :)
