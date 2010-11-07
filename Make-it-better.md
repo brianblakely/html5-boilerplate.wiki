@@ -25,5 +25,6 @@
  * Use <a href="http://microformats.org/wiki/Main_Page">Microformats</a> (via <a href="http://microformats.org/wiki/microdata">microdata</a>) for optimum search results <a href="http://googlewebmastercentral.blogspot.com/2009/05/introducing-rich-snippets.html">visibility</a>.
  * You can use the <a href="http://camendesign.com/code/developpeurs_sans_frontieres">body element as a wrapper</a>, so you need not use a div#container.
 * [[How to make Android recognize Apple Touch Icons|http://www.ravelrumba.com/blog/android-apple-touch-icon/]]
-* Gecko-based browsers (Firefox, Flock) have a [[outline bug on buttons|https://github.com/paulirish/html5-boilerplate/issues/issue/94]]:[[Demo|http://jsfiddle.net/4U3yw/show/]]. The solution is to add:
-  `button:focus { outline-width:1px; outline-style:dotted; } button::-moz-focus-inner { padding:0; border:0; }`
+* Gecko-based browsers (Firefox, Flock) have a [[outline bug on buttons|https://github.com/paulirish/html5-boilerplate/issues/issue/94]]:([[demo|http://jsfiddle.net/4U3yw/show/]]). The solution is to add:
+  `button:focus { outline-width:1px; outline-style:dotted; } button::-moz-focus-inner { padding:0; border:0; }` 
+(Thanks [[Ivannikolic|github.com/ivannikolic]]
