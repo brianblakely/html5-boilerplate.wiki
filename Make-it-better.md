@@ -26,4 +26,4 @@
  * You can use the <a href="http://camendesign.com/code/developpeurs_sans_frontieres">body element as a wrapper</a>, so you need not use a div#container.
 * [[How to make Android recognize Apple Touch Icons|http://www.ravelrumba.com/blog/android-apple-touch-icon/]]
 * Gecko-based browsers (Firefox, Flock) have a [[outline bug on buttons.|https://github.com/paulirish/html5-boilerplate/issues/issue/94]]:[[Example for the bug|http://jsfiddle.net/4U3yw/show/]]. The solution is to add:
-  ' button:focus { outline-width:1px; outline-style:dotted; } button::-moz-focus-inner { padding:0; border:0; }'
+  `button:focus { outline-width:1px; outline-style:dotted; } button::-moz-focus-inner { padding:0; border:0; }`
