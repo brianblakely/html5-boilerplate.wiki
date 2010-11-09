@@ -46,4 +46,4 @@
 * [[Most of the docs in Francias |http://blog.mklog.fr/2010/11/06/introduction-a-html5-boilerplate/]]
 
 ## [[Sites using the boilerplate]]
-Add your site in there if you're using boilerplate and its Awesome. (Don't if its not awesome.. :)
+Add your site in there if you're using boilerplate and its Awesome. (Don't if it's not awesome.. :)
