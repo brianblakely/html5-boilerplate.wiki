@@ -78,7 +78,7 @@ Using apt, install the following packages:
 
 * allow more flexible inclusion of other css  (right now css is hardcoded to only style.css)
 * more flexible html files inclusion
-* more documenation!
+* more documentation!
 * check out issue [[#165 |https://github.com/paulirish/html5-boilerplate/issues#issue/165]] for everything that's planned for next version
 
 
