@@ -1,19 +1,17 @@
 ### sites using boilerplate in the wild
 * [[Ogilvy South Africa|http://www.oi.co.za/]]
 * [[Uniliver|http://unilever.com/]]
-* [[http://www.waiterontheway.biz]]
-* [[http://coleman.depaul.edu/]]
+* [[Waiter On The Way |http://www.waiterontheway.biz]] meal delivery service
+* [[Coleman Entrepreneurship Center at DePaul University|http://coleman.depaul.edu/]]
 * [[Lost Worlds Fairs |http://lostworldsfairs.com/]] IE9 typography demo site 
-* [[http://mocc.pnca.edu]]
-* [[http://cal.pnca.edu]]
-* [[http://www.10-la-serie.ch/]]
-* [[http://sirupsen.com/]]
+* [[museum of contemporary craft |http://mocc.pnca.edu]]
+* [[Pacific Northwest College of Art calendar |http://cal.pnca.edu]]
+* [[10, The TV Series|http://www.10-la-serie.ch/]]
 * [[mother effing text-shadow.com |http://mothereffingtextshadow.com/]]
-* [[http://www.mixamail.com/]]
-* [[http://www.thseedscolorado.com/]]
-* [[http://www.whodribbled.com/]]
-* [[http://yourfuckingpollingplace.com/]] for voting.
-* [[http://conceptspace.at/]]
+* [[T.H.Seeds Colorado |http://www.thseedscolorado.com/]]
+* [[Who Dribbled? |http://www.whodribbled.com/]]
+* [[http://yourfuckingpollingplace.com]] for voting.
+* [[ConceptSpace|http://conceptspace.at/]] austrian event venue
 * [[Keynote UX |http://keynoteux.com/]] wireframing product
 * [[Heritage of Scotland |http://www.heritageofscotland.com/]] ecommerce
 * [[Chukar Cherries |http://www.chukar.com/]] ecommerce
