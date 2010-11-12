@@ -17,3 +17,4 @@
 * [[Heritage of Scotland |http://www.heritageofscotland.com/]] ecommerce
 * [[Chukar Cherries |http://www.chukar.com/]] ecommerce
 * [[RiotCore&trade; |http://www.riotcore.com/]] social network for gamers
+* [[Ionopolis; |http://www.pocarisweat.co.id/ionopolis/]]. The first integrated social network gaming in Indonesia.
