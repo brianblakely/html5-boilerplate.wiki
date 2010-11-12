@@ -32,7 +32,7 @@
 * [[Less.js | http://github.com/DominikGuzei/flawless.css]] flawless.css : a boilerplate-based project using less.js
 * [[node-boilerplate | https://github.com/robrighter/node-boilerplate]] : joins html5-boilerplate with Node.js, Expressjs and Socket.io
 
-### HTML5 Boilerplate Themes for different CMSes
+### HTML5 Boilerplate Themes
 * [[Wordpress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
 * [[Wordpress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
 * [[Wordpress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
@@ -41,6 +41,7 @@
 * [[HTML5Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
 * [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
 * [[HTML5Boilerplate Extension for Contao|http://www.contao.org/extension-list/view/html5boilerplate.90053.en.html]]
+* [[HTML5 Boilerplate Template Bundle for TextMate|http://www.dontcom.com/post/1546820479/html5-boilerplate-textmate-template-bundles]]
 
 ### Translations
 * [[Most of the docs in Francias |http://blog.mklog.fr/2010/11/06/introduction-a-html5-boilerplate/]]
