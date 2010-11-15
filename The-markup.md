@@ -107,6 +107,8 @@ Next up we get some code from Yahoo which allows site profiling, like in Firebug
 #### analytics code.
 Finally we get the latest version of the Google Analytics tracking code, this latest version not only includes a few new handy tricks from an Analytics perspective but it also loads faster than the previous version. Google recommends that this script be placed at the top of the page, however it’s a matter of personal preference and whilst placing the script at the top will count users who don’t fully load the page, it does mean your page load time will take a slight hit, at least until anything shows on screen. At the bottom, the DOMContentLoaded event doesnt wait for the script to download anymore, so the page is definitely loading faster than had it been placed at the top. At the top you'd incur the max number of simultaneous connections of the browser.
 
+HTML5 Boilerplate is using the new Google Analytics async snippet so ga.js isn’t blocking. For more information, go to: http://code.google.com/apis/analytics/docs/tracking/asyncTracking.html
+
 
 # thanks!
 
