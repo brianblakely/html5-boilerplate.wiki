@@ -18,4 +18,4 @@
 * [[Chukar Cherries |http://www.chukar.com/]] ecommerce
 * [[RiotCore&trade; |http://www.riotcore.com/]] social network for gamers
 * [[Ionopolis |http://www.pocarisweat.co.id/ionopolis/]] The first integrated social network gaming in Indonesia.
-* [[http://microsoft.com/cloud]] Microsoft Cloud Power
+* [[Microsoft Cloud Power |http://microsoft.com/cloud]] Microsoft's cloud computing marketing site
