@@ -1,4 +1,4 @@
-* show your boilerplate pride in the doctype: `<!DOCTYPE html ✰> ` 
+* show your boilerplate pride in the doctype: `<!doctype html public "✰"> ` 
 * [[combine css media queries with js screen size detection?|http://github.com/paulirish/html5-boilerplate/issues/#issue/66]] or add a bunch of targeted [[hardboiled media queries|http://stuffandnonsense.co.uk/content/dl/2010/09/30/hardboiledmediaqueries.0.9.css]]
 * [[aural stylesheet|http://github.com/paulirish/html5-boilerplate/issues#issue/80]]
 * [[sticky footer|http://github.com/paulirish/html5-boilerplate/issues/#issue/117]]
