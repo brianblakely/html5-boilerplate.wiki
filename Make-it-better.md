@@ -27,3 +27,18 @@
 * Gecko-based browsers (Firefox, Flock) have a [[outline bug on buttons|https://github.com/paulirish/html5-boilerplate/issues/issue/94]]([[demo|http://jsfiddle.net/4U3yw/show/]]). The solution is to add:
   `button:focus { outline-width:1px; outline-style:dotted; } button::-moz-focus-inner { padding:0; border:0; }` 
 (Thanks [[Ivannikolic|http://github.com/ivannikolic]])
+
+
+
+## Right to left layout?
+In general, HTML5 Boilerplate is pretty agnostic when it comes to LTR and RTL but there are three places you want to consider
+
+
+1. <code>ul, ol { margin-left: 1.8em; }</code> this is the only case that is problematic, should either have a comented line below noting that for right-to-left designs this should be margin-right. or, make ol,ul a special case and not reset their margin.
+
+2. <code>pre { 
+  padding: 15px;   ...
+}</code>
+should also have <code>direction:ltr</code>. Code is 99.9% of the time LTR, no reason to make this a special RTL css line.
+
+3. <code>.ie6 legend, .ie7 legend { margin-left: -7px; }</code>, again, margin-right is needed for RTL pages. Can we just add margin-right:-7px? will it break anything if both margins where negative for the general case? legend is an un-stylable tag anyway.
