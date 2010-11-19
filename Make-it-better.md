@@ -11,7 +11,6 @@
 * [[Tell your users to Enable JavaScript | http://github.com/paulirish/html5-boilerplate/issues/closed#issue/115/comment/439219]]
 * [[Color considerations for printing | http://www.merttol.com/articles/css/too-light-for-print.html]]
 * Use Google's recommendations for SEO: [[the Google SEO Starter Guide |http://googlewebmastercentral.blogspot.com/2008/11/googles-seo-starter-guide.html]]
-* Use <a href="http://microformats.org/wiki/Main_Page">Microformats</a> (via <a href="http://microformats.org/wiki/microdata">microdata</a>) for optimum search results <a href="http://googlewebmastercentral.blogspot.com/2009/05/introducing-rich-snippets.html">visibility</a>
 * Dig into the new [[link relations|http://blog.whatwg.org/the-road-to-html-5-link-relations]]
 * Consider some opinionated [[web do's and web dont's |http://webdosanddonts.com/]]
 * To remove gloss from iPhone home screen rel value should be "apple-touch-icon-precomposed"
