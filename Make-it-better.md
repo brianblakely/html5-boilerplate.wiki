@@ -27,7 +27,8 @@
 * Gecko-based browsers (Firefox, Flock) have a [[outline bug on buttons|https://github.com/paulirish/html5-boilerplate/issues/issue/94]]([[demo|http://jsfiddle.net/4U3yw/show/]]). The solution is to add:
   `button:focus { outline-width:1px; outline-style:dotted; } button::-moz-focus-inner { padding:0; border:0; }` 
 (Thanks [[Ivannikolic|http://github.com/ivannikolic]])
-
+*  Use <a href="http://microformats.org/wiki/Main_Page">Microformats</a> (via <a href="http://microformats.org/wiki/microdata">microdata</a>) for optimum search results <a href="http://googlewebmastercentral.blogspot.com/2009/05/introducing-rich-snippets.html">visibility</a>
+* [[Stackoverflow: What should a developer know before building a public web site?|http://stackoverflow.com/questions/72394/what-should-a-developer-know-before-building-a-public-web-site]] great summaries.
 
 
 ## Right to left layout?
