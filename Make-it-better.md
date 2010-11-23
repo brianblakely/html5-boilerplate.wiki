@@ -29,6 +29,7 @@
 (Thanks [[Ivannikolic|http://github.com/ivannikolic]])
 *  Use <a href="http://microformats.org/wiki/Main_Page">Microformats</a> (via <a href="http://microformats.org/wiki/microdata">microdata</a>) for optimum search results <a href="http://googlewebmastercentral.blogspot.com/2009/05/introducing-rich-snippets.html">visibility</a>
 * [[Stackoverflow: What should a developer know before building a public web site?|http://stackoverflow.com/questions/72394/what-should-a-developer-know-before-building-a-public-web-site]] great summaries.
+* If you can, implement raw DEFLATE compression instead of GZIP; DEFLATE is faster and always results in a smaller output. [[Stackoverflow: Deflate compression browser compatibility and advantages over GZIP|http://stackoverflow.com/questions/1574168/deflate-compression-browser-compatibility-and-advantages-over-gzip]]. (Note: Apache's `mod_deflate` outputs GZIP)
 
 
 ## Right to left layout?
