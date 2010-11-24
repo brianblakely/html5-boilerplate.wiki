@@ -1,4 +1,5 @@
 ### sites using boilerplate in the wild
+* [[HTML5 Overview: MDC 2010 |http://staging.fusion-room.com/html5/]] John Smith: presentation
 * [[Ogilvy South Africa|http://www.oi.co.za/]]
 * [[Unilever|http://unilever.com/]]
 * [[Waiter On The Way |http://www.waiterontheway.biz]] meal delivery service
