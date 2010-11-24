@@ -1,5 +1,4 @@
 ### sites using boilerplate in the wild
-* [[HTML5 Overview: MDC 2010 |http://staging.fusion-room.com/html5/]] John Smith: presentation
 * [[Ogilvy South Africa|http://www.oi.co.za/]]
 * [[Unilever|http://unilever.com/]]
 * [[Waiter On The Way |http://www.waiterontheway.biz]] meal delivery service
@@ -16,6 +15,4 @@
 * [[Keynote UX |http://keynoteux.com/]] wireframing product
 * [[Heritage of Scotland |http://www.heritageofscotland.com/]] ecommerce
 * [[Chukar Cherries |http://www.chukar.com/]] ecommerce
-* [[RiotCore&trade; |http://www.riotcore.com/]] social network for gamers
 * [[Ionopolis |http://www.pocarisweat.co.id/ionopolis/]] The first integrated social network gaming in Indonesia.
-* [[Microsoft Cloud Power |http://microsoft.com/cloud]] Microsoft's cloud computing marketing site
