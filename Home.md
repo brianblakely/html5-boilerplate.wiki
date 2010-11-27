@@ -2,7 +2,7 @@
 
 ### [[Get Started!]]
 
-### The basics of boilerplate
+### The basics of Boilerplate
 * [[the markup]] - a walk through the techniques in the markup
 * [[the style]] - a walk through the techniques in the stylesheets
 * [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it's used for and why
@@ -19,8 +19,7 @@
 * [[nginx.conf]] -  intro and how to use settings inside nginx.conf to improve nginx server performance
 * [[Version Control with Cachebusting]] - intro and how to use ?v=1
 
-
-### Experiments:
+### Experiments
 * [[experimental]] - experimental boilerplate stuff you can try out
 
 ### This looks great, but I don't think I can use all of it
@@ -32,7 +31,7 @@
 * [[Less.js | http://github.com/DominikGuzei/flawless.css]] flawless.css : a boilerplate-based project using less.js
 * [[node-boilerplate | https://github.com/robrighter/node-boilerplate]] : joins html5-boilerplate with Node.js, Expressjs and Socket.io
 
-### HTML5 Boilerplate Themes
+### HTML5 Boilerplate themes
 * [[Wordpress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
 * [[Wordpress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
 * [[Wordpress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
@@ -42,6 +41,9 @@
 * [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
 * [[HTML5Boilerplate Extension for Contao|http://www.contao.org/extension-list/view/html5boilerplate.90053.en.html]]
 * [[HTML5 Boilerplate Template Bundle for TextMate|http://www.dontcom.com/post/1546820479/html5-boilerplate-textmate-template-bundles]]
+
+### Mobile branch
+[[Reference Sheet for Mobile Platforms]]
 
 ### Translations
 * [[Most of the docs in Francias |http://blog.mklog.fr/2010/11/06/introduction-a-html5-boilerplate/]]
