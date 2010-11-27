@@ -10,3 +10,9 @@
 * **Screen Size:** 3.5" (8.9 cm) @ 326 ppi
 * **Screen Resolution:** 640 x 960 px
 
+
+### Palm Pre 2
+* ** Operating System: ** WebOS 2.0
+* **Browser:** Webkit-based
+* **Screen Size:** 3.1" (7.9 cm)
+* **Screen Resolution:** 320 × 480 px
