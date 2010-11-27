@@ -40,4 +40,7 @@ h2. HTC:
 | HTC Desire | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
 | Droid Incredible | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
 
+
+_Note for editors: this page is in textile format (as opposed to the usual markdown format) to allow for easy table formatting_
+
 _Some data taken from [[Wikipedia|http://en.wikipedia.org/wiki/List_of_displays_by_pixel_density]] under the [[Creative Commons Attribution-ShareAlike License|http://creativecommons.org/licenses/by-sa/3.0/]]._
