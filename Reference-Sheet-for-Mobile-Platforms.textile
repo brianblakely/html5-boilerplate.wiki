@@ -1,0 +1,13 @@
+This is an attempt to compile a list of relevant specifications for all modern smart phones and mobile internet devices. It is primarily for a quick reference sheet when trying to target a specific platform with [CSS media queries](http://www.w3.org/TR/2010/CR-css3-mediaqueries-20100727/).
+
+h2. Apple:
+
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* |
+| iPhone (Original, 3G, 3GS) | iOS 1.0 - 4.2.1 | Mobile Safari | 3.5" (8.9 cm) | 320 × 480 px @ 162ppi |
+| iPhone 4 | iOS 4.0 - 4.2.1 | Mobile Safari | 3.5" (8.9 cm) | 640 x 960 px @ 326ppi |
+| iPad | iOS 4.0 - 4.2.1 | Mobile Safari | 9.7" (25 cm) | 1024 x 768 px @ 132ppi |
+
+h2. Palm:
+
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* |
+| Pre 2 | WebOS 2.0 | Webkit-based | 3.1" (7.9 cm) | 320 × 480 px @ 186ppi |
