@@ -33,8 +33,8 @@ h2. HTC:
 | HTC Wildfire | - | - | 3.2" (8.1 cm) | 240 x 320 px | 125ppi |
 | HTC Touch (Diamond, Pro) | - | - | 2.8" (7.1 cm) | 480 x 640 px | 286ppi |
 | HTC Touch HD | - | - | 3.8" (9.7 cm) | 480 x 800 px | 202ppi |
-| HTC Touch Diamond2 | - | - | 3.2" (8.1 cm) | 480 x 800 px | 292ppi |
-| HTC Touch Pro2 | - | - | 3.6" (9.1 cm) | 480 x 800 px | 259ppi |
+| HTC Touch Diamond2 | Windows Mobile 6.5 | IE(Internet Explorer) Mobile 6 | 3.2" (8.1 cm) | 480 x 800 px | 292ppi |
+| HTC Touch Pro2 | Windows Mobile 6.5 | IE(Internet Explorer) Mobile 6 | 3.6" (9.1 cm) | 480 x 800 px | 259ppi |
 | HTC (Tattoo, Touch2, Wizard) | - | - | 2.8" (7.1 cm) | 240 x 320 px | 143ppi |
 | HTC (HD2, Evo) | - | - | 4.3" (10.9cm) | 480 x 800 px | 217ppi |
 | HTC Desire | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
