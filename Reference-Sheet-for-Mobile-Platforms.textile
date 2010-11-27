@@ -25,4 +25,25 @@ h2. RIM:
 | Tour (9630) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
 | Bold (9650, 9700 , 9780) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
 
+h2. HTC:
+
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
+| Google Nexus One | - | - | 3.7" | 480×800 |  |252
+| HTC Dream | - | - | 3.2" | 320×480 |  |181
+| HTC Magic | - | - | 3.2" | 320×480 |  |181
+| HTC Hero | - | - | 3.2" | 320×480 |  |181
+| HTC Wildfire | - | - | 3.2" | 240x320 |  |125
+| HTC Touch Diamond | - | - | 2.8" | 480×640 |  |286
+| HTC Touch Pro | - | - | 2.8" | 480×640 |  |286
+| HTC Touch HD | - | - | 3.8" | 480×800 |  |202
+| HTC Touch Diamond2 | - | - | 3.2" | 480×800 |  |292
+| HTC Touch Pro2 | - | - | 3.6" | 480×800 |  |259
+| HTC Tattoo | - | - | 2.8" | 240×320 |  |143
+| HTC Touch2 | - | - | 2.8" | 240×320 |  |143
+| HTC Wizard | - | - | 2.8" | 240×320 |  |143
+| HTC HD2 | - | - | 4.3" | 480×800 |  |217
+| HTC Evo | - | - | 4.3" | 480×800 |  |217
+| HTC Desire | - | - | 3.7" | 480×800 |  |252
+| Droid Incredible | - | - | 3.7" | 480x800 |  |252
+
 _Some data taken from [[Wikipedia|http://en.wikipedia.org/wiki/List_of_displays_by_pixel_density]] under the [[Creative Commons Attribution-ShareAlike License|http://creativecommons.org/licenses/by-sa/3.0/]]._
