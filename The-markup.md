@@ -1,10 +1,10 @@
-### IE html tag classes
+### IE `html` tag classes
 
 A series of ‘if’ statements detecting the IE browser version and applying the relevant class to the html tag. The benefit of this is it allows CSS fixes for specific IE version without hacks such as:
 
     div.this_element { float:right; margin-top: 10px; *margin-top: 5px; }
 
-Which are commonly used to overcome bugs in the IE6 rendering engine and can be replaced, when using Modernizr, with:
+Hacks like these are commonly used to overcome bugs in the IE6 rendering engine. If you're using Modernizr, you can replace these hacks like so:
 
     div.this_element { float:right; margin-top: 10px; }
     .ie6 div.this_element { margin-top: 5px; }
@@ -13,22 +13,22 @@ Which are commonly used to overcome bugs in the IE6 rendering engine and can be 
 
 * This fixes a [file blocking issue](http://webforscher.wordpress.com/2010/05/20/ie-6-slowing-down-ie-8/) discovered by Stoyan Stefanov and Markus Leptien.
 * It avoids an empty comment that also fixes the above issue.
-* CMSes like Wordpress and Drupal use the body class more heavily. This makes integrating there a touch simpler
-* It doesn't validate in html4 but is fine in html5. Deal with it.
-* It plays nicely with a technique to kick off your page-specific javascript [based on your markup](http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/).
+* CMSes like Wordpress and Drupal use the body class more heavily. This makes integrating there a touch simpler.
+* It doesn't validate as HTML4 but does validate as HTML5. Deal with it.
+* It plays nicely with a technique to kick off your page-specific Javascript [based on your markup](http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/).
 * It uses the same element as Modernizr (and Dojo). That feels nice.
 
 If the extra comments around that last tag look weird to you, blame Dreamweaver, which chokes on normal !IE conditional comments.
 
-### Making sure the latest version of IE is used
+### Make sure the latest version of IE is used
 
-Versions 8 and 9 of Internet Explorer contain multiple rendering engines, this means that it’s possible to get stuck with a rendering engine other than the latest, so to fix this:
+Versions 8 and 9 of Internet Explorer contain multiple rendering engines. So even if a site visitor is using IE8 or IE9, it’s possible that they're not using the latest rendering engine their browser contains. To fix this, use:
 
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
 
-The meta tag simply tells the IE rending engine that; firstly, it should be using the latest, or edge, version of the IE rending enviroment, and that secondly, if already installed, it should use the Chrome frame’s rending engine. This just ensures that anyone browsing your site in IE is treated to the best possible user experience that their browser can offer.
+The meta tag tells the IE rendering engine two things: first, it should use the latest, or edge, version of the IE rendering environment; second, if already installed, it should use the Chrome frame’s rendering engine. This meta tag ensures that anyone browsing your site in IE is treated to the best possible user experience that their browser can offer.
 
-This line breaks validation. The Chromeframe part won't work inside a conditional comment. You can avoid this by using the apache/nginx/IIS/lighthttpd configuration to send these as headers instead. But if you're really concerned about validation you might want to also read [[Validating: X-UA-Compatible |http://groups.google.com/group/html5boilerplate/browse_thread/thread/6d1b6b152aca8ed2#]]
+This line breaks validation, and the Chromeframe part won't work inside a conditional comment. One workaround is to use the apache/nginx/IIS/lighthttpd configuration to send these as headers instead. You also might want to read [[Validating: X-UA-Compatible |http://groups.google.com/group/html5boilerplate/browse_thread/thread/6d1b6b152aca8ed2#]]
 
 ### Mobile Viewport – Creating a mobile version
 
@@ -36,7 +36,7 @@ The next key line that’s worth looking at is the Viewport meta tag:
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-As the comments above it (see the commented and online versions of the boilerplate) explain there are a few different options that you can use with this meta tag, if you’re interested you can find out more at j.mp/mobileviewport (the Apple developer docs).
+As the comments above it (see the commented and online versions of the boilerplate) explain, there are a few different options that you can use with this meta tag. You can find out more in [the Apple developer docs](http://j.mp/mobileviewport).
 
 ### The two icons
 
@@ -45,74 +45,74 @@ The next few lines reference both the favicon and apple touch icon:
     <link rel="shortcut icon" href="/favicon.ico">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-Both of these are used by multiple browsers and devices. The favicon.ico file is used on tabs, in title bars and bookmark menus of all the major browsers whilst the Apple Touch icon is used on all Apple’s iOS devices as well as by some, ironically enough, Android devices.
+Both of these are used by multiple browsers and devices. The favicon.ico file is used on tabs, in title bars and bookmark menus of all the major browsers. The Apple Touch icon is used on all Apple’s iOS devices and (ironically) some Android devices.
 
-If you put the icon files in the root of the domain, you can delete these… Unless you want this to show up for Android. Android 2.2 needs the hardcoded reference to the touch-icon. If you want to support Android 2.1 too, you’ll even have to use `rel="apple-touch-icon-precomposed"`. Read [more about this on Rob’s blog](http://www.ravelrumba.com/blog/android-apple-touch-icon/).
+If you put the icon files in the root of the domain, you can delete these lines. Unless you want this to show up for Android. Android 2.2 needs the hardcoded reference to the touch-icon. If you want to support Android 2.1 too, you’ll even have to use `rel="apple-touch-icon-precomposed"`. Read [more about this on Rob’s blog](http://www.ravelrumba.com/blog/android-apple-touch-icon/).
 
-The 'shortcut icon' reference can safely be removed from the HTML if it’s in the root, unless you want it to work in Seamonkey. Mathias [wrote some more about `rel="shortcut icon"`](http://mathiasbynens.be/notes/rel-shortcut-icon), if you’re interested.
+The 'shortcut icon' reference can safely be removed from the HTML if it’s in the root, unless you want it to work in Seamonkey. Mathias Bynens [wrote some more about `rel="shortcut icon"`](http://mathiasbynens.be/notes/rel-shortcut-icon), if you’re interested.
 
 ### CSS Media and Caching
 
-The CSS link is fairly straight-forward though it is worth mentioning that the media=”all” tag is implied simply by not including it. The interesting part of this link is the use of a query string ?v=1 on the end of the CSS url. This serves to force the browser to refresh its cache of the CSS each time this number is incremented as, so far as the browser can tell, a different file is being served.
+The CSS link is fairly straight-forward though it is worth mentioning that the media="all" tag is implied simply by not including it. The interesting part of this link is the use of a query string ?v=1 on the end of the CSS URL. This forces the browser to refresh its cache of the CSS file each time this number is incremented, because, as far as the browser can tell, a different file is being served.
 
-This trick comes into its own when dealing with a site where regular updates to the CSS are commonplace and ensures that users are always seeing the latest version of the CSS, just be sure to increment the version number when you upload the new version of your stylesheet.  
+This trick is particularly useful for sites where regular updates to the CSS are commonplace. You'll ensure that users are always seeing the latest version of the CSS if you increment the version number when you upload the new version of your stylesheet.  
 
-To read more on this.. click [[Version Control with Cachebusting]]
+Read more about this technique: [[Version Control with Cachebusting]]
 
-### handheld css
+### Handheld CSS
 
 The second stylesheet reference is there for mobile browsers, like Opera Mini (the lighter-weight younger brother of Opera Mobile), which aren’t as feature rich as the Mobile Safari and Android mobile browsers. This stylesheet is for anyone who’s still stuck on WAP, spare a thought.
 
-### Modernizr, Javascript and HTML class’
+### Modernizr, Javascript and HTML classes
 
-Modernizr is a Javascript library which hooks into the class attribute of the html tag (Line 2 in both versions of the boilerplate) and generates some useful classes as well as setting up all browsers to handle HTML5.
+Modernizr is a Javascript library which hooks into the class attribute of the `html` tag (Line 2 in both versions of the boilerplate), generates some useful classes, and sets up all browsers to properly render HTML5 elements.
 
-You would be forgiven for wondering why the HTML5 Shiv or Shim project hasn’t been included in this template, after all it uses Javascript to fix the issues IE and others have with rending HTML5. Actually the HTML5 Shiv is included, it’s a part of the Modernizr project, but that’s not all Modernizr does.
+(Wondering why the [HTML5 Shiv](https://code.google.com/p/html5shiv/) project, which uses Javascript to fix the issues IE and others have with rendering HTML5, hasn’t been included in the boilerplate? The HTML5 Shiv is actually incorporated into Modernizr.)
 
-#### `no-js`
-I prefer writing explicit styles for the user without javascript. Most of my sites expect javascript so that would mean prefixing a good 60% of my sites with .js. Alternatively I can have a few targeted .no-js overrides and tackle that case. More here: [[http://paulirish.com/2009/avoiding-the-fouc-v3/]] and [[http://paulirish.com/2009/avoiding-the-fouc-v3/#comment-34951]]
+### `no-js`
 
-As well as improving HTML5 support, Modernizr also adds a series of class names to the html tag, where it initially says no-js, according to the browsers support for CSS3 and HTML5. This allows you to target parts of your CSS at only supporting browsers, leaving the rest to serve the plainer, albeit functional, version.
+I prefer writing explicit styles for the user without Javascript. Most of my sites expect Javascript so that would mean prefixing a good 60% of my CSS selectors with `.js`. Alternatively I can have a few targeted `.no-js` overrides and tackle that case. More here: [[http://paulirish.com/2009/avoiding-the-fouc-v3/]] and [[http://paulirish.com/2009/avoiding-the-fouc-v3/#comment-34951]]
 
-The Modernizr script is the only Javascript file loaded at the top of the document simply to keep page load times down, if a script is slow to load from an external server, it may cause the whole page to hang, this is avoided by calling any Javascript at the end of the page. That said, the Modernizr script *needs* to run before the browser begins rendering the page so that browsers lacking support for some of the new HTML5 elements are able to handle them properly.
+As well as improving HTML5 support, Modernizr also adds a series of class names to the `html` tag, where it initially says `no-js`, according to the browsers support for CSS3 and HTML5. This allows you to target parts of your CSS at only supporting browsers, leaving the rest to serve the plainer, albeit functional, version.
+
+In general, in order to keep page load times to a minimum, it's best to call any Javascript at the end of the page -- because if a script is slow to load from an external server, it may cause the whole page to hang. That said, the Modernizr script *needs* to run *before* the browser begins rendering the page, so that browsers lacking support for some of the new HTML5 elements are able to handle them properly. Therefore the Modernizr script is the only Javascript file loaded at the top of the document.
 
 # After the Head Tag
 
 ### The content of the boilerplate
 
-The central part of the boilerplate template is pretty much empty. Paul Irish, one of the creators, explains that this is intentional in order to make the boilerplate suitable for both web page and web app development.
+The central part of the boilerplate template is pretty much empty. This is intentional, in order to make the boilerplate suitable for both web page and web app development.
 
 ### The Javascript
 
-
 #### Google CDN for jQuery
-Towards the bottom of the page we find the final few lines of code, beginning with the jQuery library. Regardless of which Javascript library you make use of in your projects it is well worth the time and effort to look up and reference the Google CDN (Content Developer Network) version. In part because your users may already have this version cached in their browsers and also because the CDN will be far faster then your server could ever even dream of being.  More on [[6,953 reasons why I still let Google host jQuery for me |http://encosia.com/2010/09/15/6953-reasons-why-i-still-let-google-host-jquery-for-me/]]
 
-**Why not version `/1/` so you always get the latest version?** The `/1/` version is [[only cached for 1 hour |http://paulirish.com/2009/caching-and-googles-ajax-libraries-api/]]. Also there can be breaking changes in jQuery 1.5 or whatever. You will want to deliberately upgrade your users. 
+Towards the bottom of the page we find the final few lines of code, beginning with the jQuery library. Regardless of which Javascript library you use in your projects, it is well worth the time and effort to look up and reference the Google CDN (Content Developer Network) version. Your users may already have this version cached in their browsers, and Google's CDN is likely far faster than your server. More on [[6,953 reasons why I still let Google host jQuery for me |http://encosia.com/2010/09/15/6953-reasons-why-i-still-let-google-host-jquery-for-me/]]
 
+**Why not version `/1/` so you always get the latest version?**
 
-**Note:** We load a protocol-independent absolute path of jQuery so you're good to go on secure and non-secure pages. This works on all browsers as long as there is no redirection to a different url after switching protocols.
+The `/1/` version is [[only cached for 1 hour |http://paulirish.com/2009/caching-and-googles-ajax-libraries-api/]]. Also there can be breaking changes in jQuery 1.5 or whatever. You will want to deliberately upgrade your users. 
+
+**Note:** We load a protocol-independent absolute path of jQuery so you're good to go on secure and non-secure pages. This works on all browsers as long as there is no redirection to a different URL after switching protocols.
 
 The following line provides the page with a fallback should the CDN version of the jQuery library not be available, likely only if you are offline or developing from a `file://` protocol.
-
 
 The next few line of code wrapped within the IE conditional statement:
 
     <script src="js/dd_belatedpng.js">
 
-Are a common fix for the IE6 issue with .png images, again if you aren’t bothered about supporting IE6 you can drop this part like a hot potato. If you do want so support IE6 then you can find more information on using this fix over at [[Diller Design|http://www.dillerdesign.com/experiment/DD_belatedPNG/]]. This PNGfix also includes the code to correctly cache background images: (the `document.execCommand( 'BackgroundImageCache', false, true );` thing.. it's already in DD_belatedPNG.
+are a common fix for the IE6 issue with .png images. Again, if you don't need to support IE6, you can drop this part like a hot potato. If you do want so support IE6 then you can find more information on using this fix over at [[Diller Design|http://www.dillerdesign.com/experiment/DD_belatedPNG/]]. This PNGfix also includes the code to correctly cache background images: (the `document.execCommand( 'BackgroundImageCache', false, true );` thing.. it's already in DD_belatedPNG.
 
 Next up we get some code from Yahoo which allows site profiling, like in Firebug or the Safari/Chrome developer panel, but which works cross-browser, including IE6-7.
 
-#### analytics code.
-Finally we get the latest version of the Google Analytics tracking code, this latest version not only includes a few new handy tricks from an Analytics perspective but it also loads faster than the previous version. Google recommends that this script be placed at the top of the page, however it’s a matter of personal preference and whilst placing the script at the top will count users who don’t fully load the page, it does mean your page load time will take a slight hit, at least until anything shows on screen. At the bottom, the DOMContentLoaded event doesnt wait for the script to download anymore, so the page is definitely loading faster than had it been placed at the top. At the top you'd incur the max number of simultaneous connections of the browser.
+#### Google Analytics Tracking Code
+
+Finally, we get the latest version of the Google Analytics tracking code. This latest version includes a few new handy tricks from an analytics perspective, and also loads faster than the previous version. Google recommends that this script be placed at the top of the page. Factors to consider: if you place this script at the top of the page, you'll be able to count users who don't fully load the page, and you'll incur the max number of simultaneous connections of the browser. If you place this script at the bottom of the page, your page load time will improve slightly, because the DOMContentLoaded event doesn't have to wait for the script to download.
 
 HTML5 Boilerplate is using the new Google Analytics async snippet so ga.js isn’t blocking. For more information, go to: http://code.google.com/apis/analytics/docs/tracking/asyncTracking.html
 
-
-# thanks!
+### Thanks!
 
 Much of this guide was extracted from [[an unofficial guide to html5 boilerplate |http://designreviver.com/articles/an-unofficial-guide-to-the-html5-boilerplate/]] -- thank you!
 
-
-*If you have also contributed to this guide.. please drop your name here:  Design Reviver, Paul Irish, Divya Manian *
+*If you have also contributed to this guide.. please drop your name here:  Design Reviver, Paul Irish, Divya Manian, Ruthie BenDor *
