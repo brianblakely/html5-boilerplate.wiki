@@ -27,6 +27,7 @@ h2. RIM:
 
 h2. HTC:
 
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
 | Google Nexus One | - | - | 3.7" | 480×800 | 252ppi |
 | HTC (Dream, Magic, Hero) | - | - | 3.2" | 320×480 | 181ppi |
 | HTC Wildfire | - | - | 3.2" | 240x320 | 125ppi |
