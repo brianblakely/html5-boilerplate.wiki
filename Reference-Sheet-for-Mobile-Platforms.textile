@@ -18,5 +18,11 @@ h2. Palm:
 | *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
 | Pre 2 | WebOS 2.0 | Webkit-based | 3.1" (7.9 cm) | 320 × 480 px | 186ppi |
 
+h2. RIM:
+
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
+| Curve 8900 | BlackBerry OS | BlackBerry Web Browser | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
+| Tour 9630 | BlackBerry OS | BlackBerry Web Browser | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
+| Bold (9650, 9700 , 9780) | BlackBerry OS | BlackBerry Web Browser | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
 
 _Some data taken from [[Wikipedia|http://en.wikipedia.org/wiki/List_of_displays_by_pixel_density]] under the [[Creative Commons Attribution-ShareAlike License|http://creativecommons.org/licenses/by-sa/3.0/]]._
