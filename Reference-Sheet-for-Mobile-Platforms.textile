@@ -17,3 +17,6 @@ h2. Palm:
 
 | *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* |
 | Pre 2 | WebOS 2.0 | Webkit-based | 3.1" (7.9 cm) | 320 × 480 px @ 186ppi |
+
+
+_Some data taken from [[Wikipedia|http://en.wikipedia.org/wiki/List_of_displays_by_pixel_density]] under the [[Creative Commons Attribution-ShareAlike License|http://creativecommons.org/licenses/by-sa/3.0/]]._
