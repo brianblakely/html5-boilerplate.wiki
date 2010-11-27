@@ -43,7 +43,7 @@
 * [[HTML5 Boilerplate Template Bundle for TextMate|http://www.dontcom.com/post/1546820479/html5-boilerplate-textmate-template-bundles]]
 
 ### Mobile branch
-[[Reference Sheet for Mobile Platforms]]
+* [[Reference Sheet for Mobile Platforms]]
 
 ### Translations
 * [[Most of the docs in Francias |http://blog.mklog.fr/2010/11/06/introduction-a-html5-boilerplate/]]
