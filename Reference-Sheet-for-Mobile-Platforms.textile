@@ -1,4 +1,4 @@
-This is an attempt to compile a list of relevant specifications for all modern smart phones and mobile internet devices. It is primarily for a quick reference sheet when trying to target a specific platform with [CSS media queries](http://www.w3.org/TR/2010/CR-css3-mediaqueries-20100727/).
+This is an attempt to compile a list of relevant specifications for all modern smart phones and mobile internet devices. It is primarily for a quick reference sheet when trying to target a specific platform with [[CSS media queries|http://www.w3.org/TR/2010/CR-css3-mediaqueries-20100727/]].
 
 h2. Apple:
 
