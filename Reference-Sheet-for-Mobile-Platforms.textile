@@ -2,21 +2,21 @@ This is an attempt to compile a list of relevant specifications for all modern s
 
 h2. Apple:
 
-| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* |
-| iPhone (Original, 3G, 3GS) | iOS 1.0 - 4.2.1 | Mobile Safari | 3.5" (8.9 cm) | 320 × 480 px @ 162ppi |
-| iPhone 4 | iOS 4.0 - 4.2.1 | Mobile Safari | 3.5" (8.9 cm) | 640 x 960 px @ 326ppi |
-| iPad | iOS 4.0 - 4.2.1 | Mobile Safari | 9.7" (25 cm) | 1024 x 768 px @ 132ppi |
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
+| iPhone (Original, 3G, 3GS) | iOS 1.0 - 4.2.1 | Mobile Safari | 3.5" (8.9 cm) | 320 × 480 px | 162ppi |
+| iPhone 4 | iOS 4.0 - 4.2.1 | Mobile Safari | 3.5" (8.9 cm) | 640 x 960 px | 326ppi |
+| iPad | iOS 4.0 - 4.2.1 | Mobile Safari | 9.7" (25 cm) | 1024 x 768 px | 132ppi |
 
 h2. Motorola:
 
-| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* |
-| Droid | Android | Webkit-based | 3.7" (9.4 cm) | 854 x 480 px @ 265 ppi |
-| Droid X | Android | Webkit-based | 4.3" (10.9cm) | 854 x 480 px @ 228 dpi |
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
+| Droid | Android | Webkit-based | 3.7" (9.4 cm) | 854 x 480 px | 265 ppi |
+| Droid X | Android | Webkit-based | 4.3" (10.9cm) | 854 x 480 px | 228 dpi |
 
 h2. Palm:
 
-| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* |
-| Pre 2 | WebOS 2.0 | Webkit-based | 3.1" (7.9 cm) | 320 × 480 px @ 186ppi |
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
+| Pre 2 | WebOS 2.0 | Webkit-based | 3.1" (7.9 cm) | 320 × 480 px | 186ppi |
 
 
 _Some data taken from [[Wikipedia|http://en.wikipedia.org/wiki/List_of_displays_by_pixel_density]] under the [[Creative Commons Attribution-ShareAlike License|http://creativecommons.org/licenses/by-sa/3.0/]]._
