@@ -7,6 +7,21 @@ h2. Apple:
 | iPhone 4 | iOS 4.0 - 4.2.1 | Mobile Safari | 3.5" (8.9 cm) | 640 x 960 px | 326ppi |
 | iPad | iOS 4.0 - 4.2.1 | Mobile Safari | 9.7" (25 cm) | 1024 x 768 px | 132ppi |
 
+h2. HTC:
+
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
+| Google Nexus One | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
+| HTC (Dream, Magic, Hero) | - | - | 3.2" (8.1 cm) | 320 x 480 px | 181ppi |
+| HTC Wildfire | - | - | 3.2" (8.1 cm) | 240 x 320 px | 125ppi |
+| HTC Touch (Diamond, Pro) | - | - | 2.8" (7.1 cm) | 480 x 640 px | 286ppi |
+| HTC Touch HD | - | - | 3.8" (9.7 cm) | 480 x 800 px | 202ppi |
+| HTC Touch Diamond2 | Windows Mobile 6.5 | IE(Internet Explorer) Mobile 6 | 3.2" (8.1 cm) | 480 x 800 px | 292ppi |
+| HTC Touch Pro2 | Windows Mobile 6.5 | IE(Internet Explorer) Mobile 6 | 3.6" (9.1 cm) | 480 x 800 px | 259ppi |
+| HTC (Tattoo, Touch2, Wizard) | - | - | 2.8" (7.1 cm) | 240 x 320 px | 143ppi |
+| HTC (HD2, Evo) | - | - | 4.3" (10.9cm) | 480 x 800 px | 217ppi |
+| HTC Desire | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
+| Droid Incredible | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
+
 h2. Motorola:
 
 | *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
@@ -24,21 +39,6 @@ h2. RIM BlackBerry:
 | Curve (8900) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
 | Tour (9630) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
 | Bold (9650, 9700 , 9780) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
-
-h2. HTC:
-
-| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
-| Google Nexus One | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
-| HTC (Dream, Magic, Hero) | - | - | 3.2" (8.1 cm) | 320 x 480 px | 181ppi |
-| HTC Wildfire | - | - | 3.2" (8.1 cm) | 240 x 320 px | 125ppi |
-| HTC Touch (Diamond, Pro) | - | - | 2.8" (7.1 cm) | 480 x 640 px | 286ppi |
-| HTC Touch HD | - | - | 3.8" (9.7 cm) | 480 x 800 px | 202ppi |
-| HTC Touch Diamond2 | Windows Mobile 6.5 | IE(Internet Explorer) Mobile 6 | 3.2" (8.1 cm) | 480 x 800 px | 292ppi |
-| HTC Touch Pro2 | Windows Mobile 6.5 | IE(Internet Explorer) Mobile 6 | 3.6" (9.1 cm) | 480 x 800 px | 259ppi |
-| HTC (Tattoo, Touch2, Wizard) | - | - | 2.8" (7.1 cm) | 240 x 320 px | 143ppi |
-| HTC (HD2, Evo) | - | - | 4.3" (10.9cm) | 480 x 800 px | 217ppi |
-| HTC Desire | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
-| Droid Incredible | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
 
 
 _Note for editors: this page is in textile format (as opposed to the usual markdown format) to allow for easy table formatting_
