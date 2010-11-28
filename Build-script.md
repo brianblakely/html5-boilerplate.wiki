@@ -1,11 +1,11 @@
-## What it does 
+## What it does
 
 * Combines and minifies javascript (via yui compressor)
 * Combines and minifies CSS
 * Optimizes JPGs and PNGs (with jpegtran & optipng)
 * Removes development only code (any remaining console.log files, profiling, test suite)
 * Basic to aggressive html minification (via htmlcompressor)
-* Revises the file names of your assets so that you can use heavy caching (1 year expires) because the filename will be different every deployment.
+* Revises the file names of your assets so that you can use heavy caching (1 year expires).
 * Updates your HTML to reference these new hyper-optimized CSS + JS files
 * Updates your HTML to use the minified jQuery instead of the development version
 
