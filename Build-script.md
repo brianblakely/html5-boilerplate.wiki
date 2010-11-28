@@ -1,13 +1,13 @@
 ## What it does 
 
-* combines and minifies javascript (via yui compressor)
-* combines and minifies css
-* optimizing jpgs and pngs (with jpegtran & optipng)
-* removes development only code (any remaining console.log's, profiling, test suite)
-* basic to agressive html minification (via htmlcompressor)
-* rev's the filenames of your assets so you can use heavy caching (1yr expires) because the filename will be different every deployment.
-* updates your HTML to references these new hyper-optimized css + js files.
-* updates your HTML to use the minified jQuery instead of the development version
+* Combines and minifies javascript (via yui compressor)
+* Combines and minifies CSS
+* Optimizes JPGs and PNGs (with jpegtran & optipng)
+* Removes development only code (any remaining console.log files, profiling, test suite)
+* Basic to aggressive html minification (via htmlcompressor)
+* Revises the file names of your assets so that you can use heavy caching (1 year expires) because the filename will be different every deployment.
+* Updates your HTML to reference these new hyper-optimized CSS + JS files
+* Updates your HTML to use the minified jQuery instead of the development version
 
 ### Check it out
 
@@ -15,23 +15,23 @@ All of this was just added to the boilerplate. Look in the build folder.
 
 ## How to Use
 
-navigate into the build folder:
+Navigate into the build folder:
 
     cd build
 
-build your site:
+Build your site:
 
     ant build
 
 
-there are a few different build options:
+There are a few different build options:
 
     ant build     # minor html optimizations (extra quotes removed). inline script/style minified (default)
     ant buildkit  # all html whitespace retained. inline script/style minified 
     ant minify    # above optimizations plus full html minification
     ant text      # same as build but without image (png/jpg) optimizing
 
-Your build will be added to the `publish/` folder. **BOOM!** You're done.
+Your build will be added to the `publish/` folder. **BOOM!** you're done.
 
 ## Configuration
 
@@ -49,11 +49,11 @@ You might also need to dig into the `build.xml` to make stuff happen. It's still
 
 ## Platforms
 
-It should work fine on windows, mac and linux. Being cross-platform is a goal
+It should work fine on Windows, Mac and Linux. Being cross-platform is a goal.
 
 ### Dependencies
 
-On linux/mac the image tasks assume you have jpegtran (part of the libjpeg-progs package [[http://www.ijg.org/ ]]) and optipng ([[http://optipng.sourceforge.net/]]) installed and on your path. The binaries are included for Windows users.
+On Linux/Mac, the image tasks assume you have jpegtran (part of the libjpeg-progs package [[http://www.ijg.org/ ]]) and optipng ([[http://optipng.sourceforge.net/]]) installed and on your path. The binaries are included for Windows users.
 
 #### On Mac OSX
 
@@ -76,10 +76,10 @@ Using apt, install the following packages:
 
 ## Future
 
-* allow more flexible inclusion of other css  (right now css is hardcoded to only style.css)
-* more flexible html files inclusion
-* more documentation!
-* check out issue [[#165 |https://github.com/paulirish/html5-boilerplate/issues#issue/165]] for everything that's planned for next version
+* Allow more flexible inclusion of other css  (right now css is hardcoded to only style.css)
+* More flexible html files inclusion
+* More documentation!
+* Check out issue [[#165 |https://github.com/paulirish/html5-boilerplate/issues#issue/165]] for everything that's planned for next version
 
 
 ## Ports
