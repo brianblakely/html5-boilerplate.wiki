@@ -15,6 +15,8 @@ All of this was just added to the boilerplate. Look in the build folder.
 
 ## How to Use
 
+Get [[Ant|http://ant.apache.org/]]! You probably have it if you're on mac or linux, on windows, grab [[WinAnt|http://code.google.com/p/winant/]]. Then open up a command line interface by doing Start Menu > Run > `cmd.exe`.  And of course, navigate to your project folder.
+
 Navigate into the build folder:
 
     cd build
