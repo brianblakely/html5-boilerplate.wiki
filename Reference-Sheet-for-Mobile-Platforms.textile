@@ -10,17 +10,22 @@ h2. Apple:
 h2. HTC:
 
 | *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
-| Google Nexus One | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
-| HTC (Dream, Magic, Hero) | - | - | 3.2" (8.1 cm) | 320 x 480 px | 181ppi |
-| HTC Wildfire | - | - | 3.2" (8.1 cm) | 240 x 320 px | 125ppi |
-| HTC Touch (Diamond, Pro) | - | - | 2.8" (7.1 cm) | 480 x 640 px | 286ppi |
-| HTC Touch HD | - | - | 3.8" (9.7 cm) | 480 x 800 px | 202ppi |
+| Google Nexus One | Android 2.1-2.2.1 | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
+| HTC Dream | Android 1.0-1.6 | - | 3.2" (8.1 cm) | 320 x 480 px | 181ppi |
+| HTC Magic | Android 1.6-2.2.1 | - | 3.2" (8.1 cm) | 320 x 480 px | 181ppi |
+| HTC Hero | Android 1.5-2.1 | - | 3.2" (8.1 cm) | 320 x 480 px | 181ppi |
+| HTC Wildfire | Android 2.1 | - | 3.2" (8.1 cm) | 240 x 320 px | 125ppi |
+| HTC Touch (Diamond, Pro) | Windows Mobile 6.1 | - | 2.8" (7.1 cm) | 480 x 640 px | 286ppi |
+| HTC Touch HD | Windows Mobile 6.1 | - | 3.8" (9.7 cm) | 480 x 800 px | 202ppi |
 | HTC Touch Diamond2 | Windows Mobile 6.5 | IE(Internet Explorer) Mobile 6 | 3.2" (8.1 cm) | 480 x 800 px | 292ppi |
 | HTC Touch Pro2 | Windows Mobile 6.5 | IE(Internet Explorer) Mobile 6 | 3.6" (9.1 cm) | 480 x 800 px | 259ppi |
-| HTC (Tattoo, Touch2, Wizard) | - | - | 2.8" (7.1 cm) | 240 x 320 px | 143ppi |
-| HTC (HD2, Evo) | - | - | 4.3" (10.9cm) | 480 x 800 px | 217ppi |
-| HTC Desire | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
-| Droid Incredible | - | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
+| HTC Tattoo | Android 1.6 | - | 2.8" (7.1 cm) | 240 x 320 px | 143ppi |
+| HTC Touch2 | Windows Mobile 6.5 | - | 2.8" (7.1 cm) | 240 x 320 px | 143ppi |
+| HTC Wizard | Windows Mobile 5.0 | - | 2.8" (7.1 cm) | 240 x 320 px | 143ppi |
+| HTC HD2 | Windows Mobile 6.5 | - | 4.3" (10.9cm) | 480 x 800 px | 217ppi |
+| HTC Evo | Android 2.2 | - | 4.3" (10.9cm) | 480 x 800 px | 217ppi |
+| HTC Desire | Android 2.1-2.2 | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
+| Droid Incredible | Android 2.1-2.2 | - | 3.7" (9.4 cm) | 480 x 800 px | 252ppi |
 
 h2. Motorola:
 
