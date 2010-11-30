@@ -9,6 +9,7 @@
 * [[FAQs]] - Some questions that come up often
 * [[Make it Better]] - Tips and techniques to make it better
 * [[Internationalization Tips]] - Things to watch out for when using languages other than English
+* [[Notes on using PNG]] - Things to consider while using PNG images. 
 
 ### Build tools *(beta)*
 * [[build script]] - intro and how to use the build script
