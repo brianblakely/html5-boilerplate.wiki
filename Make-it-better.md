@@ -43,13 +43,3 @@ In general, HTML5 Boilerplate is pretty agnostic when it comes to LTR and RTL bu
 should also have <code>direction:ltr</code>. Code is 99.9% of the time LTR, no reason to make this a special RTL css line.
 
 3. <code>.ie6 legend, .ie7 legend { margin-left: -7px; }</code>, again, margin-right is needed for RTL pages. Can we just add margin-right:-7px? will it break anything if both margins where negative for the general case? legend is an un-stylable tag anyway.
-
-## Internet Explorer 6 Alternative Transparency Solutions
-
-Boilerplate is currently equipped with dd_belatedPNG by default which allows developers to quickly apply transparency for PNGs in Internet Explorer 6. That said, it is a VML approach and if you were to build an application that had hundreds of images, the amount of processing for IE6 may become a performance bottleneck. Below are a few alternative solutions for achieving transparency for your PNGs in Internet Explorer 6: 
-
-### Scope the selector in dd_belatedPNG()
-### Use pngquant to transform PNG
-### Edit the BKGD attribute in the PNG
-
-By using [TweakPNG](http://entropymine.com/jason/tweakpng/) you are able to edit the BKGD attribute of a png. By default, when viewing a transparent PNG in IE6, you will see a grey-blue background. With TweakPNG, you're able to control that colour. Only in some situations where the PNG is on a solid background will this solution be viable. The benfits of using this approach IE6 won't have the nasty grey-blue background anymore and you can keep the PNG at 32-bit. The downside to this approach is having to resave the PNG using TweakPNG -- this could be a maintenance nightmare if there are frequent changes in your images.
