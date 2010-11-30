@@ -11,6 +11,7 @@
 * The conditional comments around  the html tag and the conditional include of support for transparent pngs at the bottom should be sufficient in the HTML.  
 * In the CSS, just remove all selectors that start with .ie6.
 * If you've given up on IE6 users, you should [[prompt for chromeframe install|http://www.chromium.org/developers/how-tos/chrome-frame-getting-started#TOC-Detecting-Google-Chrome-Frame-and-P]] so other people get the benefit of upgraded users.
+
 ## I can't get EmulateIE8 mode to work in IE9 Beta
 The use of conditional comments on the HTML tag seem to trigger IE9 Beta to only render on IE9 Standards mode. If you want to use EmulateIE8 mode, use the conditional comments on the body tag. 
 
