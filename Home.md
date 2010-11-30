@@ -8,6 +8,7 @@
 * [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it's used for and why
 * [[FAQs]] - Some questions that come up often
 * [[Make it Better]] - Tips and techniques to make it better
+* [[Internationalization Tips]] - Things to watch out for when using languages other than English
 
 ### Build tools *(beta)*
 * [[build script]] - intro and how to use the build script
