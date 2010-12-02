@@ -17,6 +17,7 @@
 * [[Heritage of Scotland |http://www.heritageofscotland.com/]] ecommerce
 * [[Chukar Cherries |http://www.chukar.com/]] ecommerce
 * [[Ionopolis |http://www.pocarisweat.co.id/ionopolis/]] The first integrated social network gaming in Indonesia.
+* [[Ben the Bodyguard |http://benthebodyguard.com/]] Protecting your passwords, photos, contacts and other sensitive stuff on your iPhone® or iPod touch®
 
 
 *This page may be edited from time to time by the project leads.*
