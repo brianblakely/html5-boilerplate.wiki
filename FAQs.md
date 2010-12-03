@@ -2,6 +2,7 @@
 * boilerplate ships with some default configuration for **web servers** like  [[.htaccess]] ,  [[web.config]] and [[nginx.conf]]
 * **Modernizr** detects HTML5 and CSS3 features and adds classes to the html tag to let you style accordingly. [[http://modernizr.com/docs/]]
 * the `?v=2` thing in the asset URLs freak you out? read [[Version Control with Cachebusting]]
+
 ## Why is the URL for jQuery without "http""?
 - Read more about [protocol-relative URLs](http://paulirish.com/2010/the-protocol-relative-url/)
 
