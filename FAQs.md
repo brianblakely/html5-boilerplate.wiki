@@ -10,7 +10,6 @@
 * But of course! [[Here are some details on integrating 960.gs with HTML5 Boilerplate.|http://github.com/paulirish/html5-boilerplate/wiki/960.gs]]
 
 ## If I don't want to support IE6 and I don't want my sites to be IE6 compatible so I can make them lighter, what parts should I remove?
-
 * The conditional comments around  the html tag and the conditional include of support for transparent pngs at the bottom should be sufficient in the HTML.  
 * In the CSS, just remove all selectors that start with .ie6.
 * If you've given up on IE6 users, you should [[prompt for chromeframe install|http://www.chromium.org/developers/how-tos/chrome-frame-getting-started#TOC-Detecting-Google-Chrome-Frame-and-P]] so other people get the benefit of upgraded users.
@@ -19,34 +18,30 @@
 The use of conditional comments on the HTML tag seem to trigger IE9 Beta to only render on IE9 Standards mode. If you want to use EmulateIE8 mode, use the conditional comments on the body tag. 
 
 ## Why is the analytics code at the bottom? Google recommends we put it in the head
-
 * The advantage to placing it in the head is that you will track a users' pageview even if they leave the page before it has been fully loaded. Putting the code at the bottom keeps all the scripts together and reinforces that scripts at the bottom are the right move.
 * There could be some cases where very customized analytics is in place and you want that level of control and visibility. But that is not the 80% case. If you are an analytics power user than I'm sure you can adjust the script as necessary. 
 
 ## How should script.js and plugin.js be used? What should go in these files?
-
 Script.js should hold your primary application script. It might make sense to store it in an [[object literal and execute it based on body classes| http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/]]. 
 
 Plugins I use for jQuery plugins and other 3rd party scripts myself. I put the jQuery plugins inside of the `(function($){ ... })(jQuery);` closure to make sure they're in the jQuery namespace safety blanket, especially if they were written by more amateur developers. See also [[jQuery Plugin Authoring|http://docs.jquery.com/Plugins/Authoring#Getting_Started]]
 
 ## What is profiling, and how do I use it, why do I want it?
-
 [Firebug](http://michaelsync.net/2007/09/10/firebug-tutorial-logging-profiling-and-commandline-part-ii) and [Chrome Dev tools](http://www.chromium.org/devtools/google-chrome-developer-tools-tutorial#profiles) offer profiling, but there is no easy way to profile IE6 and IE7. The YUI profiling script that is integrated can identify parts of your code that take an extra long time to run. If you're focused on providing the most responsive experience possible (you should be!) then profiling should be part of your development workflow. Boilerplate ships with the profiler watching the jQuery object, but you should change the `config.js` to have it monitor a more appropriate object or method.
 
 ## What if I want a different JavaScript Library?
-
 Remove the two lines of jQuery stuff from the `index.html` and the little bit inside `plugins.js`. I think you can handle that. :)
 
 ## What is the `document.write()` catch stuff?
-
 If `document.write()` is executed after the page's HTML has been read, it breaks your page. Whenever this happens, it's very frustrating. This bit of code prevents that from happening, but it gives you a regular expression that you can use to whitelist any specific scripts to do the native `document.write()`. If you've never had a problem with `document.write()` blowing away your page, feel free to delete this. :)
 
 If you're adding Google Maps to a page, that script actually uses document.write(). Sad, I know.. So to enable such a thing, you just change `/docwriteregexwhitelist/.test(q)` to `/maps\.gstatic./.test(q)` and that specific document.write() will be let through. 
 
 ## What are print styles and why do you need them?
-
 These styles are used when the page is printed. In fact all browsers (IE6+) can support the `@media print {` syntax within a file. Boilerplate ships with a set of styles that reduce complexity and make the printed page more obvious.
 
+## Have you considered head.js?
+We have been looking into it. You can keep your eyes peeled on [this issue](https://github.com/paulirish/html5-boilerplate/issues#issue/229) for updates.
 
 # Your questions
 
