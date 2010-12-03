@@ -1,7 +1,7 @@
 # Notes on using PNGs
 [Here are some useful image optimization techniques](http://www.slideshare.net/stoyan/image-optimization-for-the-web-at-phpworks-presentation). There are some things to keep in mind while using PNG image format. 
 
-PNG comes in two flavours; 8-bit and 32-bit. [8-bit pngs with transparency are recognized mostly by IE6](http://blogs.sitepoint.com/2007/09/18/png8-the-clear-winner/), while transparent 32-bit PNG are not. So, you can do two things with transparent/semi-transparent 32-bit PNG images for IE6:
+PNG comes in two flavours; 8-bit and 32-bit. [8-bit pngs with transparency are recognized mostly by IE6](http://blogs.sitepoint.com/2007/09/18/png8-the-clear-winner/), while transparent 32-bit PNG are not. So, you can do one of three things with transparent/semi-transparent 32-bit PNG images for IE6:
 
 1. Convert to 8-bit PNGs
 2. Use the included DD_BelatedPNG script to render them correctly.
