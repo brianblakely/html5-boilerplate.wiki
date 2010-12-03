@@ -31,7 +31,7 @@ Plugins I use for jQuery plugins and other 3rd party scripts myself. I put the j
 
 ## What is profiling, and how do I use it, why do I want it?
 
-Firebug and Chrome Dev tools offer profiling, but there is no easy way to profile IE6 and IE7. The YUI profiling script that is integrated can identify parts of your code that take an extra long time to run. If you're focused on providing the most responsive experience possible (you should be!) then profiling should be part of your development workflow. Boilerplate ships with the profiler watching the jQuery object, but you should change the `config.js` to have it monitor a more appropriate object or method.
+[Firebug](http://michaelsync.net/2007/09/10/firebug-tutorial-logging-profiling-and-commandline-part-ii) and [Chrome Dev tools](http://www.chromium.org/devtools/google-chrome-developer-tools-tutorial#profiles) offer profiling, but there is no easy way to profile IE6 and IE7. The YUI profiling script that is integrated can identify parts of your code that take an extra long time to run. If you're focused on providing the most responsive experience possible (you should be!) then profiling should be part of your development workflow. Boilerplate ships with the profiler watching the jQuery object, but you should change the `config.js` to have it monitor a more appropriate object or method.
 
 ## What if I want a different JavaScript Library?
 
