@@ -2,6 +2,8 @@
 * boilerplate ships with some default configuration for **web servers** like  [[.htaccess]] ,  [[web.config]] and [[nginx.conf]]
 * **Modernizr** detects HTML5 and CSS3 features and adds classes to the html tag to let you style accordingly. [[http://modernizr.com/docs/]]
 * the `?v=2` thing in the asset URLs freak you out? read [[Version Control with Cachebusting]]
+## Why is the URL for jQuery without "http""?
+- Read more about [protocol-relative URLs](http://paulirish.com/2010/the-protocol-relative-url/)
 
 ## Can I integrate [[960.gs|http://960.gs/]] with HTML5 Boilerplate?
 * But of course! [[Here are some details on integrating 960.gs with HTML5 Boilerplate.|http://github.com/paulirish/html5-boilerplate/wiki/960.gs]]
