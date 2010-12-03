@@ -1,6 +1,7 @@
 # HTML5 Boilerplate Documentation *(beta)*
 
 ### [[Get Started!]]
+* Read this before you begin tweaking with boilerplate.
 
 ### The basics of Boilerplate
 * [[the markup]] - a walk through the techniques in the markup
