@@ -3,6 +3,15 @@
 * **Modernizr** detects HTML5 and CSS3 features and adds classes to the html tag to let you style accordingly. [[http://modernizr.com/docs/]]
 * the `?v=2` thing in the asset URLs freak you out? read [[Version Control with Cachebusting]]
 
+## Help! My code with Boilerplate is not working!
+* Breathe in and out
+* Join our [mailing list](http://groups.google.com/group/html5boilerplate/)
+* Upload your code to [JsFiddle](http://jsfiddle.net/)
+* Write a mail to the mailing list explaining what you expect to happen, and what actually happens. Do not forget the link to your fiddle from the previous step! Voilá!
+
+## No Seriously, its Boilerplate's fault!
+* If that's the case, [submit an issue](https://github.com/paulirish/html5-boilerplate/issues) ASAP! Even better if you know the solution, as that would make it faster to fix (everyone wins!) 
+
 ## Why is the URL for jQuery without "http""?
 - Read more about [protocol-relative URLs](http://paulirish.com/2010/the-protocol-relative-url/)
 
