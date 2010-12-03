@@ -35,6 +35,7 @@
 * [[node-boilerplate | https://github.com/robrighter/node-boilerplate]] : joins html5-boilerplate with Node.js, Expressjs and Socket.io
 
 ### HTML5 Boilerplate themes
+* [[Wordpress Theme built with Compass (scss) and the Susy Grid Framework | https://github.com/jayroh/html5_boilerplate_wordpress]]
 * [[Wordpress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
 * [[Wordpress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
 * [[Wordpress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
