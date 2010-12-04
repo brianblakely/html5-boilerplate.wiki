@@ -30,17 +30,4 @@
 *  Use <a href="http://microformats.org/wiki/Main_Page">Microformats</a> (via <a href="http://microformats.org/wiki/microdata">microdata</a>) for optimum search results <a href="http://googlewebmastercentral.blogspot.com/2009/05/introducing-rich-snippets.html">visibility</a>
 * [[Stackoverflow: What should a developer know before building a public web site?|http://stackoverflow.com/questions/72394/what-should-a-developer-know-before-building-a-public-web-site]] great summaries.
 * If you can, implement raw DEFLATE compression instead of GZIP; DEFLATE is faster and always results in a smaller output. [[Stackoverflow: Deflate compression browser compatibility and advantages over GZIP|http://stackoverflow.com/questions/1574168/deflate-compression-browser-compatibility-and-advantages-over-gzip]]. (Note: Apache's `mod_deflate` outputs GZIP)
-* Use `table-layout: fixed` to make [large tables render faster](http://eriwen.com/css/use-the-table-layout-css-property-to-speed-up-table-rendering/)
-
-
-## Right to left layout?
-In general, HTML5 Boilerplate is pretty agnostic when it comes to LTR and RTL but there are three places you want to consider
-
-1. <code>ul, ol { margin-left: 1.8em; }</code> this is the only case that is problematic, should either have a comented line below noting that for right-to-left designs this should be margin-right. or, make ol,ul a special case and not reset their margin.
-
-2. <code>pre { 
-  padding: 15px;   ...
-}</code>
-should also have <code>direction:ltr</code>. Code is 99.9% of the time LTR, no reason to make this a special RTL css line.
-
-3. <code>.ie6 legend, .ie7 legend { margin-left: -7px; }</code>, again, margin-right is needed for RTL pages. Can we just add margin-right:-7px? will it break anything if both margins where negative for the general case? legend is an un-stylable tag anyway.
+* Use `table-layout: fixed` to make [large tables render faster](http://eriwen.com/css/use-the-table-layout-css-property-to-speed-up-table-rendering/
