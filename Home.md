@@ -17,10 +17,12 @@
 * [[createproject.sh]] bash script for creating a new project from the git clone easily.
 
 ### Web server configuration
-* [[web.config]] -  intro and how to use settings inside web.config to improve IIS server performance
-* [[.htaccess]] -  intro and how to use settings inside .htaccess to improve Apache server performance
-* [[nginx.conf]] -  intro and how to use settings inside nginx.conf to improve nginx server performance
-* [[Version Control with Cachebusting]] - intro and how to use ?v=1
+Boilerplate comes with some configuration files for web servers. They offer settings which aid in site performance. Below are guides on how to use them and what's inside each.
+
+* [[.htaccess]] -  for Apache
+* [[web.config]] -  for IIS
+* [[nginx.conf]] -  for nginx
+* [[Cachebusting|Version Control with Cachebusting]] - why and how to use ?v=1
 
 ### Experiments
 * [[experimental]] - experimental boilerplate stuff you can try out
