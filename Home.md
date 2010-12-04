@@ -28,6 +28,20 @@
 ### This looks great, but I don't think I can use all of it
 * If you think so, look into [[tips for customizing boilerplate]]
 
+### Mobile branch
+* [[Reference Sheet for Mobile Platforms]]
+
+### Translations
+* [[Most of the docs in Français |http://blog.mklog.fr/2010/11/06/introduction-a-html5-boilerplate/]]
+
+## [[Sites using the boilerplate]]
+Add your site in there if you're using boilerplate and its Awesome. (Don't if it's not awesome.. :)
+[[|http://ketan.m1t.in]]
+
+## Boilerplate Integrations (CMS, etc)
+
+
+
 ### Integration with other frameworks
 * [[960.gs]] how to use the 960gs with boilerplate
 * [[Compass| http://github.com/sporkd/compass-html5-boilerplate ]] a boilerplate fork written in compass
@@ -45,13 +59,3 @@
 * [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
 * [[HTML5Boilerplate Extension for Contao|http://www.contao.org/extension-list/view/html5boilerplate.90053.en.html]]
 * [[HTML5 Boilerplate Template Bundle for TextMate|http://www.dontcom.com/post/1546820479/html5-boilerplate-textmate-template-bundles]]
-
-### Mobile branch
-* [[Reference Sheet for Mobile Platforms]]
-
-### Translations
-* [[Most of the docs in Français |http://blog.mklog.fr/2010/11/06/introduction-a-html5-boilerplate/]]
-
-## [[Sites using the boilerplate]]
-Add your site in there if you're using boilerplate and its Awesome. (Don't if it's not awesome.. :)
-[[|http://ketan.m1t.in]]
