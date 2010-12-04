@@ -7,6 +7,12 @@ HTML5Boilerplate is pretty framework agnostic, but includes jQuery because it is
 * If you would like to update your Boilerplate CSS to a new version, remember to update your own stylesheet for any changes in the rules for media queries.
 * Make sure you call the default stylesheet first before calling your new stylesheet.
 
+## I don't want all this server settings, just the markup and CSS please.
+Just use the following files in your project:
+* index.html
+* css folder. 
+* js folder
+
 
  
 
