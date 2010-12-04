@@ -9,9 +9,9 @@ HTML5Boilerplate is pretty framework agnostic, but includes jQuery because it is
 
 ## I don't want all this server settings, just the markup and CSS please.
 Just use the following files in your project:
-* index.html
-* css folder. 
-* js folder
+*  index.html
+*  css folder. 
+*  js folder
 
 
  
