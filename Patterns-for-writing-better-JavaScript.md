@@ -1,6 +1,4 @@
-#JavaScript Patterns for Writing High Quality JavaScript
-
-For serious JavaScript coders who want to write high quality JavaScript, Stoyan Stefanov and Douglas Crockford have summarized some of the key topics and issues in their tutorials and books. Below is a preview list of items covered by them. At the bottom of the page, there are the references to their free tutorials and books.
+For serious JavaScript coders who want to code better, Stoyan Stefanov and Douglas Crockford have summarized some of the key topics and issues in their tutorials and books. Below is a preview list of items covered by them. At the bottom of the page, there are the references to their free tutorials and books.
 
 1. Writing Maintainable Code
 2. Minimizing Globals
