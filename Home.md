@@ -1,7 +1,7 @@
 # HTML5 Boilerplate Documentation *(beta)*
 
 ### [[Get Started!]]
-* Read this before you begin tweaking with boilerplate.
+* Read this before you begin tweaking the boilerplate.
 
 ### The basics of Boilerplate
 * [[the markup]] - a walk through the techniques in the markup
@@ -61,3 +61,7 @@ Add your site in there if you're using boilerplate and its Awesome. (Don't if it
 * [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
 * [[HTML5Boilerplate Extension for Contao|http://www.contao.org/extension-list/view/html5boilerplate.90053.en.html]]
 * [[HTML5 Boilerplate Template Bundle for TextMate|http://www.dontcom.com/post/1546820479/html5-boilerplate-textmate-template-bundles]]
+
+
+### Better web development
+* [[Patterns for writing better JavaScript]]
