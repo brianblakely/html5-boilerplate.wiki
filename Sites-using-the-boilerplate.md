@@ -2,7 +2,7 @@
 * [[Ogilvy South Africa|http://www.oi.co.za/]]
 * [[Unilever|http://unilever.com/]]
 * [[Banksimple|http://banksimple.com]]
-* [[Keep a Child Alive|buylife.org]]
+* [[Keep a Child Alive|http://buylife.org]]
 * [[Waiter On The Way |http://www.waiterontheway.biz]] meal delivery service
 * [[Coleman Entrepreneurship Center at DePaul University|http://coleman.depaul.edu/]]
 * [[Lost Worlds Fairs |http://lostworldsfairs.com/]] IE9 typography demo site 
