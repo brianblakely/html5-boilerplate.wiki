@@ -23,5 +23,6 @@
 * [[WebKit Clock|http://onotakehiko.com/webkitclock/]] World clock made entirely using modern web technologies. Simply stunning.
 * [[99designs.com |http://www.99designs.com/]] Crowdsourced Graphic Design
 * [[Twitter 2010: Year in Review|http://yearinreview.twitter.com/]]
+* [[Nokia C7 Belgium|http://www.c7.nokia.be/contests]]
 
 *This page may be edited from time to time by the project leads.*
