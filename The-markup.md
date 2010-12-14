@@ -93,9 +93,9 @@ Towards the bottom of the page we find the final few lines of code, beginning wi
 
 The `/1/` version is [[only cached for 1 hour |http://paulirish.com/2009/caching-and-googles-ajax-libraries-api/]]. Also there can be breaking changes in jQuery 1.5 or whatever. You will want to deliberately upgrade your users. 
 
-**Note:** We load a protocol-independent absolute path of jQuery so you're good to go on secure and non-secure pages. This works on all browsers as long as there is no redirection to a different URL after switching protocols.
+**Note:** We load a protocol-independent absolute path of jQuery so you're good to go on secure and non-secure pages. This works on all browsers as long as there is no redirection to a different URL after switching protocols. For more details on the technique, read [[The Protocol-relative URL |http://paulirish.com/2010/the-protocol-relative-url/]]. 
 
-The following line provides the page with a fallback should the CDN version of the jQuery library not be available, likely only if you are offline or developing from a `file://` protocol.
+The following line provides the page with a fallback should the CDN version of the jQuery library not be available, likely only if you are offline or developing from a `file://` protocol. Some users report things being quite slow while developing locally (or via a fileserver) with the `//` URL; if it pains you too much, add in the `http:` to the URL. The `unescape` trick is necessary for using this snippet while in an XHTML environment, otherwise you could just do `document.write('<script src="js/jquery-1.4.4.min.js"><\/script>')`.
 
 The next few line of code wrapped within the IE conditional statement:
 
