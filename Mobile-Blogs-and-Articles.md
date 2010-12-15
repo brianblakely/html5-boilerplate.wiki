@@ -11,3 +11,6 @@
 9. <a href="http://googlecode.blogspot.com/2009/09/gmail-for-mobile-html5-series-reducing.html" target="_blank">Reducing Startup Latency</a><br />
 10. <a href="http://googlecode.blogspot.com/2009/09/gmail-for-mobile-html5-series-css.html" target="_blank">CSS Transforms and Floaty Bars</a><br />
 
+<a href="http://davidbcalhoun.com/" target="_blank">David B. Calhoun - Developer Blog</a> - David Calhoun, frontend engineer working for Yahoo! Mobile team.
+<a href="http://waynepan.com/" target="_blank">Wayne Pan</a> - Wayne Pan, engineerworking for Google AdMob
+
