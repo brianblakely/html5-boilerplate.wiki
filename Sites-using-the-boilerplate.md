@@ -24,5 +24,7 @@
 * [[99designs.com |http://www.99designs.com/]] Crowdsourced Graphic Design
 * [[Twitter 2010: Year in Review|http://yearinreview.twitter.com/]]
 * [[Nokia C7 Belgium|http://www.c7.nokia.be/contests]]
+* [[Grocery Manufacturers Association|http://www.gmaonline.org/]]
+* [[Senior Service America, Inc.|http://www.seniorserviceamerica.org/]]
 
 *This page may be edited from time to time by the project leads.*
