@@ -31,3 +31,4 @@
 * [[Stackoverflow: What should a developer know before building a public web site?|http://stackoverflow.com/questions/72394/what-should-a-developer-know-before-building-a-public-web-site]] great summaries.
 * If you can, implement raw DEFLATE compression instead of GZIP; DEFLATE is faster and always results in a smaller output. [[Stackoverflow: Deflate compression browser compatibility and advantages over GZIP|http://stackoverflow.com/questions/1574168/deflate-compression-browser-compatibility-and-advantages-over-gzip]]. (Note: Apache's `mod_deflate` outputs GZIP)
 * Use `table-layout: fixed` to make [[large tables render faster|http://eriwen.com/css/use-the-table-layout-css-property-to-speed-up-table-rendering/]]
+* [[Fieldset nested in a list item bug in Firefox|http://snook.ca/archives/html_and_css/fieldset-nested-list-item-bug]] - description, test case and fix.
