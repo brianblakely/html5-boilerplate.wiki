@@ -23,6 +23,7 @@ Boilerplate comes an apache config. Others can be found in the [[server-configs 
 * [[web.config]] -  for IIS
 * [[nginx.conf]] -  for nginx
 * [[Cachebusting|Version Control with Cachebusting]] - why and how to use ?v=1
+* [[Security]] - always try to nail down your installation 
 
 ### Experiments
 * [[experimental]] - experimental boilerplate stuff you can try out
