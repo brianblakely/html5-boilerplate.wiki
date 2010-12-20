@@ -7,7 +7,8 @@ After you've cloned your fork of html5-boilerplate from github:
 
 Once you've done this, createproject.sh can be run directly from the command line, like this:
 
-    $ ./build/createproject.sh
+    $ cd build   
+    $ ./createproject.sh
 
 The terminal will prompt with this message: 
 
