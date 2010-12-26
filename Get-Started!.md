@@ -5,7 +5,7 @@ After you have downloaded the boilerplate zip file by clicking the funky Downloa
 ### HTML
 * If you are using templates, you may have to integrate it within that templating system. 
 * Link to the full URLs for CSS and JS files, especially if you are using templates, and the paths have sub-directories like : /omg/awes/index.php
-* The class to use on elements with transparent PNG background images is .png_bg If you want to use something else, make sure you edit DD_belatedPNG.fix('img, .png_bg'); with the class you want to use. 
+* The class to use on elements with transparent PNG background images is .png_bg. If you want to use something else, make sure you edit DD_belatedPNG.fix('img, .png_bg'); with the class you want to use. 
 * On production environment, you should remove the link to the profiling script. If you are comfortable using the command line, consider giving the [[Build Script]] a try to make it easier.  
 * Edit the Google Analytics snippet at the bottom with the analytics ID for your project (i.e. replace 'UA-XXXXX-X' with yours).  
 * If you are creating only static pages, then duplicate index.html as many times as you want (after you have adjusted it to your satisfaction), and then add your markup for each page. 
