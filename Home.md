@@ -35,7 +35,7 @@ Boilerplate comes an apache config. Others can be found in the [[server-configs 
 * [[Reference Sheet for Mobile Platforms]]
 
 ### Translations
-* [[Most of the docs in Français |http://blog.mklog.fr/2010/11/06/introduction-a-html5-boilerplate/]]
+* [[Most of the docs in Français |http://blog.mklog.fr/article/introduction-a-html5-boilerplate]]
 
 ## [[Sites using the boilerplate]]
 Add your site in there if you're using boilerplate and its Awesome. (Don't if it's not awesome.. :)
