@@ -49,6 +49,10 @@ If you're adding Google Maps to a page, that script actually uses document.write
 ## What are print styles and why do you need them?
 These styles are used when the page is printed. In fact all browsers (IE6+) can support the `@media print {` syntax within a file. Boilerplate ships with a set of styles that reduce complexity and make the printed page more obvious.
 
+## The phone numbers are looking twice as large and have a Skype highlight!
+
+Some of your users might have installed the Skype browser extension, which detects phone numbers and lets them automatically dial them with a click. Disabling change of style is documented [here](https://github.com/paulirish/html5-boilerplate/issues#issue/237). 
+
 ## Have you considered head.js?
 We have been looking into it. You can keep your eyes peeled on [this issue](https://github.com/paulirish/html5-boilerplate/issues#issue/229) for updates.
 
