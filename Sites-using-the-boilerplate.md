@@ -26,5 +26,6 @@
 * [[Nokia C7 Belgium|http://www.c7.nokia.be/contests]]
 * [[Grocery Manufacturers Association|http://www.gmaonline.org/]]
 * [[Senior Service America, Inc.|http://www.seniorserviceamerica.org/]]
+* [[Getting to work with new web technologies|http://stuff.contrast.ie/talks/newwebtech2010/]]
 
 *This page may be edited from time to time by the project leads.*
