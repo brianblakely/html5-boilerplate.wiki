@@ -20,6 +20,10 @@ Hacks like these are commonly used to overcome bugs in the IE6 rendering engine.
 
 If the extra comments around that last tag look weird to you, blame Dreamweaver, which chokes on normal !IE conditional comments.
 
+### Make sure your charset declaration is in the first 512 bytes
+
+As recommended by [the HTML5 spec](http://www.whatwg.org/specs/web-apps/current-work/complete/semantics.html#charset) (4.2.5.5 Specifying the document's character encoding), add your charset declaration early (before any ASCII art ;) to avoid a potential [encoding-related security issue](http://code.google.com/p/doctype/wiki/ArticleUtf7).
+
 ### Make sure the latest version of IE is used
 
 Versions 8 and 9 of Internet Explorer contain multiple rendering engines. So even if a site visitor is using IE8 or IE9, it’s possible that they're not using the latest rendering engine their browser contains. To fix this, use:
