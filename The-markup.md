@@ -20,9 +20,14 @@ Hacks like these are commonly used to overcome bugs in the IE6 rendering engine.
 
 If the extra comments around that last tag look weird to you, blame Dreamweaver, which chokes on normal !IE conditional comments.
 
-### Make sure your charset declaration is in the first 512 bytes
+### The order of charset, meta tags, and `<title>`...
 
-As recommended by [the HTML5 spec](http://www.whatwg.org/specs/web-apps/current-work/complete/semantics.html#charset) (4.2.5.5 Specifying the document's character encoding), add your charset declaration early (before any ASCII art ;) to avoid a potential [encoding-related security issue](http://code.google.com/p/doctype/wiki/ArticleUtf7).
+As recommended by [the HTML5 spec](http://www.whatwg.org/specs/web-apps/current-work/complete/semantics.html#charset) (4.2.5.5 Specifying the document's character encoding), add your charset declaration early (before any ASCII art ;) to avoid a potential [encoding-related security issue](http://code.google.com/p/doctype/wiki/ArticleUtf7) in IE. It should come in the first 512 bytes. 
+
+The charset should also come before the `<title>` tag, due to [[potential XSS vectors |http://code.google.com/p/doctype/wiki/ArticleUtf7]].
+
+The meta tag for compatibility mode needs to be before all elements except title & meta ([[source: msdn |http://msdn.microsoft.com/en-us/library/cc288325(VS.85).aspx]]) And that same meta tag, can only be invoked for Chrome Frame if it is within the [[first 1024 bytes |http://code.google.com/p/chromium/issues/detail?id=23003]].
+
 
 ### Make sure the latest version of IE is used
 
