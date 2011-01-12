@@ -14,7 +14,7 @@ The terminal will prompt with this message:
 
     To create a new html5-boilerplate project, enter a new directory name:
 
-Type the name of the new project you are creating, ideally in lowercase letters, with no spaces - this will be the directory name that your new project lives in. Press <enter> to continue.
+Type the name of the new project you are creating, ideally in lowercase letters, with no spaces - this will be the directory name that your new project lives in. Press Enter to continue.
 
 If you attempt to create a directory that already exists, createproject.sh will warn you and stop running. 
 
