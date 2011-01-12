@@ -41,9 +41,14 @@ h2. Palm:
 h2. RIM BlackBerry:
 
 | *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
-| Curve (8900) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
+| Curve (8900) | BlackBerry OS | Proprietary | 5.44" (13.82 cm) | 480 × 360 px | 246ppi |
 | Tour (9630) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
 | Bold (9650, 9700 , 9780) | BlackBerry OS | Proprietary | 2.44" (6.2 cm) | 480 × 360 px | 246ppi |
+
+h2. Samsung:
+
+| *Model* | *Operating System* | *Browser* | *Screen Size* | *Screen Resolution* | *Screen Density* |
+| Galaxy S (GT-I9000) | Android 2.1-2.2 | Webkit-based | 4" (10.08 cm) | 480 × 800 px | 233ppi |
 
 
 _Note for editors: this page is in textile format (as opposed to the usual markdown format) to allow for easy table formatting_
