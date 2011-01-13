@@ -110,7 +110,7 @@ The next few line of code wrapped within the IE conditional statement:
 
     <script src="js/dd_belatedpng.js">
 
-are a common fix for the IE6 issue with .png images. Again, if you don't need to support IE6, you can drop this part like a hot potato. If you do want so support IE6 then you can find more information on using this fix over at [[Diller Design|http://www.dillerdesign.com/experiment/DD_belatedPNG/]]. This PNGfix also includes the code to correctly cache background images: (the `document.execCommand( 'BackgroundImageCache', false, true );` thing.. it's already in DD_belatedPNG.
+are a common fix for the IE6 issue with .png images. Again, if you don't need to support IE6, you can drop this part like a hot potato. If you do want to support IE6 then you can find more information on using this fix over at [[Diller Design|http://www.dillerdesign.com/experiment/DD_belatedPNG/]]. This PNGfix also includes the code to correctly cache background images: (the `document.execCommand( 'BackgroundImageCache', false, true );` thing.. it's already in DD_belatedPNG.
 
 Next up we get some code from Yahoo which allows site profiling, like in Firebug or the Safari/Chrome developer panel, but which works cross-browser, including IE6-7.
 
