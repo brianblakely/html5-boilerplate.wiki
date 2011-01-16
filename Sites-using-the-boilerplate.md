@@ -12,6 +12,7 @@
 * [[mother effing text-shadow.com |http://mothereffingtextshadow.com/]]
 * [[T.H.Seeds Colorado |http://www.thseedscolorado.com/]]
 * [[Who Dribbled? |http://www.whodribbled.com/]]
+* [[W3Fools|http://w3fools.com]]
 * [[http://yourfuckingpollingplace.com]] for voting.
 * [[ConceptSpace|http://conceptspace.at/]] austrian event venue
 * [[Keynote UX |http://keynoteux.com/]] wireframing product
