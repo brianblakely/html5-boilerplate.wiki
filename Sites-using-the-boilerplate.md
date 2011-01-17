@@ -28,5 +28,7 @@
 * [[Grocery Manufacturers Association|http://www.gmaonline.org/]]
 * [[Senior Service America, Inc.|http://www.seniorserviceamerica.org/]]
 * [[Getting to work with new web technologies|http://stuff.contrast.ie/talks/newwebtech2010/]]
+* [[thatryan |http://thatryan.com/]]
+* [[BrowsingBetter |http://browsingbetter.com/]] Educate user to ditch IE
 
 *This page may be edited from time to time by the project leads.*
