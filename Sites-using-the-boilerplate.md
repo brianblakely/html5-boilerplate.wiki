@@ -30,5 +30,6 @@
 * [[Getting to work with new web technologies|http://stuff.contrast.ie/talks/newwebtech2010/]]
 * [[thatryan |http://thatryan.com/]]
 * [[BrowsingBetter |http://browsingbetter.com/]] Educate user to ditch IE
+* [[PicsCraft |http://picscraft.com/demo/]] Free Image Hosting Script
 
 *This page may be edited from time to time by the project leads.*
