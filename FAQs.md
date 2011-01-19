@@ -21,6 +21,8 @@
 ## If I don't want to support IE6 and I don't want my sites to be IE6 compatible so I can make them lighter, what parts should I remove?
 * The conditional comments around  the html tag and the conditional include of support for transparent pngs at the bottom should be sufficient in the HTML.  
 * In the CSS, just remove all selectors that start with .ie6.
+* There are a few style properties that start with `_` for the ie6 hack. You can kill those too, if you're feeling daring.
+* a `list-style-image:none` style that only is necessary for IE6 and IE7 is in the `nav ul` styles. ([issue #264](https://github.com/paulirish/html5-boilerplate/issues/closed#issue/263))
 * If you've given up on IE6 users, you should [[prompt for chromeframe install|http://www.chromium.org/developers/how-tos/chrome-frame-getting-started#TOC-Detecting-Google-Chrome-Frame-and-P]] so other people get the benefit of upgraded users.
 
 ## I can't get EmulateIE8 mode to work in IE9 Beta
