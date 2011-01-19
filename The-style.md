@@ -16,6 +16,7 @@
 *  Because of the reset, all headings do not have `font-weight: bold` on, so we define it here.
 * IE removes a scrollbar area if, the page is smaller than the viewport height, so when you click into a page which is longer, it appears as though there is a pixel shift but only a scrollbar appears on the right. So, `overflow-y: scroll` forces it to display the scrollbar even on pages which are smaller than the viewport height.
 * [[Remove the outlines for links when hovering or clicking|http://people.opera.com/patrickl/experiments/keyboard/test]]. Make it available only if it is tabbed into or gains keyboard focus. 
+* Clean up the treatment of navigation `ul, li`s. No margin or list-like styling. We also have to double-force `list-style-image:none;` for IE6 and 7 because they don't zero it out after the first `list-style:none;` combo.
 * Contents in `pre` scroll by default. `white-spacing` defined multiple times here are [[necessary|http://www.pathf.com/blogs/2008/05/formatting-quoted-code-in-blog-posts-css21-white-space-pre-wrap/]]. 
 * IE [[renders a scrollbar on empty textarea|http://www.sitepoint.com/blogs/2010/08/20/ie-remove-textarea-scrollbars/]] fields, so `overflow: auto` removes that. 
 * IE6 and IE7 render the `legend` element with some padding, so `margin-left: -7px;` reduces that space. 
