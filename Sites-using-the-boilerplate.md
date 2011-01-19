@@ -31,5 +31,6 @@
 * [[thatryan |http://thatryan.com/]]
 * [[BrowsingBetter |http://browsingbetter.com/]] Educate user to ditch IE
 * [[PicsCraft |http://picscraft.com/demo/]] Free Image Hosting Script
+* [[Nike Skateboarding |http://www.nikeskateboarding.com/]] includes store and all that.
 
 *This page may be edited from time to time by the project leads.*
