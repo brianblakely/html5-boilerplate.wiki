@@ -35,9 +35,6 @@ Script.js should hold your primary application script. It might make sense to st
 
 Plugins I use for jQuery plugins and other 3rd party scripts myself. I put the jQuery plugins inside of the `(function($){ ... })(jQuery);` closure to make sure they're in the jQuery namespace safety blanket, especially if they were written by more amateur developers. See also [[jQuery Plugin Authoring|http://docs.jquery.com/Plugins/Authoring#Getting_Started]]
 
-## What is profiling, and how do I use it, why do I want it?
-[Firebug](http://michaelsync.net/2007/09/10/firebug-tutorial-logging-profiling-and-commandline-part-ii) and [Chrome Dev tools](http://www.chromium.org/devtools/google-chrome-developer-tools-tutorial#profiles) offer profiling, but there is no easy way to profile IE6 and IE7. The YUI profiling script that is integrated can identify parts of your code that take an extra long time to run. If you're focused on providing the most responsive experience possible (you should be!) then profiling should be part of your development workflow. Boilerplate ships with the profiler watching the jQuery object, but you should change the `config.js` to have it monitor a more appropriate object or method.
-
 ## What if I want a different JavaScript Library?
 Remove the two lines of jQuery stuff from the `index.html` and the little bit inside `plugins.js`. I think you can handle that. :)
 
@@ -50,11 +47,16 @@ If you're adding Google Maps to a page, that script actually uses document.write
 These styles are used when the page is printed. In fact all browsers (IE6+) can support the `@media print {` syntax within a file. Boilerplate ships with a set of styles that reduce complexity and make the printed page more obvious.
 
 ## The phone numbers are looking twice as large and have a Skype highlight!
-
 Some of your users might have installed the Skype browser extension, which detects phone numbers and lets them automatically dial them with a click. Disabling change of style is documented [here](https://github.com/paulirish/html5-boilerplate/issues#issue/237). 
+
+## Help! IE does not seem to apply styles to :focus?!
+It is a [known issue](http://www.quirksmode.org/css/contents.html#t19) for IE8 and below. Try using either `:active` or [pseudo-focus script](http://james.padolsey.com/javascript/fixing-focus-in-internet-explorer/) to fix it.
 
 ## Have you considered head.js?
 We have been looking into it. You can keep your eyes peeled on [this issue](https://github.com/paulirish/html5-boilerplate/issues#issue/229) for updates.
+
+## What is profiling, and how do I use it, why do I want it?
+[Firebug](http://michaelsync.net/2007/09/10/firebug-tutorial-logging-profiling-and-commandline-part-ii) and [Chrome Dev tools](http://www.chromium.org/devtools/google-chrome-developer-tools-tutorial#profiles) offer profiling, but there is no easy way to profile IE6 and IE7. The YUI profiling script that is integrated can identify parts of your code that take an extra long time to run. If you're focused on providing the most responsive experience possible (you should be!) then profiling should be part of your development workflow. 
 
 # Your questions
 
