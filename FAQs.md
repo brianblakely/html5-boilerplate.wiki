@@ -24,7 +24,7 @@
 * If you've given up on IE6 users, you should [[prompt for chromeframe install|http://www.chromium.org/developers/how-tos/chrome-frame-getting-started#TOC-Detecting-Google-Chrome-Frame-and-P]] so other people get the benefit of upgraded users.
 
 ## I can't get EmulateIE8 mode to work in IE9 Beta
-The use of conditional comments on the HTML tag seem to trigger IE9 Beta to only render on IE9 Standards mode. If you want to use EmulateIE8 mode, use the conditional comments on the body tag. 
+The use of conditional comments on the HTML tag seem to trigger IE9 Beta to only render on IE9 Standards mode. If you want to use EmulateIE8 mode, use the conditional comments on the body tag. [[more in issue 125|https://github.com/paulirish/html5-boilerplate/issues/issue/125]]
 
 ## Why is the analytics code at the bottom? Google recommends we put it in the head
 * The advantage to placing it in the head is that you will track a users' pageview even if they leave the page before it has been fully loaded. Putting the code at the bottom keeps all the scripts together and reinforces that scripts at the bottom are the right move.
