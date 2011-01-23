@@ -78,11 +78,37 @@ Using apt, install the following packages:
 
 ## Future
 
+_So there was a big update in 3b9dd052fa48755366e07ee2dab812ef00260727 (jan 22, 2011) so look below for docs on that._
+
 * Allow more flexible inclusion of other css  (right now css is hardcoded to only style.css)
 * More flexible html files inclusion
 * More documentation!
 * Check out issue [[#165 |https://github.com/paulirish/html5-boilerplate/issues#issue/165]] for everything that's planned for next version
 
+
+## Build script revamp.
+
+You can now add multiple stylesheets to the project (defined in the project.properties file) and they will be concatenated into 1 file, with any default stylesheets defined in the default.properties file being added at the end.
+
+Adding new 'pages' (html, php, etc) is handled in the same way and the script should iterate through any files listed here and update the css / javascript references as per the original script
+
+We have also added the ability to define 'environments' for the build process as this fits in with the way I work. The original targets still exist, and run the same functions, however each target now has a prod, test and dev environment too. This has come at a as it requires using the ant-contrib library and due to the way Ant works you can no longer use the depends model, and the sub targets have to be called with antcall.
+
+#### Here is how the environments work:
+* dev - Increases build number, cleans and copies the build and optimises any images if the target originally did
+* test - Runs everything that the original target did, however it does not strip the console.log or profiling parts
+* prod (default) - Runs everything the original target did
+
+To run it you simply use `ant <target> -Denv=<environment>`
+
+    ant build -Denv=prod
+
+If you don't provide the env variable it will use the production environment
+
+#### random details
+* so all of mylibs min files go into /libs-xxx.min.js
+* all scripts/*.min.js go into scripts-xxx.min.js
+* and then those get smushed together into scripts-xxx.min.js again.
 
 ## Ports
 
