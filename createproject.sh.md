@@ -27,6 +27,6 @@ If all goes smoothly, you will see the following messages:
      Created Project: [name]
 
 
-Success! You now have a clean project to begin making the next HTML5 wunderkind demo!
+Success! **You now have a clean project to begin making the next HTML5 wunderkind demo!**
 
-
+It will be located in a folder that is a sibling to the `html5-boilerplate` folder.
