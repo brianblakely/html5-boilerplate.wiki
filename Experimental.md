@@ -7,3 +7,6 @@
 * [[sticky footer|http://github.com/paulirish/html5-boilerplate/issues/#issue/117]]
 * [[cache manifest|http://github.com/paulirish/html5-boilerplate/issues/#issue/81]]
 * [[iOS startup image|http://github.com/paulirish/html5-boilerplate/issues/#issue/159]]
+
+* move the .htaccess directives into the vhost config for slightly better apache performance
+  * [issue with the www redirect](https://github.com/paulirish/html5-boilerplate/issues#issue/226) was found with this, however.
