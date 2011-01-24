@@ -43,7 +43,8 @@ gzip_comp_level 2;
 gzip_min_length 1100;
 gzip_buffers     4 8k;
 gzip_proxied any;
-gzip_types text/html text/plain text/xml application/xml application/xml+rss text/css text/javascript application/javascript application/json;
+gzip_types text/html text/plain text/xml application/xml application/xml+rss
+           text/css text/javascript application/javascript application/json;
 
 gzip_static on;
  
