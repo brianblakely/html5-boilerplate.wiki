@@ -112,8 +112,6 @@ The next few line of code wrapped within the IE conditional statement:
 
 are a common fix for the IE6 issue with .png images. Again, if you don't need to support IE6, you can drop this part like a hot potato. If you do want to support IE6 then you can find more information on using this fix over at [[Diller Design|http://www.dillerdesign.com/experiment/DD_belatedPNG/]]. This PNGfix also includes the code to correctly cache background images: (the `document.execCommand( 'BackgroundImageCache', false, true );` thing.. it's already in DD_belatedPNG.
 
-Next up we get some code from Yahoo which allows site profiling, like in Firebug or the Safari/Chrome developer panel, but which works cross-browser, including IE6-7.
-
 #### Google Analytics Tracking Code
 
 Finally, we get the latest version of the Google Analytics tracking code. This latest version includes a few new handy tricks from an analytics perspective, and also loads faster than the previous version. Google recommends that this script be placed at the top of the page. Factors to consider: if you place this script at the top of the page, you'll be able to count users who don't fully load the page, and you'll incur the max number of simultaneous connections of the browser. If you place this script at the bottom of the page, your page load time will improve slightly, because the DOMContentLoaded event doesn't have to wait for the script to download.
