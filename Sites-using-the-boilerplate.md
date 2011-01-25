@@ -33,5 +33,6 @@
 * [[PicsCraft |http://picscraft.com/demo/]] Free Image Hosting Script
 * [[Nike Skateboarding |http://www.nikeskateboarding.com/]] includes store and all that.
 * [[Rogie’s Lab|http://lab.komodomedia.com/]] Rogie’s Laboratory, a series of HTML5/CSS3/JavaScript explosions.
+* [[1.21 Jiggawatts|http://1.21jiggawatts.com/]] My trilogy kicks your trilogy’s ass!
 
 *This page may be edited from time to time by the project leads.*
