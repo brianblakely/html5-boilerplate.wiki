@@ -62,55 +62,55 @@ The 'shortcut icon' reference can safely be removed from the HTML if it’s in t
 
 ### CSS Media and Caching
 
-The CSS link is fairly straight-forward though it is worth mentioning that the media="all" tag is implied simply by not including it. The interesting part of this link is the use of a query string ?v=1 on the end of the CSS URL. This forces the browser to refresh its cache of the CSS file each time this number is incremented, because, as far as the browser can tell, a different file is being served.
+The CSS link is fairly straight-forward though it is worth mentioning that `media="all"` is implied simply by not including it. The interesting part of this link is the use of a query string `?v=1` on the end of the CSS URL. This forces the browser to refresh its cache of the CSS file each time this number is incremented, because, as far as the browser can tell, a different file is being served.
 
-This trick is particularly useful for sites where regular updates to the CSS are commonplace. You'll ensure that users are always seeing the latest version of the CSS if you increment the version number when you upload the new version of your stylesheet.  
+This trick is particularly useful for sites where regular updates to the CSS are commonplace. You’ll ensure that users are always seeing the latest version of the CSS if you increment the version number when you upload the new version of your stylesheet.  
 
 Read more about this technique: [[Version Control with Cachebusting]]
 
 ### Handheld CSS
 
-The second stylesheet reference is there for mobile browsers, like Opera Mini (the lighter-weight younger brother of Opera Mobile), which aren’t as feature rich as the Mobile Safari and Android mobile browsers. This stylesheet is for anyone who’s still stuck on WAP, spare a thought.
+The second stylesheet reference is there for mobile browsers, like Opera Mini (the lighter-weight younger brother of Opera Mobile), which aren’t as feature-rich as the Mobile Safari and Android mobile browsers. This stylesheet is for anyone who’s still stuck on WAP, spare a thought.
 
 ### Modernizr, Javascript and HTML classes
 
-Modernizr is a Javascript library which hooks into the class attribute of the `html` tag (Line 2 in both versions of the boilerplate), generates some useful classes, and sets up all browsers to properly render HTML5 elements.
+Modernizr is a Javascript library which hooks into the class attribute of the opening `html` tag (Line 2 in both versions of the Boilerplate), generates some useful classes, and sets up all browsers to properly render HTML5 elements.
 
-(Wondering why the [HTML5 Shiv](https://code.google.com/p/html5shiv/) project, which uses Javascript to fix the issues IE and others have with rendering HTML5, hasn’t been included in the boilerplate? The HTML5 Shiv is actually incorporated into Modernizr.)
+(Wondering why the [HTML5 Shiv](https://code.google.com/p/html5shiv/) project, which uses JavaScript to fix the issues IE and others have with rendering HTML5, hasn’t been included in the boilerplate? The HTML5 Shiv is actually incorporated into Modernizr.)
 
 ### `no-js`
 
-I prefer writing explicit styles for the user without Javascript. Most of my sites expect Javascript so that would mean prefixing a good 60% of my CSS selectors with `.js`. Alternatively I can have a few targeted `.no-js` overrides and tackle that case. More here: [[http://paulirish.com/2009/avoiding-the-fouc-v3/]] and [[http://paulirish.com/2009/avoiding-the-fouc-v3/#comment-34951]]
+I prefer writing explicit styles for the user without JavaScript. Most of my sites expect JavaScript so that would mean prefixing a good 60% of my CSS selectors with `.js`. Alternatively I can have a few targeted `.no-js` overrides and tackle that case. More here: [[http://paulirish.com/2009/avoiding-the-fouc-v3/]] and [[http://paulirish.com/2009/avoiding-the-fouc-v3/#comment-34951]]
 
 As well as improving HTML5 support, Modernizr also adds a series of class names to the `html` tag, where it initially says `no-js`, according to the browsers support for CSS3 and HTML5. This allows you to target parts of your CSS at only supporting browsers, leaving the rest to serve the plainer, albeit functional, version.
 
 In general, in order to keep page load times to a minimum, it's best to call any Javascript at the end of the page -- because if a script is slow to load from an external server, it may cause the whole page to hang. That said, the Modernizr script *needs* to run *before* the browser begins rendering the page, so that browsers lacking support for some of the new HTML5 elements are able to handle them properly. Therefore the Modernizr script is the only Javascript file loaded at the top of the document.
 
-# After the Head Tag
+# After the `head` element
 
 ### The content of the boilerplate
 
 The central part of the boilerplate template is pretty much empty. This is intentional, in order to make the boilerplate suitable for both web page and web app development.
 
-### The Javascript
+### The JavaScript
 
 #### Google CDN for jQuery
 
-Towards the bottom of the page we find the final few lines of code, beginning with the jQuery library. Regardless of which Javascript library you use in your projects, it is well worth the time and effort to look up and reference the Google CDN (Content Developer Network) version. Your users may already have this version cached in their browsers, and Google's CDN is likely far faster than your server. More on [[6,953 reasons why I still let Google host jQuery for me |http://encosia.com/2010/09/15/6953-reasons-why-i-still-let-google-host-jquery-for-me/]]
+Towards the bottom of the page we find the final few lines of code, beginning with the jQuery library. Regardless of which JavaScript library you use in your projects, it is well worth the time and effort to look up and reference the Google CDN (Content Developer Network) version. Your users may already have this version cached in their browsers, and Google's CDN is likely far faster than your server. More on [[6,953 reasons why I still let Google host jQuery for me |http://encosia.com/2010/09/15/6953-reasons-why-i-still-let-google-host-jquery-for-me/]]
 
 **Why not version `/1/` so you always get the latest version?**
 
 The `/1/` version is [[only cached for 1 hour |http://paulirish.com/2009/caching-and-googles-ajax-libraries-api/]]. Also there can be breaking changes in jQuery 1.5 or whatever. You will want to deliberately upgrade your users. 
 
-**Note:** We load a protocol-independent absolute path of jQuery so you're good to go on secure and non-secure pages. This works on all browsers as long as there is no redirection to a different URL after switching protocols. For more details on the technique, read [[The Protocol-relative URL |http://paulirish.com/2010/the-protocol-relative-url/]]. 
+**Note:** We load a protocol-independent absolute path of jQuery so you’re good to go on secure and non-secure pages. This works on all browsers as long as there is no redirection to a different URL after switching protocols. For more details on the technique, read [[The Protocol-relative URL |http://paulirish.com/2010/the-protocol-relative-url/]]. 
 
 The following line provides the page with a fallback should the CDN version of the jQuery library not be available, likely only if you are offline or developing from a `file://` protocol. Some users report things being quite slow while developing locally (or via a fileserver) with the `//` URL; if it pains you too much, add in the `http:` to the URL. The `unescape` trick is necessary for using this snippet while in an XHTML environment, otherwise you could just do `document.write('<script src="js/jquery-1.4.4.min.js"><\/script>')`.
 
-The next few line of code wrapped within the IE conditional statement:
+The next line of code, wrapped within a conditional comment for IE:
 
-    <script src="js/dd_belatedpng.js">
+    <script src="js/dd_belatedpng.js"></script>
 
-are a common fix for the IE6 issue with .png images. Again, if you don't need to support IE6, you can drop this part like a hot potato. If you do want to support IE6 then you can find more information on using this fix over at [[Diller Design|http://www.dillerdesign.com/experiment/DD_belatedPNG/]]. This PNGfix also includes the code to correctly cache background images: (the `document.execCommand( 'BackgroundImageCache', false, true );` thing.. it's already in DD_belatedPNG.
+…is a common fix for the IE6 issue with PNG images. Again, if you don’t need to support IE6, you can drop this part like a hot potato. If you do want to support IE6, then you can find more information on using this fix over at [[Diller Design|http://www.dillerdesign.com/experiment/DD_belatedPNG/]]. This PNGfix also includes the code to correctly cache background images: (the `document.execCommand( 'BackgroundImageCache', false, true );` thing… It’s already in `DD_belatedPNG`.
 
 #### Google Analytics Tracking Code
 
@@ -122,4 +122,4 @@ HTML5 Boilerplate is using an optimized version of the new Google Analytics asyn
 
 Much of this guide was extracted from [[an unofficial guide to html5 boilerplate |http://designreviver.com/articles/an-unofficial-guide-to-the-html5-boilerplate/]] — thank you!
 
-*If you have also contributed to this guide.. please drop your name here:  Design Reviver, Paul Irish, Divya Manian, Ruthie BenDor *
+*If you have also contributed to this guide.. please drop your name here: Design Reviver, Paul Irish, Divya Manian, Mathias Bynens, Ruthie BenDor *
