@@ -114,7 +114,7 @@ The next line of code, wrapped within a conditional comment for IE:
 
 #### Google Analytics Tracking Code
 
-Finally, we get the latest version of the Google Analytics tracking code. This latest version includes a few new handy tricks from an analytics perspective, and also loads faster than the previous version. Google recommends that this script be placed at the top of the page. Factors to consider: if you place this script at the top of the page, you’ll be able to count users who don’t fully load the page, and you’ll incur the max number of simultaneous connections of the browser. If you place this script at the bottom of the page, your page load time will improve slightly, because the `DOMContentLoaded` event doesn’t have to wait for the script to download.
+Finally, we get the latest version of the Google Analytics tracking code. This latest version includes a few new handy tricks from an analytics perspective, and also loads faster than the previous version. Google recommends that this script be placed at the top of the page. Factors to consider: if you place this script at the top of the page, you’ll be able to count users who don’t fully load the page, and you’ll incur the max number of simultaneous connections of the browser.
 
 HTML5 Boilerplate is using an optimized version of the new Google Analytics async snippet so `ga.js` isn’t blocking. For more information, go to <http://mathiasbynens.be/notes/async-analytics-snippet> and <http://code.google.com/apis/analytics/docs/tracking/asyncTracking.html>.
 
