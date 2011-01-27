@@ -2,7 +2,11 @@
 * [[Ogilvy South Africa|http://www.oi.co.za/]]
 * [[Unilever|http://unilever.com/]]
 * [[Banksimple|http://banksimple.com]]
+* [[Ben the Bodyguard |http://benthebodyguard.com/]] Protecting your passwords, photos, contacts and other sensitive stuff on your iPhone® or iPod touch®
 * [[Keep a Child Alive|http://buylife.org]]
+* [[Nokia C7 Belgium|http://www.c7.nokia.be/contests]]
+* [[Nike Skateboarding |http://www.nikeskateboarding.com/]] includes store and all that.
+* [[Grocery Manufacturers Association|http://www.gmaonline.org/]]
 * [[Waiter On The Way |http://www.waiterontheway.biz]] meal delivery service
 * [[Coleman Entrepreneurship Center at DePaul University|http://coleman.depaul.edu/]]
 * [[Lost Worlds Fairs |http://lostworldsfairs.com/]] IE9 typography demo site 
@@ -19,19 +23,15 @@
 * [[Heritage of Scotland |http://www.heritageofscotland.com/]] ecommerce
 * [[Chukar Cherries |http://www.chukar.com/]] ecommerce
 * [[Ionopolis |http://www.pocarisweat.co.id/ionopolis/]] The first integrated social network gaming in Indonesia.
-* [[Ben the Bodyguard |http://benthebodyguard.com/]] Protecting your passwords, photos, contacts and other sensitive stuff on your iPhone® or iPod touch®
 * [[Interactive Web Solutions |http://www.interactivewebsolutions.com/]] Check out the "Server" http-header on this one!
 * [[WebKit Clock|http://onotakehiko.com/webkitclock/]] World clock made entirely using modern web technologies. Simply stunning.
 * [[99designs.com |http://www.99designs.com/]] Crowdsourced Graphic Design
 * [[Twitter 2010: Year in Review|http://yearinreview.twitter.com/]]
-* [[Nokia C7 Belgium|http://www.c7.nokia.be/contests]]
-* [[Grocery Manufacturers Association|http://www.gmaonline.org/]]
 * [[Senior Service America, Inc.|http://www.seniorserviceamerica.org/]]
 * [[Getting to work with new web technologies|http://stuff.contrast.ie/talks/newwebtech2010/]]
 * [[thatryan |http://thatryan.com/]]
 * [[BrowsingBetter |http://browsingbetter.com/]] Educate user to ditch IE
 * [[PicsCraft |http://picscraft.com/demo/]] Free Image Hosting Script
-* [[Nike Skateboarding |http://www.nikeskateboarding.com/]] includes store and all that.
 * [[Rogie’s Lab|http://lab.komodomedia.com/]] Rogie’s Laboratory, a series of HTML5/CSS3/JavaScript explosions.
 * [[1.21 Jiggawatts|http://1.21jiggawatts.com/]] My trilogy kicks your trilogy’s ass!
 
