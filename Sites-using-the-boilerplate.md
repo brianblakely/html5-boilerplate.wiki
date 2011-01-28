@@ -1,14 +1,14 @@
 ### sites using boilerplate in the wild
-* [[Ogilvy South Africa|http://www.oi.co.za/]]
 * [[Unilever|http://unilever.com/]]
 * [[Banksimple|http://banksimple.com]]
 * [[Ben the Bodyguard |http://benthebodyguard.com/]] Protecting your passwords, photos, contacts and other sensitive stuff on your iPhone® or iPod touch®
-* [[ Financial Crisis Inquiry Commission | http://www.fcic.gov/]]
+* [[USA Financial Crisis Inquiry Commission|http://www.fcic.gov/]]
 * [[Keep a Child Alive|http://buylife.org]]
 * [[Nokia C7 Belgium|http://www.c7.nokia.be/contests]]
 * [[Nike Skateboarding |http://www.nikeskateboarding.com/]] includes store and all that.
 * [[Grocery Manufacturers Association|http://www.gmaonline.org/]]
 * [[Waiter On The Way |http://www.waiterontheway.biz]] meal delivery service
+* [[Ogilvy South Africa|http://www.oi.co.za/]]
 * [[Coleman Entrepreneurship Center at DePaul University|http://coleman.depaul.edu/]]
 * [[Lost Worlds Fairs |http://lostworldsfairs.com/]] IE9 typography demo site 
 * [[museum of contemporary craft |http://mocc.pnca.edu]]
