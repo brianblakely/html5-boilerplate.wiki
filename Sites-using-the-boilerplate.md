@@ -39,5 +39,6 @@
 * [[BinarySoul |http://binarysoul.com/]]
 * [[Meraki |http://meraki.com/]] Cloud-managed Networking.
 * [[masondesu |http://masondesu.com/]] BETA as hell, but you'll have a good time anyway. 
+* [[Police UK | http://www.police.uk/]] Look up Crime Stats by UK Post Code (with html4 doctype)
 
 *This page may be edited from time to time by the project leads.*
