@@ -38,5 +38,6 @@
 * [[1.21 Jiggawatts|http://1.21jiggawatts.com/]] My trilogy kicks your trilogy’s ass!
 * [[BinarySoul |http://binarysoul.com/]]
 * [[Meraki |http://meraki.com/]] Cloud-managed Networking.
+* [[masondesu |http://masondesu.com/]] BETA as hell, but you'll have a good time anyway. 
 
 *This page may be edited from time to time by the project leads.*
