@@ -39,6 +39,8 @@ The meta tag tells the IE rendering engine two things: first, it should use the 
 
 This line breaks validation, and the Chromeframe part won't work inside a conditional comment. One workaround is to use the apache/nginx/IIS/lighthttpd configuration to send these as headers instead. You also might want to read [[Validating: X-UA-Compatible |http://groups.google.com/group/html5boilerplate/browse_thread/thread/6d1b6b152aca8ed2#]]
 
+If you are serving your site on a non-standard port, you will need to set this header on the server-side. This is because the IE preference option 'Display intranet sites in Compatibility View' is checked by default.
+
 ### Mobile Viewport – Creating a mobile version
 
 The next key line that’s worth looking at is the Viewport meta tag:
