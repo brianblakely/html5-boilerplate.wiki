@@ -52,6 +52,7 @@ Add your site in there if you're using boilerplate and its Awesome. (Don't if it
 * [[node-boilerplate | https://github.com/robrighter/node-boilerplate]] : joins html5-boilerplate with Node.js, Expressjs and Socket.io
 * [[Grails | http://ghads.wordpress.com/2011/01/21/grails-html5-works/]] : a description of how to integrate with grails
 * [[ASP.NET MVC 3|https://github.com/mhamrah/Html5OpenIdTemplate]]: with OpenID & OAuth
+* [[django-html5-boilerplate|https://github.com/mike360/django-html5-boilerplate]]: A Django project starting template with html5-boilerplate integrated.
 
 ### HTML5 Boilerplate themes
 * [[Wordpress Theme built with Compass (scss) and the Susy Grid Framework | https://github.com/jayroh/html5_boilerplate_wordpress]]
