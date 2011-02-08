@@ -41,5 +41,6 @@
 * [[masondesu |http://masondesu.com/]] BETA as hell, but you'll have a good time anyway. 
 * [[Police UK | http://www.police.uk/]] Look up Crime Stats by UK Post Code (with xhtml strict doctype)
 * [[Twist our Words | http://twist.channel4.com/]] Innovative site by Channel4 splice together clips of Celebs to create sentences
+* [[Sopibo | http://sopibo.lu/]] Farm with an on-site holiday home people can book (site is in French, Dutch an German).
 
 *This page may be edited from time to time by the project leads.*
