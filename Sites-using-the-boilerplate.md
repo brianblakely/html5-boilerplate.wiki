@@ -43,5 +43,6 @@
 * [[Twist our Words | http://twist.channel4.com/]] Innovative site by Channel4 splice together clips of Celebs to create sentences
 * [[Sopibo | http://sopibo.lu/]] Farm with an on-site holiday home people can book (site is in French, Dutch an German).
 * [[What's Minecraft's Value | http://whatsminecraftsvalue.com/]] A quick and dirty non-professional valuation of the company Mojang.
+* [[Radio Sarajevo | http://radiosarajevo.ba/]] — News portal for a Sarajevo radio station.
 
 *This page may be edited from time to time by the project leads.*
