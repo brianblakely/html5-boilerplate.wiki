@@ -54,6 +54,7 @@ Add your site in there if you're using boilerplate and its Awesome. (Don't if it
 * [[ASP.NET MVC 3|https://github.com/mhamrah/Html5OpenIdTemplate]]: with OpenID & OAuth
 * [[django-html5-boilerplate|https://github.com/mike360/django-html5-boilerplate]]: A Django project starting template with html5-boilerplate integrated.
 * [[django-cms-html5-1140px-boilerplate|https://github.com/bitmazk/django-cms-html5-1140px-boilerplate]]: A django-cms project starting template with html5-boilerplate integrated
+* [[MODX Revolution „HTML5Boilerplate Template Basis“ with control.js | https://github.com/smooth-graphics/modx-boilerplate]]
 
 ### HTML5 Boilerplate themes
 * [[Wordpress Theme built with Compass (scss) and the Susy Grid Framework | https://github.com/jayroh/html5_boilerplate_wordpress]]
@@ -69,7 +70,6 @@ Add your site in there if you're using boilerplate and its Awesome. (Don't if it
 * [[HTML5Boilerplate Extension for Contao|http://www.contao.org/extension-list/view/html5boilerplate.90053.en.html]]
 * [[HTML5 Boilerplate Template Bundle for TextMate|http://www.dontcom.com/post/1546820479/html5-boilerplate-textmate-template-bundles]]
 * [[Magento HTML5 Boilerplate Theme including CSS3PIE | https://github.com/zeljkoprsa/Magento-Boilerplate]]
-* [[MODX Revolution „HTML5Boilerplate Template Basis“ with control.js | https://github.com/smooth-graphics/modx-boilerplate]]
 
 ### Better web development
 * [[Patterns for writing better JavaScript]]
