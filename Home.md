@@ -57,10 +57,11 @@ Add your site in there if you're using boilerplate and its Awesome. (Don't if it
 
 ### HTML5 Boilerplate themes
 * [[Wordpress Theme built with Compass (scss) and the Susy Grid Framework | https://github.com/jayroh/html5_boilerplate_wordpress]]
-* [[Wordpress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
-* [[Wordpress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
-* [[Wordpress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
-* [[Wordpress Bones Development Theme | http://themble.com/bones]]
+* [[WordPress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
+* [[WordPress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
+* [[WordPress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
+* [[WordPress Bones Development Theme | http://themble.com/bones]]
+* [[WordPress Handcrafted WP Starter Theme | http://randyjensenonline.com/thoughts/handcrafted-wp-starter-theme]]
 * [[Django template with boilerplate |https://github.com/HowlingEverett/django-html5boilerplate]]
 * [[Umbraco theme | http://our.umbraco.org/projects/starter-kits/html5-boilerplate-v091-html5-backbone-starter-kit]]
 * [[HTML5Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
