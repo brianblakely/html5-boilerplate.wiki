@@ -44,5 +44,9 @@
 * [[Sopibo | http://sopibo.lu/]] Farm with an on-site holiday home people can book (site is in French, Dutch an German).
 * [[What's Minecraft's Value | http://whatsminecraftsvalue.com/]] A quick and dirty non-professional valuation of the company Mojang.
 * [[Radio Sarajevo | http://radiosarajevo.ba/]] — News portal for a Sarajevo radio station.
+* [[BAE Systems - Astute Class Submarines | http://www.astuteclass.com/]] — A BAE Systems information microsite for the Astute Class Nuclear Submarine
+* [[Stafford & Rural Homes | http://www.sarh.co.uk/]] — Website for a UK based Housing Association
+* [[Mike Dignam | http://www.mikedignam.com/]] — Mike Dignam is an acoustic guitarist/vocalist from the UK
+* [[Banbridge Hockey Club | http://www.banbridgehockeyclub.com/]] — A hockey club based in Banbridge Northern Ireland
 
 *This page may be edited from time to time by the project leads.*
