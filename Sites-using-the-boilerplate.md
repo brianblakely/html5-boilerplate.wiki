@@ -48,5 +48,6 @@
 * [[Stafford & Rural Homes | http://www.sarh.co.uk/]] — Website for a UK based Housing Association
 * [[Mike Dignam | http://www.mikedignam.com/]] — Mike Dignam is an acoustic guitarist/vocalist from the UK
 * [[Banbridge Hockey Club | http://www.banbridgehockeyclub.com/]] — A hockey club based in Banbridge Northern Ireland
+* [[Zoltan Farkas Construction | http://zoltanfarkasconstruction.com/]] — Custom residential remodels in Seattle, Washington
 
 *This page may be edited from time to time by the project leads.*
