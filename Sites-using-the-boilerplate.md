@@ -24,32 +24,23 @@
 * [[Heritage of Scotland |http://www.heritageofscotland.com/]] ecommerce
 * [[Chukar Cherries |http://www.chukar.com/]] ecommerce
 * [[ParkatmyHouse |http://www.parkatmyhouse.com/]] Online parking space marketplace
-* [[Pocari Sweat - Ionopolis |http://www.pocarisweat.co.id/ionopolis/]] The first integrated social network gaming in Indonesia.
 * [Pocari Sweat - Satu Hati](http://satuhati.com/) Microsite for a CSR campaign by Pocari Sweat energy drink manufacturer.
 * [[Interactive Web Solutions |http://www.interactivewebsolutions.com/]] Check out the "Server" http-header on this one!
 * [[WebKit Clock|http://onotakehiko.com/webkitclock/]] World clock made entirely using modern web technologies. Simply stunning.
 * [[99designs.com |http://www.99designs.com/]] Crowdsourced Graphic Design
 * [[Twitter 2010: Year in Review|http://yearinreview.twitter.com/]]
-* [[Senior Service America, Inc.|http://www.seniorserviceamerica.org/]]
-* [[Getting to work with new web technologies|http://stuff.contrast.ie/talks/newwebtech2010/]]
-* [[thatryan |http://thatryan.com/]]
 * [[BrowsingBetter |http://browsingbetter.com/]] Educate user to ditch IE
 * [[PicsCraft |http://picscraft.com/demo/]] Free Image Hosting Script
 * [[Rogie’s Lab|http://lab.komodomedia.com/]] Rogie’s Laboratory, a series of HTML5/CSS3/JavaScript explosions.
 * [[1.21 Jiggawatts|http://1.21jiggawatts.com/]] My trilogy kicks your trilogy’s ass!
-* [[BinarySoul |http://binarysoul.com/]]
 * [[Meraki |http://meraki.com/]] Cloud-managed Networking.
 * [[masondesu |http://masondesu.com/]] BETA as hell, but you'll have a good time anyway. 
 * [[Police UK | http://www.police.uk/]] Look up Crime Stats by UK Post Code (with xhtml strict doctype)
 * [[Twist our Words | http://twist.channel4.com/]] Innovative site by Channel4 splice together clips of Celebs to create sentences
 * [[Sopibo | http://sopibo.lu/]] Farm with an on-site holiday home people can book (site is in French, Dutch an German).
-* [[What's Minecraft's Value | http://whatsminecraftsvalue.com/]] A quick and dirty non-professional valuation of the company Mojang.
 * [[Radio Sarajevo | http://radiosarajevo.ba/]] — News portal for a Sarajevo radio station.
 * [[BAE Systems - Astute Class Submarines | http://www.astuteclass.com/]] — A BAE Systems information microsite for the Astute Class Nuclear Submarine
 * [[Stafford & Rural Homes | http://www.sarh.co.uk/]] — Website for a UK based Housing Association
 * [[Mike Dignam | http://www.mikedignam.com/]] — Mike Dignam is an acoustic guitarist/vocalist from the UK
-* [[Banbridge Hockey Club | http://www.banbridgehockeyclub.com/]] — A hockey club based in Banbridge Northern Ireland
-* [[Zoltan Farkas Construction | http://zoltanfarkasconstruction.com/]] — Custom residential remodels in Seattle, Washington
-* [[Restless Beings | http://www.restlessbeings.org/]] - A humanitarian effort that works with marginalised communities across the world. UK Registered Charity.
 
 *This page may be edited from time to time by the project leads.*
