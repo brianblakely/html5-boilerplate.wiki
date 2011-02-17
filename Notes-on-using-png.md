@@ -5,7 +5,7 @@ PNG comes in two flavours; 8-bit and 32-bit. [8-bit pngs with transparency are r
 
 1. Convert to 8-bit PNGs
 2. Use the included DD_BelatedPNG script to render them correctly.
-3. If the transparent region is going to be in front of a solid color, you can use [TweakPNG](http://entropymine.com/jason/tweakpng/) to make sure that the 32-bit PNG renders a particular color instead of the typical grey-blue color for transparent regions. 
+3. If the transparent region is going to be in front of a solid color, you can use [TweakPNG](http://entropymine.com/jason/tweakpng/) to make sure that the 32-bit PNG renders a particular color instead of the typical grey-blue color for transparent regions. You can set the color by editing the "bKGD" attribute.
 
 ###Convert to 8-bit PNGs
 
