@@ -22,7 +22,7 @@ If the extra comments around that last tag look weird to you, blame Dreamweaver,
 
 ### The order of charset, meta tags, and `<title>`...
 
-As recommended by [the HTML5 spec](http://www.whatwg.org/specs/web-apps/current-work/complete/semantics.html#charset) (4.2.5.5 Specifying the document's character encoding), add your charset declaration early (before any ASCII art ;) to avoid a potential [encoding-related security issue](http://code.google.com/p/doctype/wiki/ArticleUtf7) in IE. It should come in the first 512 bytes. 
+As recommended by [the HTML5 spec](http://www.whatwg.org/specs/web-apps/current-work/complete/semantics.html#charset) (4.2.5.5 Specifying the document's character encoding), add your charset declaration early (before any ASCII art ;) to avoid a potential [encoding-related security issue](http://code.google.com/p/doctype/wiki/ArticleUtf7) in IE. It should come in the first [1024 bytes](http://html5.org/tools/web-apps-tracker?from=5859&to=5860) . 
 
 The charset should also come before the `<title>` tag, due to [[potential XSS vectors |http://code.google.com/p/doctype/wiki/ArticleUtf7]].
 
