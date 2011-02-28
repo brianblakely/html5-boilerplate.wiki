@@ -41,6 +41,86 @@ You can override some configurable stuff in `build.properties`. All the default 
 
 You might also need to dig into the `build.xml` to make stuff happen. It's still a work in progress so this is not a place for newbs. :)
 
+## Configuration Cookbook
+
+The following outlines some basic (and not so basic tasks) that you might need to accomplish when using the build script. 
+
+As always, feel free to pitch in and add your own examples. 
+
+### Basic Tasks
+
+Almost every project that uses the build script will need to add/delete or move files and folders from the build script. In the simplest cases this can be achieved by editing the project.properties file included in build/config
+
+#### Moving and renaming folders
+
+For something as simple as changing the name of the CSS directory from "css" to "styles" add the following to the "Directory Structure" section
+
+     # Directory Structure
+     #
+     # Override any directory paths specific to this project
+     #
+     dir.css	= styles
+
+Some folks like to park static assets in a separate folder to segregate them out from the rest of the application code. If, for example, you wanted to move all of your static files to a folder named "_assets", your Directory Structure section would look something like this:
+
+     # Directory Structure
+     #
+     # Override any directory paths specific to this project
+     #
+     dir.js = _assets/js
+     dir.css = _assets/css
+     dir.images = _assets/images
+
+### Advanced Tasks 
+The following require a bit more work, often touching on editing or creating tasks in the build.xml itself
+
+####CSS Minification on Windows
+If you're on a Windows machine you may have to do some configuration to get the PHP-based, CSS Compressor powered -css task to run. There are two approaches- switching to Java based tool or configuring windows to be able to run PHP scripts on the command line.
+
+##### Adding PHP to the windows command line
+Here's a handy tutorial for adding PHP to the windows command line - http://php.net/manual/en/install.windows.commandline.php
+
+#####Switching to a Java based tool
+Since, you're using ANT it's a guarantee you've got Java already installed and running on the command line. It's therefore a straightforward option to switch to the already supplied YUI Compressor to do CSS minification. This involves editing the build.xml file. The good news is, it should be as simple as replacing the existing -css task  
+
+<!-- CSS -->
+	<target name="-css" description="Concatenates and Minifies any stylesheets listed in the file.stylesheets property">
+		<echo message="Minifying css..."/>
+		
+		<concat destfile="./${dir.publish}/${dir.css}/style-${build.number}.css">
+			<filelist dir="./${dir.publish}/${dir.css}" files="${stylesheet-files}"/>
+		</concat>
+		<apply executable="php" parallel="false">
+			<fileset dir="./${dir.publish}/${dir.css}/" includes="style-${build.number}.css"/>
+			<arg line="-f"/>
+			<arg path="./${dir.build.tools}/${tool.csscompressor}"/>
+			<srcfile/>
+			<redirector>
+				<outputmapper type="glob" from="style-${build.number}.css" to="./${dir.publish}/${dir.css}/style-${build.number}.min.css"/>
+			</redirector>
+		</apply>
+		<replace token="style.css" value="style-${build.number}.min.css" dir="${dir.publish}" includes="${page-files}"/>
+	</target>
+	
+with the following:
+
+<target name="-css" depends="-load-build-info" description="Concatenates and Minifies any stylesheets listed in the file.stylesheets property">
+ 		<echo message="Minifying css..."/>
+ 		<concat destfile="./${dir.publish}/${dir.css}/style-${build.number}.css">
+ 			<filelist dir="./${dir.publish}/${dir.css}" files="${stylesheet-files}"/>
+ 		</concat>
+		<apply executable="java" parallel="false">
+ 			<fileset dir="./${dir.publish}/${dir.css}/" includes="style-${build.number}.css"/>
+			<arg line="-jar"/>
+			<arg path="./${dir.build.tools}/${tool.yuicompressor}"/>
+ 			<srcfile/>
+		<redirector>
+			<outputmapper type="glob" from="style-${build.number}.css" to="./${dir.publish}/${dir.css}/style-${build.number}.min.css"/>
+		</redirector>
+ 		</apply>
+ 		<replace token="style.css" value="style-${build.number}.min.css" dir="${dir.publish}" includes="${page-files}"/>
+ </target>
+
 ## Some notes
 
  * The build script makes some assumptions about how your javascript files are sorted. 
