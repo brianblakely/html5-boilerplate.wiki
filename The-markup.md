@@ -118,7 +118,7 @@ The next line of code, wrapped within a conditional comment for IE:
 
     <script src="js/dd_belatedpng.js"></script>
 
-…is a common fix for the IE6 issue with PNG images. Again, if you don’t need to support IE6, you can drop this part like a hot potato. If you do want to support IE6, then you can find more information on using this fix over at [[Diller Design|http://www.dillerdesign.com/experiment/DD_belatedPNG/]]. This PNGfix also includes the code to correctly cache background images: (the `document.execCommand( 'BackgroundImageCache', false, true );` thing… It’s already in `DD_belatedPNG`.
+…is a common fix for the IE6 issue with PNG images. Again, if you don’t need to support IE6, you can drop this part like a hot potato. If you do want to support IE6, then you can find more information on using this fix over at [[Diller Design|http://www.dillerdesign.com/experiment/DD_belatedPNG/]]. This PNGfix also includes the code to correctly cache background images: (the `document.execCommand( 'BackgroundImageCache', false, true );` thing…) It’s already in `DD_belatedPNG`.
 
 #### Google Analytics Tracking Code
 
