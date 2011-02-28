@@ -20,6 +20,12 @@ Hacks like these are commonly used to overcome bugs in the IE6 rendering engine.
 
 If the extra comments around that last tag look weird to you, blame Dreamweaver, which chokes on normal !IE conditional comments.
 
+### The `<html>`,`<head>` and `<body>` tags  
+
+HTML5 doesn’t require the `<html>`,`<head>` and `<body>` tags (browsers add them if missing), but you should always use them !
+
+* If, for example, you omit the `<body>` tag in IE, use the [html5shiv](http://code.google.com/p/html5shiv/) and don't have any visible content (like text, images...) in front of a new HTML5 element, that element with all the content from inside it will be [included by IE in the `<head>` tag](https://gist.github.com/846669).
+
 ### The order of charset, meta tags, and `<title>`...
 
 As recommended by [the HTML5 spec](http://www.whatwg.org/specs/web-apps/current-work/complete/semantics.html#charset) (4.2.5.5 Specifying the document's character encoding), add your charset declaration early (before any ASCII art ;) to avoid a potential [encoding-related security issue](http://code.google.com/p/doctype/wiki/ArticleUtf7) in IE. It should come in the first [1024 bytes](http://html5.org/tools/web-apps-tracker?from=5859&to=5860) . 
