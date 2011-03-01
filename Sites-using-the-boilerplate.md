@@ -43,5 +43,6 @@
 * [[Mike Dignam | http://www.mikedignam.com/]] — Mike Dignam is an acoustic guitarist/vocalist from the UK
 * [[North Olympic Discovery Marathon | http://nodm.com/]] - The website for the North Olympic Discovery Marathon (using drupal and the 1140px grid system).
 * [[Ooyala | http://www.ooyala.com/]] - Ooyala is a video publishing & analytics platform.
+* [[Introduce Me|http://introd.uce.me]] - A web app for introducing people to each other
 
 *This page may be edited from time to time by the project leads.*
