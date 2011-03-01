@@ -42,5 +42,6 @@
 * [[Stafford & Rural Homes | http://www.sarh.co.uk/]] — Website for a UK based Housing Association
 * [[Mike Dignam | http://www.mikedignam.com/]] — Mike Dignam is an acoustic guitarist/vocalist from the UK
 * [[North Olympic Discovery Marathon | http://nodm.com/]] - The website for the North Olympic Discovery Marathon (using drupal and the 1140px grid system).
+* [[Ooyala | http://www.ooyala.com/]] - Ooyala is a video publishing & analytics platform.
 
 *This page may be edited from time to time by the project leads.*
