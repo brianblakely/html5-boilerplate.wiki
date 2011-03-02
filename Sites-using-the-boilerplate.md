@@ -44,5 +44,6 @@
 * [[North Olympic Discovery Marathon | http://nodm.com/]] - The website for the North Olympic Discovery Marathon (using drupal and the 1140px grid system).
 * [[Ooyala | http://www.ooyala.com/]] - Ooyala is a video publishing & analytics platform.
 * [[Introduce Me|http://introd.uce.me]] - A web app for introducing people to each other
+* [[Ampersand|http://ampersandconf.com/]] - The web typography conference
 
 *This page may be edited from time to time by the project leads.*
