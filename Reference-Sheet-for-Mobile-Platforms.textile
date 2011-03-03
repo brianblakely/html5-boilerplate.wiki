@@ -6,6 +6,7 @@ h2. Apple:
 | iPhone (Original, 3G, 3GS) | iOS 1.0 - 4.2.1 | Mobile Safari | 3.5" (8.9 cm) | 320 × 480 px | 162ppi |
 | iPhone 4 | iOS 4.0 - 4.2.1 | Mobile Safari | 3.5" (8.9 cm) | 640 x 960 px | 326ppi |
 | iPad | iOS 4.0 - 4.2.1 | Mobile Safari | 9.7" (25 cm) | 1024 x 768 px | 132ppi |
+| iPad 2 | iOS 4.3+ | Mobile Safari on Nitro | 9.7" (25 cm) | 1024 x 768 px | 132ppi |
 
 h2. HTC:
 
