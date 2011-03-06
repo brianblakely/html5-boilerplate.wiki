@@ -74,13 +74,13 @@ Some folks like to park static assets in a separate folder to segregate them out
 ### Advanced Tasks 
 The following require a bit more work, often touching on editing or creating tasks in the build.xml itself
 
-####CSS Minification on Windows
+#### CSS Minification on Windows
 If you're on a Windows machine you may have to do some configuration to get the PHP-based, CSS Compressor powered -css task to run. There are two approaches- switching to Java based tool or configuring windows to be able to run PHP scripts on the command line.
 
-##### Adding PHP to the windows command line
+#### Adding PHP to the windows command line
 Here's a handy tutorial for adding PHP to the windows command line - [[http://php.net/manual/en/install.windows.commandline.php]]
 
-#####Switching to a Java based tool
+#### Switching to a Java based tool
 Since, you're using ANT it's a guarantee you've got Java already installed and running on the command line. It's therefore a straightforward option to switch to the already supplied YUI Compressor to do CSS minification. This involves editing the build.xml file. The good news is, it should be as simple as replacing the existing -css task  
 
 <!-- CSS -->
