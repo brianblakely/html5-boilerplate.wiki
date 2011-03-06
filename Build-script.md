@@ -127,7 +127,8 @@ with the following:
    * `/js/libs/` contains files from boilerplate. These are minified but not concatenated with others. Modernizr should be alone in the head. jQuery might be pulled off the CDN, and the pngfix is IE6 only.
    * `/js/mylibs/` has your other javascript libraries and plugins.. All files in here will be minified (unless they end with `.min.js`) and then concatenated together.
    * plugins.js and script.js in the `/js/` folder are all yours. these will also be min'd and concat'd (after) with the mylibs files.
-  * When the build script changes your HTML to reference the new min'd script (usually named something like `scripts-002.min.js`) it looks for some HTML comments which refer to the beginning and end of the script block. Currently it looks for `<!-- scripts concatenated ` and `<!-- end concatenated and minified scripts-->`. If you change or strip these comments, the build script will kinda die. :)
+  * When the build script changes your HTML to reference the new min'd script (usually named something like `scripts-002.min.js`) it looks for some HTML comments which refer to the beginning and end of the script block. Currently it looks for `<!-- scripts concatenated ` and `<!-- end scripts-->`. If you change or strip these comments, the build script will kinda die. :)
+  * It likes your filename extensions to be lowercase. Some things might be skipped if you use a `.JPG` extension, for example.
 
 ## Platforms
 
