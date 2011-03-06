@@ -34,3 +34,6 @@
 * [Fieldset nested in a list item bug in Firefox](http://snook.ca/archives/html_and_css/fieldset-nested-list-item-bug) - description, test case and fix.
 * Style input placeholders with [vendor-prefixed extensions](http://stackoverflow.com/questions/2610497/change-an-inputs-html5-placeholder-color-with-css)
 * If `hr` has a width, make sure you have text-align: left also set for consistent rendering across all browsers. IE8- render the `hr` in the center while others align it to the left.  (see [#297](https://github.com/paulirish/html5-boilerplate/issues#issue/297))
+
+### Using a mobile-first approach
+Consider settings your base styles and mobile-friendly less-image-heavy styles first, and [use media queries to set the more intensive desktop friendly styles](https://github.com/paulirish/html5-boilerplate/issues#issue/166). For IE8- consider using [respond.js](https://github.com/scottjehl/Respond) to make sure media-queries are detected. 
