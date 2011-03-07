@@ -103,23 +103,22 @@ Since, you're using ANT it's a guarantee you've got Java already installed and r
 	</target>
 	
 with the following:
-
-<target name="-css" depends="-load-build-info" description="Concatenates and Minifies any stylesheets listed in the file.stylesheets property">
- 		<echo message="Minifying css..."/>
- 		<concat destfile="./${dir.publish}/${dir.css}/style-${build.number}.css">
- 			<filelist dir="./${dir.publish}/${dir.css}" files="${stylesheet-files}"/>
- 		</concat>
-		<apply executable="java" parallel="false">
- 			<fileset dir="./${dir.publish}/${dir.css}/" includes="style-${build.number}.css"/>
-			<arg line="-jar"/>
-			<arg path="./${dir.build.tools}/${tool.yuicompressor}"/>
- 			<srcfile/>
-		<redirector>
-			<outputmapper type="glob" from="style-${build.number}.css" to="./${dir.publish}/${dir.css}/style-${build.number}.min.css"/>
-		</redirector>
- 		</apply>
- 		<replace token="style.css" value="style-${build.number}.min.css" dir="${dir.publish}" includes="${page-files}"/>
- </target>
+    <target name="-css" depends="-load-build-info" description="Concatenates and Minifies any stylesheets listed in the file.stylesheets property">
+            <echo message="Minifying css..."/>
+            <concat destfile="./${dir.publish}/${dir.css}/style-${build.number}.css">
+                <filelist dir="./${dir.publish}/${dir.css}" files="${stylesheet-files}"/>
+            </concat>
+            <apply executable="java" parallel="false">
+                <fileset dir="./${dir.publish}/${dir.css}/" includes="style-${build.number}.css"/>
+                <arg line="-jar"/>
+                <arg path="./${dir.build.tools}/${tool.yuicompressor}"/>
+                <srcfile/>
+            <redirector>
+                <outputmapper type="glob" from="style-${build.number}.css" to="./${dir.publish}/${dir.css}/style-${build.number}.min.css"/>
+            </redirector>
+            </apply>
+            <replace token="style.css" value="style-${build.number}.min.css" dir="${dir.publish}" includes="${page-files}"/>
+    </target>
 
 ## Some notes
 
