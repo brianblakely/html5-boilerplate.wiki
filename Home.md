@@ -39,11 +39,9 @@ Boilerplate comes with an apache config. Others can be found in the [[server-con
 
 ## [[Sites using the boilerplate]]
 Add your site in there if you're using boilerplate and its Awesome. (Don't if it's not awesome.. :)
-[[|http://ketan.m1t.in]]
+
 
 ## Boilerplate Integrations (CMS, etc)
-
-
 
 ### Integration with other frameworks
 * [[960.gs]] how to use the 960gs with boilerplate
