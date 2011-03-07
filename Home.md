@@ -12,7 +12,7 @@
 * [[Internationalization Tips]] - Things to watch out for when using languages other than English
 * [[Notes on using PNG]] - Things to consider while using PNG images. 
 
-### Build tools *(beta)*
+### Build tools 
 * [[build script]] - intro and how to use the build script
 * [[createproject.sh]] bash script for creating a new project from the git clone easily.
 
