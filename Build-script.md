@@ -102,9 +102,10 @@ Since, you're using ANT it's a guarantee you've got Java already installed and r
     </apply>
     <replace token="style.css" value="style-${build.number}.min.css" dir="${dir.publish}" includes="${page-files}"/>
 </target>
-```xml
+```
     
 with the following:
+
 ```xml
 <target name="-css" depends="-load-build-info" description="Concatenates and Minifies any stylesheets listed in the file.stylesheets property">
     <echo message="Minifying css..."/>
