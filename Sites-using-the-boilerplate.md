@@ -1,4 +1,5 @@
 ### sites using boilerplate in the wild
+* [[Hyperpublic|http://hyperpublic.com]]
 * [[Unilever|http://unilever.com/]]
 * [[Banksimple|http://banksimple.com]]
 * [[Ben the Bodyguard |http://benthebodyguard.com/]] 
