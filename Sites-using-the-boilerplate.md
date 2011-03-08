@@ -45,5 +45,6 @@
 * [[Ooyala | http://www.ooyala.com/]] - Ooyala is a video publishing & analytics platform.
 * [[Introduce Me|http://introd.uce.me]] - A web app for introducing people to each other
 * [[Ampersand|http://ampersandconf.com/]] - The web typography conference
+* [[Hacker News Radio|http://hackernewsradio.com/]] - Listen to Hacker News
 
 *This page may be edited from time to time by the project leads.*
