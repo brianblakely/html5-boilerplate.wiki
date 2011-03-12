@@ -54,6 +54,7 @@ Add your site in there if you're using boilerplate and its Awesome. (Don't if it
 * [[django-cms-html5-1140px-boilerplate|https://github.com/bitmazk/django-cms-html5-1140px-boilerplate]]: A django-cms project starting template with html5-boilerplate integrated
 * [[MODX Revolution „HTML5Boilerplate Template Basis“ with control.js | https://github.com/smooth-graphics/modx-boilerplate]]
 * [[Rails-3-HTML5-Boilerplate | https://github.com/Xac/Rails-3-HTML5-Boilerplate]] : Rails 3 implementation of Html5 boilerplate
+* [[gae-flask-html5 | https://github.com/zachwill/gae-flask-html5]] : Flask skeleton for Google App-Engine with html5 boilerplate templating
 
 ### HTML5 Boilerplate themes
 * [[Wordpress Theme built with Compass (scss) and the Susy Grid Framework | https://github.com/jayroh/html5_boilerplate_wordpress]]
