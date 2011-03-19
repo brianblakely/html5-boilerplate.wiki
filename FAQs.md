@@ -60,10 +60,17 @@ We have been looking into it. You can keep your eyes peeled on [this issue](http
 ## What is profiling, and how do I use it, why do I want it?
 [Firebug](http://michaelsync.net/2007/09/10/firebug-tutorial-logging-profiling-and-commandline-part-ii) and [Chrome Dev tools](http://www.chromium.org/devtools/google-chrome-developer-tools-tutorial#profiles) offer profiling, but there is no easy way to profile IE6 and IE7. The YUI profiling script that is integrated can identify parts of your code that take an extra long time to run. If you're focused on providing the most responsive experience possible (you should be!) then profiling should be part of your development workflow. 
 
-##Why don't we use "ajax.googleapis.com/ajax/libs/jquery/1/jquery.js" so the newest version is automatically loaded?</span>
+## Why don't we use "ajax.googleapis.com/ajax/libs/jquery/1/jquery.js" so the newest version is automatically loaded?
 Because:<br />
 a. the latest version of jQuery may not be compatible with the existing plugins/code on the site, version update should be a conscious decision<br />
 b. the latest version has a very short max-age=3600 compares to the specific version of max-age=31536000
+
+## Do I need to upgrade my sites to a new version?
+
+Nope. So far there have been no critical bugs within our code that we've fixed from version to version. There are some nice changes that reduce your stress, but updating your HTML or CSS to the new stuff is probably more effort than it's worth. 
+
+However, the .htaccess and Build Script you probably didn't edit and therefore can be dropped into your existing sites with little hassle and likely a significant reward. So feel free to update those, and also update your Modernizr and jQuery versions to the latest versions they have.
+
 
 # Your questions
 
