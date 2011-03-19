@@ -9,13 +9,19 @@
 * Updates your HTML to reference these new hyper-optimized CSS + JS files
 * Updates your HTML to use the minified jQuery instead of the development version
 
-### Check it out
-
-All of this was just added to the boilerplate. Look in the build folder.
-
 ## How to Use
 
-Get [[Ant|http://ant.apache.org/]]! You probably have it if you're on mac or linux, on windows, grab [[WinAnt|http://code.google.com/p/winant/]]. Then open up a command line interface by doing Start Menu > Run > `cmd.exe`.  And of course, navigate to your project folder.
+### If you're on Mac or Linux...
+
+You've got all your dependencies pre-installed, likely.
+
+### If you're on Windows...
+
+* Get the [[Java JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html]]
+* Get [[Ant|http://ant.apache.org/]], though on windows you want [[WinAnt|http://code.google.com/p/winant/]]. 
+* Then open up a command line interface by doing Start Menu > Run > `cmd.exe`.  
+  * And of course, navigate to your project folder.
+* However, We created a friendly `runbuildscript.bat` file for you windows users if you'd like to avoid the command line. 
 
 Navigate into the build folder:
 
@@ -37,9 +43,28 @@ Your build will be added to the `publish/` folder. **BOOM!** you're done.
 
 ## Configuration
 
-You can override some configurable stuff in `build.properties`. All the default configuration is in `default.properties`. 
+You can override what folders and files you want to operate on in `project.properties`. All the default configuration is in `default.properties`. 
 
-You might also need to dig into the `build.xml` to make stuff happen. It's still a work in progress so this is not a place for newbs. :)
+You might also need to dig into the `build.xml` to make stuff happen. It might look a little scary, but, trust us, it used to be much scarier! ;)
+
+
+You can now add multiple stylesheets to the project (defined in the `project.properties` file) and they will be concatenated into 1 file, with any default stylesheets defined in the `default.properties` file being added at the end.
+
+Adding new 'pages' (html, php, etc) is handled in the same way and the script should iterate through any files listed here and update the css / javascript references as per the original script
+
+We have also added the ability to define 'environments' for the build process. The original targets still exist, and run the same functions, however each target now has a prod, test and dev environment too. 
+
+#### Here is how the environments work:
+* `dev` - Increases build number, cleans and copies the build and optimises any images if the target originally did
+* `test` - Runs everything that the original target did, however it does not strip the console.log or profiling parts
+* `prod` (default) - Runs everything the original target did
+
+To run it you simply use `ant <target> -Denv=<environment>`
+
+    ant build -Denv=dev
+
+If you don't provide the env variable it will use the production environment
+
 
 ## Configuration Cookbook
 
@@ -49,7 +74,7 @@ As always, feel free to pitch in and add your own examples.
 
 ### Basic Tasks
 
-Almost every project that uses the build script will need to add/delete or move files and folders from the build script. In the simplest cases this can be achieved by editing the project.properties file included in build/config
+Almost every project that uses the build script will need to add/delete or move files and folders from the build script. In the simplest cases this can be achieved by editing the `project.properties` file included in `build/config/`
 
 #### Moving and renaming folders
 
@@ -131,12 +156,17 @@ with the following:
    * `/js/libs/` contains files from boilerplate. These are minified but not concatenated with others. Modernizr should be alone in the head. jQuery might be pulled off the CDN, and the pngfix is IE6 only.
    * `/js/mylibs/` has your other javascript libraries and plugins.. All files in here will be minified (unless they end with `.min.js`) and then concatenated together.
    * plugins.js and script.js in the `/js/` folder are all yours. these will also be min'd and concat'd (after) with the mylibs files.
-  * When the build script changes your HTML to reference the new min'd script (usually named something like `scripts-002.min.js`) it looks for some HTML comments which refer to the beginning and end of the script block. Currently it looks for `<!-- scripts concatenated ` and `<!-- end scripts-->`. If you change or strip these comments, the build script will kinda die. :)
-  * It likes your filename extensions to be lowercase. Some things might be skipped if you use a `.JPG` extension, for example.
+ * When the build script changes your HTML to reference the new min'd script (usually named something like `scripts-002.min.js`) it looks for some HTML comments which refer to the beginning and end of the script block. Currently it looks for `<!-- scripts concatenated ` and `<!-- end scripts-->`. If you change or strip these comments, the build script will kinda die. :)
+ * It likes your filename extensions to be lowercase. Some things might be skipped if you use a `.JPG` extension, for example.
+ * Right now, the build.xml et all all have to be in the `./build/` folder. You can't rename it.
+ * so all of mylibs min files go into /libs-xxx.min.js
+ * all scripts/*.min.js go into scripts-xxx.min.js
+ * and then those get smushed together into scripts-xxx.min.js again.
+ * Check out issue [[#165 |https://github.com/paulirish/html5-boilerplate/issues#issue/165]] for everything that's planned for next version
 
 ## Platforms
 
-It should work fine on Windows, Mac and Linux. Being cross-platform is a goal.
+It should work fine on Windows, Mac and Linux. We are committed to this working cross-platform.
 
 ### Dependencies
 
@@ -161,40 +191,7 @@ Using apt, install the following packages:
     apt-get install libjpeg-progs optipng
 
 
-## Future
-
-_So there was a big update in 3b9dd052fa48755366e07ee2dab812ef00260727 (jan 22, 2011) so look below for docs on that._
-
-* Allow more flexible inclusion of other css  (right now css is hardcoded to only style.css)
-* More flexible html files inclusion
-* More documentation!
-* Check out issue [[#165 |https://github.com/paulirish/html5-boilerplate/issues#issue/165]] for everything that's planned for next version
-
-
-## Build script revamp.
-
-You can now add multiple stylesheets to the project (defined in the project.properties file) and they will be concatenated into 1 file, with any default stylesheets defined in the default.properties file being added at the end.
-
-Adding new 'pages' (html, php, etc) is handled in the same way and the script should iterate through any files listed here and update the css / javascript references as per the original script
-
-We have also added the ability to define 'environments' for the build process as this fits in with the way I work. The original targets still exist, and run the same functions, however each target now has a prod, test and dev environment too. This has come at a as it requires using the ant-contrib library and due to the way Ant works you can no longer use the depends model, and the sub targets have to be called with antcall.
-
-#### Here is how the environments work:
-* dev - Increases build number, cleans and copies the build and optimises any images if the target originally did
-* test - Runs everything that the original target did, however it does not strip the console.log or profiling parts
-* prod (default) - Runs everything the original target did
-
-To run it you simply use `ant <target> -Denv=<environment>`
-
-    ant build -Denv=prod
-
-If you don't provide the env variable it will use the production environment
-
-#### random details
-* so all of mylibs min files go into /libs-xxx.min.js
-* all scripts/*.min.js go into scripts-xxx.min.js
-* and then those get smushed together into scripts-xxx.min.js again.
 
 ## Ports
 
-It has been roughly ported to Rake:  [[http://github.com/avdgaag/html5-boilerplate/commits/rake]]
+It has been roughly ported to Rake:  [[http://github.com/avdgaag/html5-boilerplate/commits/rake]] (a while ago)
