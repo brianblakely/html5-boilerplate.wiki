@@ -19,8 +19,8 @@ You've got all your dependencies pre-installed, likely.
 
 ### If you're on Windows...
 
-* Get the [[Java JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html]]
-* Get [[Ant|http://ant.apache.org/]], though on windows you want [[WinAnt|http://code.google.com/p/winant/]]. 
+* Get the [[Java JRE|http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (or JDK)
+* Get [[WinAnt|http://code.google.com/p/winant/]] and point the installer to `Program Files/Java/jre6/bin/`
 * Then open up a command line interface by doing Start Menu > Run > `cmd.exe`.  
   * And of course, navigate to your project folder.
 * However, We created a friendly `runbuildscript.bat` file for you windows users if you'd like to avoid the command line. 
