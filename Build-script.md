@@ -38,7 +38,8 @@ There are a few different build options:
 
     ant build     # minor html optimizations (extra quotes removed). inline script/style minified (default)
     ant buildkit  # all html whitespace retained. inline script/style minified 
-    ant minify    # above optimizations plus full html minification
+    ant basics    # same as build minus the basic html minfication
+    ant minify    # same as build plus full html minification
     ant text      # same as build but without image (png/jpg) optimizing
 
 Your build will be added to the `publish/` folder. **BOOM!** you're done.
