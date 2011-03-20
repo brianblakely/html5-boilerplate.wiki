@@ -6,8 +6,10 @@
 * Removes development only code (any remaining console.log files, profiling, test suite)
 * Basic to aggressive html minification (via htmlcompressor)
 * Revises the file names of your assets so that you can use heavy caching (1 year expires).
+* Upgrades the .htaccess to use heavier caching
 * Updates your HTML to reference these new hyper-optimized CSS + JS files
 * Updates your HTML to use the minified jQuery instead of the development version
+* Remove unneeded references from HTML (like a root folder favicon)
 
 ## How to Use
 
