@@ -48,5 +48,6 @@
 * [[Ampersand|http://ampersandconf.com/]] - The web typography conference
 * [[Hacker News Radio|http://hackernewsradio.com/]] - Listen to Hacker News
 * [[Mark Boulton|http://www.markboulton.co.uk/]]
+* [[Color Api|http://www.colorapi.com/]] - Get color swatches from Flickr searches.
 
 *This page may be edited from time to time by the project leads.*
