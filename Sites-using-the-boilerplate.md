@@ -49,5 +49,7 @@
 * [[Hacker News Radio|http://hackernewsradio.com/]] - Listen to Hacker News
 * [[Mark Boulton|http://www.markboulton.co.uk/]]
 * [[Color Api|http://www.colorapi.com/]] - Get color swatches from Flickr searches.
+* [[5%|http://5porcento.org/]] - A brazilian blood donation's campaign
+* [[doe.vc|http://doe.vc/]] - An URL shortener for 5% blood donation's campaign
 
 *This page may be edited from time to time by the project leads.*
