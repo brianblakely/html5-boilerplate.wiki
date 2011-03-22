@@ -58,7 +58,7 @@ It is a [known issue](http://www.quirksmode.org/css/contents.html#t19) for IE8 a
 We have been looking into it. You can keep your eyes peeled on [this issue](https://github.com/paulirish/html5-boilerplate/issues#issue/229) for updates.
 
 ## What is profiling, and how do I use it, why do I want it?
-[Firebug](http://michaelsync.net/2007/09/10/firebug-tutorial-logging-profiling-and-commandline-part-ii) and [Chrome Dev tools](http://www.chromium.org/devtools/google-chrome-developer-tools-tutorial#profiles) offer profiling, but there is no easy way to profile IE6 and IE7. The YUI profiling script that is integrated can identify parts of your code that take an extra long time to run. If you're focused on providing the most responsive experience possible (you should be!) then profiling should be part of your development workflow. 
+[Firebug](http://michaelsync.net/2007/09/10/firebug-tutorial-logging-profiling-and-commandline-part-ii) and [Chrome Dev tools](http://code.google.com/chrome/devtools/docs/profiles.html) offer profiling, but there is no easy way to profile IE6 and IE7. The YUI profiling script that is integrated can identify parts of your code that take an extra long time to run. If you're focused on providing the most responsive experience possible (you should be!) then profiling should be part of your development workflow. 
 
 ## Why don't we use "ajax.googleapis.com/ajax/libs/jquery/1/jquery.js" so the newest version is automatically loaded?
 Because:<br />
