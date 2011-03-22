@@ -57,6 +57,8 @@ Adding new 'pages' (html, php, etc) is handled in the same way and the script sh
 
 We have also added the ability to define 'environments' for the build process. The original targets still exist, and run the same functions, however each target now has a prod, test and dev environment too. 
 
+
+
 #### Here is how the environments work:
 * `dev` - Increases build number, cleans and copies the build and optimises any images if the target originally did
 * `test` - Runs everything that the original target did, however it does not strip the console.log or profiling parts
@@ -101,6 +103,20 @@ Some folks like to park static assets in a separate folder to segregate them out
 
 ### Advanced Tasks 
 The following require a bit more work, often touching on editing or creating tasks in the build.xml itself
+
+#### Minifying HTML in a PHP based project
+If you are working with PHP-HTML files and would like to minify the HTML within them there's a couple of things you have to do:
+* List the files in your project.properties's file.pages array
+* Open up build.xml, go to the -htmlcompress block (around line 652), add the argument to preserve php (which the html compressor will then read and maintain your php logic
+  ```xml
+   <arg line="--preserve-php"/>
+  ```
+* Within that block, modify the mapper's from & to extension values from html to php
+  ```xml
+   <mapper type="glob" from="*.php" to="../${dir.publish}/*.php"/>
+  ```
+
+Save and go! Run 'ant minify' and bob's your uncle...
 
 #### CSS Minification on Windows
 If you're on a Windows machine you may have to do some configuration to get the PHP-based, CSS Compressor powered -css task to run. There are two approaches- switching to Java based tool or configuring windows to be able to run PHP scripts on the command line.
