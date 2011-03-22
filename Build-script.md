@@ -107,9 +107,9 @@ The following require a bit more work, often touching on editing or creating tas
 #### Minifying HTML in a PHP based project
 If you are working with PHP-HTML files and would like to minify the HTML within them there's a couple of things you have to do:
 
-1. List the files in your project.properties's file.pages array
+1. List the files in your project.properties's `file.pages` array.
 
-2. Open up build.xml, go to the -htmlcompress block (around line 652), add the argument to preserve php (which the html compressor will then read and maintain your php logic
+2. Open up build.xml, go to the -htmlcompress block (around line 652), add the argument to preserve php:
  
    `<arg line="--preserve-php"/>`
 
@@ -118,7 +118,7 @@ If you are working with PHP-HTML files and would like to minify the HTML within 
    `<mapper type="glob" from="*.php" to="../${dir.publish}/*.php"/>`
   
 
-Save and go! Run 'ant minify' and bob's your uncle...
+Save and go! Run 'ant minify' and Bob's your uncle.
 
 #### CSS Minification on Windows
 If you're on a Windows machine you may have to do some configuration to get the PHP-based, CSS Compressor powered -css task to run. There are two approaches- switching to Java based tool or configuring windows to be able to run PHP scripts on the command line.
