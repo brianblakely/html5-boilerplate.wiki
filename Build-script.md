@@ -106,7 +106,9 @@ The following require a bit more work, often touching on editing or creating tas
 
 #### Minifying HTML in a PHP based project
 If you are working with PHP-HTML files and would like to minify the HTML within them there's a couple of things you have to do:
+
 1. List the files in your project.properties's file.pages array
+
 2. Open up build.xml, go to the -htmlcompress block (around line 652), add the argument to preserve php (which the html compressor will then read and maintain your php logic
  
    `<arg line="--preserve-php"/>`
