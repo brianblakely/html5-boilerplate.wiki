@@ -52,5 +52,6 @@
 * [[5%|http://5porcento.org/]] - A brazilian blood donation's campaign
 * [[doe.vc|http://doe.vc/]] - An URL shortener for 5% blood donation's campaign
 * [[Yves Larock|http://www.yveslarock.com/]] - website of international superstar DJ Yves Larock
+* [[John Ritter Research Program|http://www.johnritterresearchprogram.org/]]
 
 *This page may be edited from time to time by the project leads.*
