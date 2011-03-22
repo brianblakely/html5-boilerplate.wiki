@@ -53,5 +53,6 @@
 * [[doe.vc|http://doe.vc/]] - An URL shortener for 5% blood donation's campaign
 * [[Yves Larock|http://www.yveslarock.com/]] - website of international superstar DJ Yves Larock
 * [[John Ritter Research Program|http://www.johnritterresearchprogram.org/]]
+* [[Nokia Discovery Zone|http://discoveryzone.be/]] - Explore and review Nokia phones (Belgium and Holland)
 
 *This page may be edited from time to time by the project leads.*
