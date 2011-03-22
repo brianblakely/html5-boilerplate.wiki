@@ -54,5 +54,5 @@
 * [[Yves Larock|http://www.yveslarock.com/]] - website of international superstar DJ Yves Larock
 * [[John Ritter Research Program|http://www.johnritterresearchprogram.org/]]
 * [[Nokia Discovery Zone|http://discoveryzone.be/]] - Explore and review Nokia phones (Belgium and Holland)
-
+* [[Tauck.com|http://www.tauck.com/]] - Tauck is the world's leading guided travel operator
 *This page may be edited from time to time by the project leads.*
