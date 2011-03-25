@@ -171,6 +171,35 @@ with the following:
 </target>
 ```
 
+### Controlling the order of JavaScript
+If you want to concatenate several JavaScript files and the order is important then you can replace the wildcard based concat with specific file names. It's more work, but hopefully you won't have to tweak  this too often. 
+
+For example, the JavaScript task (around line 445) will go from: 
+```xml
+    <target name="-js.main.concat" depends="-load-build-info" description="(PRIVATE) Concatenates the JS files in dir.js">
+        <echo message="Concatenating Main JS scripts..."/>
+        <concat destfile="./${dir.publish}/${dir.js}/scripts-${build.number}.js">
+            <fileset dir="./${dir.publish}/">
+                <include name="**/${dir.js.main}/*.min.js"/>
+                <exclude name="**/${dir.js.mylibs}/*.js"/>
+                <exclude name="**/${dir.js.libs}/*.js"/>
+            </fileset>      
+        </concat>
+    </target>
+```
+to this:
+
+```xml
+    <!-- JAVASCRIPT -->
+    <target name="-js.main.concat" depends="-load-build-info" description="(PRIVATE) Concatenates the JS files in dir.js">
+        <echo message="Concatenating Main JS scripts..."/>
+        <concat destfile="./${dir.publish}/${dir.js}/scripts-${build.number}.js">
+<!--Add one entry for every file-->
+	        <fileset file="./${dir.publish}/${dir.js}/plugins.js" />
+      		<fileset file="./${dir.publish}/${dir.js}/script.js" />
+        </concat>
+    </target>
+```
 ## Some notes
 
  * The build script makes some assumptions about how your javascript files are sorted. 
