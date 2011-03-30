@@ -81,3 +81,5 @@ However, the .htaccess and Build Script you probably didn't edit and therefore c
 Why sure it is. The markup is a bit more friendly to validation in HTML4, but with enough tweaks you can make it validate fine in either. An important thing to point out is that the browser doesn't really care which doctype you have (just as long as you have one). It won't render a page differently just because you switch it from the html5 doctype to XHTML. So it's only for declaring your relationship with the validator.
 
 ## Does it support hsla or rgba?
+
+## Is there a Less.js version of the css?
