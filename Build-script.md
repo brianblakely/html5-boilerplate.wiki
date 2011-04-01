@@ -109,7 +109,7 @@ If you are working with PHP-HTML files and would like to minify the HTML within 
 
 1. List the files in your project.properties's `file.pages` array.
 
-2. Open up build.xml, go to the -htmlcompress block (around line 652), add the argument to preserve php:
+2. Open up build.xml, go to the -htmlcompress block (around line 650), add the argument to preserve php:
  
    `<arg line="--preserve-php"/>`
 
