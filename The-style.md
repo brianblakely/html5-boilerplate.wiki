@@ -39,9 +39,9 @@
 * But we do not want to show link text for image replaced elements (given that they are primarily images). 
 
 #### Paged Media Styles
-* Paged media is supported only in a [[few browsers|http://en.wikipedia.org/wiki/Comparison_of_layout_engines_(Cascading_Style_Sheets)#Grammar_and_rules]].
+* Paged media is supported only in a [[few browsers|http://en.wikipedia.org/wiki/Comparison_of_layout_engines_%28Cascading_Style_Sheets%29#Grammar_and_rules]].
 * Paged media support means browsers would know how to interpret instructions on breaking content into pages and on orphans/widows.
-* We use `page-break-inside: avoid;` to prevent an image and table row from being split into two different pages, so use the same `page-break-inside: avoid;` for that as well.. 
+* We use `page-break-inside: avoid;` to prevent an image and table row from being split into two different pages, so use the same `page-break-inside: avoid;` for that as well.
 * Headings should always appear with the text they are titles for. So, we ensure headings never appear in a different page than the text they describe by using `page-break-after: avoid;`.
 * We also apply a default margin for the page specified in cm.
 * We do not want [[orphans and widows|http://en.wikipedia.org/wiki/Widows_and_orphans]] to appear on pages you print. So, by defining `orphans: 3` and `widows: 3` you define the minimal number of words that every line should contain. 
