@@ -59,7 +59,7 @@ Add your site in there if you're using boilerplate and its Awesome. (Don't if it
 * [[Stacey CMS - HTML5Boilerplate Edition | https://github.com/svnlto/stacey]] : joins staceyapp and html5-boilerplate
 
 ### HTML5 Boilerplate themes
-* [[WordPress Roots Starting Theme based on Blueprint CSS and Starkers | http://www.rootstheme.com/]]
+* [[WordPress Roots Starting Theme based on Blueprint CSS (or 960.gs) and Starkers | http://www.rootstheme.com/]]
 * [[WordPress Theme built with Compass (scss) and the Susy Grid Framework | https://github.com/jayroh/html5_boilerplate_wordpress]]
 * [[WordPress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
 * [[WordPress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
