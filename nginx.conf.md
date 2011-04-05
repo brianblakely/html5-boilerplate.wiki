@@ -61,7 +61,7 @@ gzip_vary           on;
 
 **gzip_min_length 1100** - this means that nginx should compress files have minimum size of 1100 bytes. The value is the size in bytes. You can always set this value to something higher if you do not wish to compress small files.
 
-**gzip_buffers     4 8k** - gzip_buffers 4 8k allows 4 slots of 8k buffers used to respond to clients with a gzip'd response. This means the max size of our compressed responses can be no larger than 4*8= 32 kilobytes. By default Nginx limits compressed responses to 4*8k= 32 kilobytes. If you expect to return responses which compressed size is more than 32KB in size then increase the number of buffers (e.g. 16). The single buffer size of 8K can not be increased.
+**gzip_buffers     4 8k** - gzip_buffers 4 8k allows 4 slots of 8k buffers used to respond to clients with a gzip'd response. This means the max size of our compressed responses can be no larger than 4\*8= 32 kilobytes. By default Nginx limits compressed responses to 4\*8k= 32 kilobytes. If you expect to return responses which compressed size is more than 32KB in size then increase the number of buffers (e.g. 16). The single buffer size of 8K can not be increased.
 
 **gzip_types text/html...** - are the only files types to be compressed. For example, JPG's are already compressed so it would be useless for us to try to compress them again. Text files compress very well at an average of 250% smaller. Smaller files mean less bandwidth used and less time to transmit the same amount of data. This makes your site "feel" significantly faster.
 
