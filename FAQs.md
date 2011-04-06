@@ -9,7 +9,7 @@
 * Upload your code to [JsFiddle](http://jsfiddle.net/)
 * Write a mail to the mailing list explaining what you expect to happen, and what actually happens. Do not forget the link to your fiddle from the previous step! Voilá!
 
-## No Seriously, its Boilerplate's fault!
+## No Seriously, it's Boilerplate's fault!
 * If that's the case, [submit an issue](https://github.com/paulirish/html5-boilerplate/issues) ASAP! Even better if you know the solution, as that would make it faster to fix (everyone wins!) 
 
 ## Why is the URL for jQuery without "http""?
