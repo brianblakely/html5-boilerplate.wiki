@@ -1,4 +1,5 @@
 ### sites using boilerplate in the wild
+* [[about.com|http://www.about.com]]
 * [[Satellite Voices|http://www.satellitevoices.com]]
 * [[Betterfly|http://betterfly.com]]
 * [[Hyperpublic|http://hyperpublic.com]]
