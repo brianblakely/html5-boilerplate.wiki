@@ -126,51 +126,6 @@ If you're on a Windows machine you may have to do some configuration to get the 
 #### Adding PHP to the windows command line
 Here's a handy tutorial for adding PHP to the windows command line - [[http://php.net/manual/en/install.windows.commandline.php]]
 
-#### Switching to a Java based tool
-Since, you're using ANT it's a guarantee you've got Java already installed and running on the command line. It's therefore a straightforward option to switch to the already supplied YUI Compressor to do CSS minification. This involves editing the build.xml file. The good news is, it should be as simple as replacing the existing -css task  
-
-
-```xml
-<target name="-css" description="Concatenates and Minifies any stylesheets listed in the file.stylesheets property">
-    <echo message="Minifying css..."/>
-    
-    <concat destfile="./${dir.publish}/${dir.css}/style-${build.number}.css">
-        <filelist dir="./${dir.publish}/${dir.css}" files="${stylesheet-files}"/>
-    </concat>
-    <apply executable="php" parallel="false">
-        <fileset dir="./${dir.publish}/${dir.css}/" includes="style-${build.number}.css"/>
-        <arg line="-f"/>
-        <arg path="./${dir.build.tools}/${tool.csscompressor}"/>
-        <srcfile/>
-        <redirector>
-            <outputmapper type="glob" from="style-${build.number}.css" to="./${dir.publish}/${dir.css}/style-${build.number}.min.css"/>
-        </redirector>
-    </apply>
-    <replace token="style.css" value="style-${build.number}.min.css" dir="${dir.publish}" includes="${page-files}"/>
-</target>
-```
-    
-with the following:
-
-```xml
-<target name="-css" depends="-load-build-info" description="Concatenates and Minifies any stylesheets listed in the file.stylesheets property">
-    <echo message="Minifying css..."/>
-    <concat destfile="./${dir.publish}/${dir.css}/style-${build.number}.css">
-        <filelist dir="./${dir.publish}/${dir.css}" files="${stylesheet-files}"/>
-    </concat>
-    <apply executable="java" parallel="false">
-        <fileset dir="./${dir.publish}/${dir.css}/" includes="style-${build.number}.css"/>
-        <arg line="-jar"/>
-        <arg path="./${dir.build.tools}/${tool.yuicompressor}"/>
-        <srcfile/>
-    <redirector>
-        <outputmapper type="glob" from="style-${build.number}.css" to="./${dir.publish}/${dir.css}/style-${build.number}.min.css"/>
-    </redirector>
-    </apply>
-    <replace token="style.css" value="style-${build.number}.min.css" dir="${dir.publish}" includes="${page-files}"/>
-</target>
-```
-
 ### Controlling the order of JavaScript
 If you want to concatenate several JavaScript files and the order is important then you can replace the wildcard based concat with specific file names. It's more work, but hopefully you won't have to tweak  this too often. 
 
