@@ -120,12 +120,6 @@ If you are working with PHP-HTML files and would like to minify the HTML within 
 
 Save and go! Run 'ant minify' and Bob's your uncle.
 
-#### CSS Minification on Windows
-If you're on a Windows machine you may have to do some configuration to get the PHP-based, CSS Compressor powered -css task to run. There are two approaches- switching to Java based tool or configuring windows to be able to run PHP scripts on the command line.
-
-#### Adding PHP to the windows command line
-Here's a handy tutorial for adding PHP to the windows command line - [[http://php.net/manual/en/install.windows.commandline.php]]
-
 ### Controlling the order of JavaScript
 If you want to concatenate several JavaScript files and the order is important then you can replace the wildcard based concat with specific file names. It's more work, but hopefully you won't have to tweak  this too often. 
 
