@@ -83,3 +83,5 @@ Why sure it is. The markup is a bit more friendly to validation in HTML4, but wi
 ## Does it support hsla or rgba?
 
 ## Is there a Less.js version of the css?
+
+## Is anything in the .htaccess conflicting with a wordpress theme, or can I just update my .htaccess with boiler plate goodness ?
