@@ -84,4 +84,6 @@ Why sure it is. The markup is a bit more friendly to validation in HTML4, but wi
 
 ## Is there a Less.js version of the css?
 
-## Is anything in the .htaccess conflicting with a wordpress theme, or can I just update my .htaccess with boiler plate goodness ?
+## Is anything in the .htaccess conflicting with a wordpress theme, or can I just update my .htaccess with boiler plate goodness?
+
+## Is there a way to integrate this with Zend Framework and still use the build script?
