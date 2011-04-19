@@ -1,5 +1,7 @@
 In Microsoft IIS server, web.config is the configuration file that allows for web server configuration. HTML5 Boilerplate team has identified a number of best practice server rules for making web pages fast and secure, these rules can be applied by configuring web.config file.
 
+**Note this web.config applies to IIS7.**
+
 Many settings inside web.config file embraces best practices for better web performance. Let's dig into the file and see the list of practices:
 
 **1. Add Expires or Cache-Control Header**
