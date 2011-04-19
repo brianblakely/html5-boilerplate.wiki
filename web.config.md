@@ -145,6 +145,9 @@ For security reasons, cross-domain Ajax requests are denied default , to enable 
 
 **3. Remove the WWW from the URL**
 
+Using a non-www version of a webpage will set cookies for the whole domain making cookieless domains 
+(eg. fast cdn-like access of static resources like css, js and images) impossible.
+
 ```xml
 <rewrite>
 	<rules>
