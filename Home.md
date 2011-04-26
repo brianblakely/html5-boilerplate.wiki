@@ -50,6 +50,7 @@ Add your site in there if you're using boilerplate and its Awesome. (Don't if it
 * [[node-boilerplate | https://github.com/robrighter/node-boilerplate]] : joins html5-boilerplate with Node.js, Expressjs and Socket.io
 * [[Grails | http://ghads.wordpress.com/2011/01/21/grails-html5-works/]] : a description of how to integrate with grails
 * [[ASP.NET MVC 3|https://github.com/mhamrah/Html5OpenIdTemplate]]: with OpenID & OAuth
+* [[Visual Studio 2010|http://www.jondavis.net/techblog/post/2011/04/24/HTML5-Boilerplate-Visual-Studio-2010-Template.aspx]] template with h5bp
 * [[MotherEffin HTML5 Site|https://bitbucket.org/jacob4u2/mothereffin-html5-site]] : ASP.NET MVC 3 site template available as a [[Visual Studio Extension|http://visualstudiogallery.msdn.microsoft.com/2b462e2e-5215-4d07-a4de-4c31c432c12b]] with OpenID.
 * [[django-html5-boilerplate|https://github.com/mike360/django-html5-boilerplate]]: A Django project starting template with html5-boilerplate integrated.
 * [[django-cms-html5-1140px-boilerplate|https://github.com/bitmazk/django-cms-html5-1140px-boilerplate]]: A django-cms project starting template with html5-boilerplate integrated
