@@ -60,6 +60,7 @@ Add your site in there if you're using boilerplate and its Awesome. (Don't if it
 * [[Flask-Boilerplate | http://github.com/swaroopch/flask-boilerplate]] : Flask skeleton for Apache/mod_wsgi deployment
 * [[Flask Engine | https://github.com/zachwill/flask-engine]] : Flask skeleton for Google App Engine with html5 boilerplate templating
 * [[Stacey CMS - HTML5Boilerplate Edition | https://github.com/svnlto/stacey]] : joins staceyapp and html5-boilerplate
+* [[WordPress CMS - Integrating the HTML5 Boilerplate (including Build Script) with WordPress | http://www.jaygeorge.co.uk/tag/boilerplate/]] : Tutorials on adjusting the HTML5 Boilerplate to fit your WordPress theme.
 
 ### HTML5 Boilerplate themes
 * [[WordPress Roots Starting Theme based on Blueprint CSS (or 960.gs) and Starkers | http://www.rootstheme.com/]]
