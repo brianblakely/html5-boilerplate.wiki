@@ -6,6 +6,7 @@
 ### The basics of Boilerplate
 * [[the markup]] - a walk through the techniques in the markup
 * [[the style]] - a walk through the techniques in the stylesheets
+* [[plugins.js and script.js]] - Sample usage of the two JavaScript files
 * [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it's used for and why
 * [[FAQs]] - Some questions that come up often
 * [[Make it Better]] - Tips and techniques to make it better
