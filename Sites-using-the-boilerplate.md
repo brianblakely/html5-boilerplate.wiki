@@ -58,5 +58,6 @@
 * [[Nokia Discovery Zone|http://discoveryzone.be/]] - Explore and review Nokia phones (Belgium and Holland)
 * [[Sally Hansen|http://www.sallyhansen.com/]] - Drupal based multi-lingual site for COTY
 * [[New York Color|http://www.newyorkcolor.com/]] - Drupal based multi-lingual site for COTY
+* [[PennyAce.com|http://pennyace.com/]] - One Search. All Auctions. 
 
 *This page may be edited from time to time by the project leads.*
