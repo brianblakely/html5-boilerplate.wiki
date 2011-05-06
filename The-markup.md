@@ -76,10 +76,6 @@ This trick is particularly useful for sites where regular updates to the CSS are
 
 Read more about this technique: [[Version Control with Cachebusting]]
 
-### Handheld CSS
-
-The second stylesheet reference is there for mobile browsers, like Opera Mini (the lighter-weight younger brother of Opera Mobile), which aren’t as feature-rich as the Mobile Safari and Android mobile browsers. This stylesheet is for anyone who’s still stuck on WAP, spare a thought.
-
 ### Modernizr, Javascript and HTML classes
 
 Modernizr is a Javascript library which hooks into the class attribute of the opening `html` tag (Line 2 in both versions of the Boilerplate), generates some useful classes, and sets up all browsers to properly render HTML5 elements.
@@ -113,12 +109,6 @@ The `/1/` version is [[only cached for 1 hour |http://paulirish.com/2009/caching
 **Note:** We load a protocol-independent absolute path of jQuery so you’re good to go on secure and non-secure pages. This works on all browsers as long as there is no redirection to a different URL after switching protocols. For more details on the technique, read [[The Protocol-relative URL |http://paulirish.com/2010/the-protocol-relative-url/]]. 
 
 The following line provides the page with a fallback should the CDN version of the jQuery library not be available, likely only if you are offline or developing from a `file://` protocol. Some users report things being quite slow while developing locally (or via a fileserver) with the `//` URL; if it pains you too much, add in the `http:` to the URL. The `unescape` trick is necessary for using this snippet while in an XHTML environment, otherwise you could just do `document.write('<script src="js/jquery-1.4.4.min.js"><\/script>')`.
-
-The next line of code, wrapped within a conditional comment for IE:
-
-    <script src="js/dd_belatedpng.js"></script>
-
-…is a common fix for the IE6 issue with PNG images. Again, if you don’t need to support IE6, you can drop this part like a hot potato. If you do want to support IE6, then you can find more information on using this fix over at [[Diller Design|http://www.dillerdesign.com/experiment/DD_belatedPNG/]]. This PNGfix also includes the code to correctly cache background images: (the `document.execCommand( 'BackgroundImageCache', false, true );` thing…) It’s already in `DD_belatedPNG`.
 
 #### Google Analytics Tracking Code
 
