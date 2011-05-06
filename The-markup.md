@@ -32,7 +32,7 @@ As recommended by [the HTML5 spec](http://www.whatwg.org/specs/web-apps/current-
 
 The charset should also come before the `<title>` tag, due to [[potential XSS vectors |http://code.google.com/p/doctype/wiki/ArticleUtf7]].
 
-The meta tag for compatibility mode needs to be before all elements except title & meta ([[source: msdn |http://msdn.microsoft.com/en-us/library/cc288325(VS.85\).aspx]]) And that same meta tag, can only be invoked for Chrome Frame if it is within the [[first 1024 bytes |http://code.google.com/p/chromium/issues/detail?id=23003]].
+The meta tag for compatibility mode needs to be before all elements except title & meta ([[source: msdn |http://msdn.microsoft.com/en-us/library/cc288325(VS.85%29.aspx]]) And that same meta tag, can only be invoked for Chrome Frame if it is within the [[first 1024 bytes |http://code.google.com/p/chromium/issues/detail?id=23003]].
 
 
 ### Make sure the latest version of IE is used
