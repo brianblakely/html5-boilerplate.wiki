@@ -39,4 +39,4 @@
 Consider settings your base styles and mobile-friendly less-image-heavy styles first, and [use media queries to set the more intensive desktop friendly styles](https://github.com/paulirish/html5-boilerplate/issues#issue/166). For IE8- consider using [respond.js](https://github.com/scottjehl/Respond) to make sure media-queries are detected. 
 
 ### DNS-Prefetching 
-Read more on [DNS-Prefetching]
+Read more on [DNS-Prefetching](https://github.com/paulirish/html5-boilerplate/wiki/DNS-Prefetching)
