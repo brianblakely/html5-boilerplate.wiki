@@ -1,4 +1,4 @@
-Nginx ("engine x") is a high-performance HTTP server and reverse proxy server. It's one of the three most popular HTTP servers in terms of popularity, the other two being Apache HTTP Server and IIS.
+Nginx ("engine x") is a high-performance HTTP server and reverse proxy server. It's one of the three most popular HTTP servers in terms of popularity (the other two being Apache HTTP Server and IIS).
 
 In Nginx server, nginx.conf is the configuration file that allows for web server configuration. HTML5 Boilerplate team has identified a number of best practice server rules for making web pages fast and secure, these rules can be applied by configuring nginx.conf file.
 
