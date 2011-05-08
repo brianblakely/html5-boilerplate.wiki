@@ -4,10 +4,10 @@
 * [[Get Started!]] - Read this before you begin tweaking the boilerplate.
 
 ### The basics of Boilerplate
-* [[the markup]] - a walk through the techniques in the markup
-* [[the style]] - a walk through the techniques in the stylesheets
-* [[plugins.js and script.js]] - Sample usage of the two JavaScript files
-* [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it's used for and why
+* [[the markup]] - a markup techniques walkthrough
+* [[the style]] - a stylesheet techniques walkthrough
+* [[plugins.js and script.js]] - sample usage of the two JavaScript files
+* [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it’s used for and why
 * [[FAQs]] - Some questions that come up often
 * [[Make it Better]] - Tips and techniques to make it better
 * [[Internationalization Tips]] - Things to watch out for when using languages other than English
@@ -18,7 +18,7 @@
 * [[createproject.sh]] bash script for creating a new project from the git clone easily.
 
 ### Web server configuration
-Boilerplate comes with an apache config. Others can be found in the [[server-configs repo|https://github.com/paulirish/html5-boilerplate-server-configs]]. They offer settings which aid in site performance. Below are guides on how to use them and what's inside each.
+Boilerplate comes with an apache config. Others can be found in the [[server-configs repo|https://github.com/paulirish/html5-boilerplate-server-configs]]. They offer settings which aid in site performance. Below are guides on how to use them and what’s inside each.
 
 * [[.htaccess]] -  for Apache
 * [[web.config]] -  for IIS
@@ -39,7 +39,7 @@ Boilerplate comes with an apache config. Others can be found in the [[server-con
 * [[Most of the docs in Français |http://blog.mklog.fr/article/introduction-a-html5-boilerplate]]
 
 ## [[Sites using the boilerplate]]
-Add your site in there if you're using boilerplate and its Awesome. (Don't if it's not awesome.. :)
+Add your site in there if you’re using boilerplate and it’s Awesome. (Don’t if it’s not awesome.. :)
 
 
 ## Boilerplate Integrations (CMS, etc)
@@ -48,16 +48,16 @@ Add your site in there if you're using boilerplate and its Awesome. (Don't if it
 * [[960.gs]] how to use the 960gs with boilerplate
 * [[Compass| http://github.com/sporkd/compass-html5-boilerplate ]] a boilerplate fork written in compass
 * [[Less.js | http://github.com/DominikGuzei/flawless.css]] flawless.css : a boilerplate-based project using less.js
-* [[node-boilerplate | https://github.com/robrighter/node-boilerplate]] : joins html5-boilerplate with Node.js, Expressjs and Socket.io
-* [[Grails | http://ghads.wordpress.com/2011/01/21/grails-html5-works/]] : a description of how to integrate with grails
-* [[ASP.NET MVC 3|https://github.com/mhamrah/Html5OpenIdTemplate]]: with OpenID & OAuth
+* [[node-boilerplate | https://github.com/robrighter/node-boilerplate]] : joins html5-boilerplate with Node.js, Expressjs, and Socket.io
+* [[Grails | http://ghads.wordpress.com/2011/01/21/grails-html5-works/]] : a description of how to integrate with Grails
+* [[ASP.NET MVC 3|https://github.com/mhamrah/Html5OpenIdTemplate]]: with OpenID and OAuth
 * [[Visual Studio 2010|http://www.jondavis.net/techblog/post/2011/04/24/HTML5-Boilerplate-Visual-Studio-2010-Template.aspx]] template with h5bp
 * [[MotherEffin HTML5 Site|https://bitbucket.org/jacob4u2/mothereffin-html5-site]] : ASP.NET MVC 3 site template available as a [[Visual Studio Extension|http://visualstudiogallery.msdn.microsoft.com/2b462e2e-5215-4d07-a4de-4c31c432c12b]] with OpenID.
 * [[django-html5-boilerplate|https://github.com/mike360/django-html5-boilerplate]]: A Django project starting template with html5-boilerplate integrated.
 * [[django-cms-html5-1140px-boilerplate|https://github.com/bitmazk/django-cms-html5-1140px-boilerplate]]: A django-cms project starting template with html5-boilerplate integrated
 * [[MODX Revolution „HTML5Boilerplate Template Basis“ with control.js | https://github.com/smooth-graphics/modx-boilerplate]]
-* [[Rails-3-HTML5-Boilerplate | https://github.com/Xac/Rails-3-HTML5-Boilerplate]] : Rails 3 implementation of Html5 boilerplate
-* [[Rails-HTML5-Boilerplate-Template | https://github.com/russfrisch/Rails-HTML5-Boilerplate-Template]] : Rails application template (rails new appname -m template) that HTML5 Boilerplate-ifies new Rails projects.
+* [[Rails-3-HTML5-Boilerplate | https://github.com/Xac/Rails-3-HTML5-Boilerplate]] : Rails 3 implementation of HTML5 BoilerPlate
+* [[Rails-HTML5-Boilerplate-Template | https://github.com/russfrisch/Rails-HTML5-Boilerplate-Template]] : Rails application template (rails new appname -m template) that HTML5 BoilerPlate-ifies new Rails projects.
 * [[Flask-Boilerplate | http://github.com/swaroopch/flask-boilerplate]] : Flask skeleton for Apache/mod_wsgi deployment
 * [[Flask Engine | https://github.com/zachwill/flask-engine]] : Flask skeleton for Google App Engine with html5 boilerplate templating
 * [[Stacey CMS - HTML5Boilerplate Edition | https://github.com/svnlto/stacey]] : joins staceyapp and html5-boilerplate
