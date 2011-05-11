@@ -20,7 +20,7 @@ RewriteCond %{REQUEST_URI} !(\.[a-zA-Z0-9]{1,5}|/|#(.*))$
 RewriteRule ^(.*)$ $1/ [R=301,L]
 ```
 
-### 3. be careful of the order, makes sure you test thoroughly in your staging environment, for the above example, the order is add trailing slash first, and add your existing rule after:
+### 3. be careful of the order, make sure you test thoroughly in your staging environment, for the above example, the order is add trailing slash first, and add your existing rule after:
 
 ```
 # this adds trailing slash
