@@ -1,6 +1,6 @@
 There has been a lot of cases lately when people copy and paste .htaccess to their existing development environment and gets redirect errors and 404 errors.
 
-Here is a short instruction to show you how to integrate the rewrite rules in H5BP with different CMS tools. There are three areas you need to look out for:
+Here is a short instruction to show you how to integrate the rewrite rules in H5BP with different CMS tools. There are 4 areas you need to look out for:
 
 ### 1. keep a backup
 If you use H5BP htaccess on an existing site, always keep a backup of your htaccess and test thoroughly on your staging server before using it on a production server.
