@@ -94,7 +94,7 @@ root /sites/example.com/public;
 **listen 80** - Listen to port 80. 
 The listen directive specifies the address and port accepted by the enclosing server {...} block. It is possible to specify only an address, only a port, or a server name as the address. In this case, it listens to port 80.
 
-** default deferred** - indicates to use that postponed accept(2) on Linux with. The listen directive accepts several parameters, specific to the system calls listen(2) and bind(2). These parameters must follow the default parameter.
+**default deferred** - indicates to use that postponed accept(2) on Linux with. The listen directive accepts several parameters, specific to the system calls listen(2) and bind(2). These parameters must follow the default parameter.
 
 **server_name example.com** - The name becomes the basic name of server. By default the name of the machine (hostname) is used. In this case, it's specified as example.com
 
