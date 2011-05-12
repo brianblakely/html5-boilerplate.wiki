@@ -101,6 +101,20 @@ Some folks like to park static assets in a separate folder to segregate them out
      dir.css = _assets/css
      dir.images = _assets/images
 
+#### configure deep nested files
+
+There is a special syntax one could use to include or exclude deep nested files in config.
+
+For example, if you put compass source files inside css/src/ folder. but if you are using a setting like the one below, the build script still includes scss files in the build result.
+```
+file.exclude = *.scss
+```
+
+To solve this issue, you could use the syntax below:
+```
+file.exclude = **/*.scss
+```
+
 ### Advanced Tasks 
 The following require a bit more work, often touching on editing or creating tasks in the build.xml itself
 
