@@ -87,6 +87,12 @@ Why sure it is. The markup is a bit more friendly to validation in HTML4, but wi
 
 ## Is there a Less.js version of the css?
 
+Less.js is a superset of css, meaning there is no need for a special version. Here is what you do:
+
+* rename the `styles.css` to `styles.less`
+* change the linking in your `index.html` from `rel="stylesheet"` to `rel="stylesheet/less"`
+* link the less.js *after* the style-files.
+
 ## Is anything in the .htaccess conflicting with a wordpress theme, or can I just update my .htaccess with boiler plate goodness?
 
 ## Is there a way to integrate this with Zend Framework and still use the build script?
