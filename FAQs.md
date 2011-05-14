@@ -25,6 +25,9 @@
 * a `list-style-image:none` style that only is necessary for IE6 and IE7 is in the `nav ul` styles. ([issue #263](https://github.com/paulirish/html5-boilerplate/issues/closed#issue/263))
 * If you've given up on IE6 users, you should [[prompt for chromeframe install|http://www.chromium.org/developers/how-tos/chrome-frame-getting-started#TOC-Detecting-Google-Chrome-Frame-and-P]] so other people get the benefit of upgraded users.
 
+## I get 404 errors and page not found errors, what is the cause?
+Most probably, this is caused by the redirect script in .htaccess, read more about it at the following wiki page: [[proper usage of trailing slash redirects]]
+
 ## I can't get EmulateIE8 mode to work in IE9 Beta
 The use of conditional comments on the HTML tag seem to trigger IE9 Beta to only render on IE9 Standards mode. If you want to use EmulateIE8 mode, use the conditional comments on the body tag. [[more in issue 125|https://github.com/paulirish/html5-boilerplate/issues/issue/125]]
 
