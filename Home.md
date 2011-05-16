@@ -71,7 +71,7 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
 * [[WordPress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
 * [[WordPress Bones Development Theme | http://themble.com/bones]]
 * [[WordPress Handcrafted WP Starter Theme | http://randyjensenonline.com/thoughts/handcrafted-wp-starter-theme]]
-* [[Wordpress Brunelleschi Theme with 1140 Grid integration | http://kitmacallister.com/2011/brunelleschi-1-0/]]
+* [[Wordpress Brunelleschi Theme with 1140 Grid integration | http://kitmacallister.com/2011/brunelleschi/]]
 * [[Django template with boilerplate |https://github.com/HowlingEverett/django-html5boilerplate]]
 * [[Umbraco theme | http://our.umbraco.org/projects/starter-kits/html5-boilerplate-v091-html5-backbone-starter-kit]]
 * [[HTML5Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
