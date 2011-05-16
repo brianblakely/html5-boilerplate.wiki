@@ -61,5 +61,6 @@
 * [[PennyAce.com|http://pennyace.com/]] - One Search. All Auctions.
 * [[Get a Room @ Rock Werchter|http://www.facebook.com/junkers.be?sk=app_196498373727409]] - Facebook contest for Junkers Belgium / Rock Werchter.
 * [[Jerry Seinfeld|http://www.jerryseinfeld.com/]] Jerry Seinfeld Personal Archives
+* [[Join Me @ Deloitte|http://joindeloitte.com.au]] - Deloitte Australia's social media recruitment app
 
 *This page may be edited from time to time by the project leads.*
