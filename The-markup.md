@@ -1,3 +1,17 @@
+### Quotes
+
+In HTML, we use `"` as quotes around attribute values, like this:
+
+    <a href="foo">bar</a>
+
+In JavaScript, we use `'` as much as possible.
+
+    alert('qux');
+
+This way, we can use consistent quotes when writing HTML inside of JS:
+
+    alert('<a href="foo">bar</a>');
+
 ### IE `html` tag classes
 
 A series of ‘if’ statements detecting the IE browser version and applying the relevant class to the html tag. The benefit of this is it allows CSS fixes for specific IE version without hacks such as:
