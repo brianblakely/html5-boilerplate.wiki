@@ -42,7 +42,7 @@ HTML5 doesn’t require the `<html>`,`<head>` and `<body>` tags (browsers add th
 
 ### The order of charset, meta tags, and `<title>`...
 
-As recommended by [the HTML5 spec](http://www.whatwg.org/specs/web-apps/current-work/complete/semantics.html#charset) (4.2.5.5 Specifying the document's character encoding), add your charset declaration early (before any ASCII art ;) to avoid a potential [encoding-related security issue](http://code.google.com/p/doctype/wiki/ArticleUtf7) in IE. It should come in the first [1024 bytes](http://html5.org/tools/web-apps-tracker?from=5859&to=5860) . 
+As recommended by [the HTML5 spec](http://www.whatwg.org/specs/web-apps/current-work/complete/semantics.html#charset) (4.2.5.5 Specifying the document's character encoding), add your charset declaration early (before any ASCII art ;) to avoid a potential [encoding-related security issue](http://code.google.com/p/doctype/wiki/ArticleUtf7) in IE. It should come in the first [1024 bytes](http://www.whatwg.org/specs/web-apps/current-work/multipage/semantics.html#charset).
 
 The charset should also come before the `<title>` tag, due to [[potential XSS vectors |http://code.google.com/p/doctype/wiki/ArticleUtf7]].
 
