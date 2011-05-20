@@ -52,6 +52,7 @@ any explicit prefetch links immediately after the "meta charset" tag:
 
 ```html
 <!doctype html>
+<html>
 <!--[if lt IE 7]> <html class="no-js ie6" lang="en"> <![endif]-->
 <!--[if IE 7]>    <html class="no-js ie7" lang="en"> <![endif]-->
 <!--[if IE 8]>    <html class="no-js ie8" lang="en"> <![endif]-->
