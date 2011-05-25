@@ -87,7 +87,7 @@ Use UTF-8 encoding for CSS,JavaScript,JSON,RSS,HTML and XML serve text/plain or 
 <mimeMap fileExtension=".ogg" mimeType="video/ogg" />
 <mimeMap fileExtension=".ogv" mimeType="video/ogg" />
 <mimeMap fileExtension=".webm" mimeType="video/webm" />
-```					
+```
 
 **8. Proper SVG Serving**
 
@@ -96,7 +96,7 @@ Use UTF-8 encoding for CSS,JavaScript,JSON,RSS,HTML and XML serve text/plain or 
 <mimeMap fileExtension=".svgz" mimeType="images/svg+xml" />
 
 Required for SVG Webfonts on iPad 
-```				
+```
 	
 **9. HTML4 Web font MIMEtypes**
 
