@@ -37,7 +37,8 @@ According to Heather Champ, former community manager at flickr, you should not a
 ```
 **_WARNING:_** DO NOT INCLUDE ON PAGES THAT SHOULD APPEAR IN SEARCH ENGINES.
 
-**&#9733; Firefox and IE Search Plugins **
+
+**&#9733; Firefox and IE Search Plugins**
 
 Sites with in-site search functionality should be strongly considered for a browser search plugin.  A "search plugin" is an XML file which defines how your plugin behaves in the browser. [[How to make a browser search plugin|http://www.google.com/search?ie=UTF-8&q=how+to+make+browser+search+plugin]].
 ```
