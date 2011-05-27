@@ -9,7 +9,7 @@
 * [[plugins.js and script.js]] - sample usage of the two JavaScript files
 * [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it’s used for and why
 * [[FAQs]] - Some questions that come up often
-* [[&lt;head&gt; Tips]] - Helpful things to keep in your &lt;head&gt;
+* [[&lt;head&gt; Tips|-head--Tips]] - Helpful things to keep in your &lt;head&gt;
 * [[Make it Better]] - Tips and techniques to make it better
 * [[Internationalization Tips]] - Things to watch out for when using languages other than English
 * [[Notes on using PNG]] - Things to consider while using PNG images. 
