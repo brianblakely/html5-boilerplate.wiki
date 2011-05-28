@@ -74,7 +74,7 @@ If you don't provide the env variable it will use the production environment
 
 ## Configuration Cookbook
 
-The following outlines some basic (and not so basic tasks) that you might need to accomplish when using the build script. 
+The following outlines some basic (and not so basic) tasks that you might need to accomplish when using the build script. 
 
 As always, feel free to pitch in and add your own examples. 
 
