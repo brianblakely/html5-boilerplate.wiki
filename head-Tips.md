@@ -53,7 +53,7 @@ Kill IE6's pop-up-on-mouseover toolbar for images that can interfere with certai
 ```
     
 ##### IE9 Pinned Sites
-Enabling your application for pinning will allow IE9 users to add it to their Windows Taskbar and Start Menu.  This comes with a range of new tools that you can easily configure with the elements below.  See more [[documentation on IE9 Pinned Sites|http://msdn.microsoft.com/en-ca/library/gg131029(VS.85).aspx]].
+Enabling your application for pinning will allow IE9 users to add it to their Windows Taskbar and Start Menu.  This comes with a range of new tools that you can easily configure with the elements below.  See more [[documentation on IE9 Pinned Sites|http://msdn.microsoft.com/en-us/library/gg131029.aspx]].
 
 **&#9733; Name the Pinned Site for Windows**
 
