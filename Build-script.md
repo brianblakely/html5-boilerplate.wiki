@@ -10,6 +10,7 @@
 * Updates your HTML to reference these new hyper-optimized CSS + JS files
 * Updates your HTML to use the minified jQuery instead of the development version
 * Remove unneeded references from HTML (like a root folder favicon)
+* Runs your JavaScript through a code quality tool (optional)
 
 ## How to Use
 
@@ -114,6 +115,17 @@ To solve this issue, you could use the syntax below:
 ```
 file.exclude = **/*.scss
 ```
+
+#### Running JSHint and JSLint
+Optionally, you can have the build script run your JavaScript files through JSHint or JSLint to help detect errors or potential problems. This is not necessary for any of the other build options, and build failure when running these targets only means that errors were found during the quality check. To run, simply specify one of the following:
+
+    ant build jshint
+    ant build jslint
+
+JSHint and JSLint can both be configured with a variety of options. The defaults can be found in the `default.properties` file, and you can override them in `project.properties`. See [[http://jshint.com/]] and [[http://www.jslint.com/lint.html]] for more information.
+
+Note that these targets are set to exclude any JavaScript files ending in ".min.js", as well as files located within the js/libs directory.
+
 
 ### Advanced Tasks 
 The following require a bit more work, often touching on editing or creating tasks in the build.xml itself
