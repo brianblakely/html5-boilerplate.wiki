@@ -1,5 +1,7 @@
 Granularly adjust the way your application interacts with search engines, browsers, and other applications with easy-to-include elements within the &lt;head&gt; of your HTML documents.
 
+**Contributor:** [[Brian Blakely|https://github.com/brianblakely]] (Gmail: anewpage.media)
+
 ### &lt;head&gt;
   
 ##### [[DNS prefetching|http://html5boilerplate.com/docs/#DNS-Prefetching]]    
@@ -7,15 +9,15 @@ Granularly adjust the way your application interacts with search engines, browse
 
 Make a DNS handshake with a foreign domain, so the connection goes faster when the user eventually needs to access it.  This works well for loading in assets (like images) from another domain, or a JavaScript library from a CDN.
 ```
-<link rel="dns-prefetch" href="//example.com">
-<link rel="dns-prefetch" href="//ajax.googleapis.com">
+<link rel="dns-prefetch" href="//example.com" />
+<link rel="dns-prefetch" href="//ajax.googleapis.com" />
 ```
 You can use as many of these as you need, but it's best if they are all immediately after the [[Meta Charset|https://developer.mozilla.org/en/HTML/Element/meta#attr-charset]] element (which should go right at the top of the &lt;head&gt;), so the browser can act on them ASAP.
 
 **&#9733; Disable automatic DNS prefetching.**
 
 ```
-<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta http-equiv="x-dns-prefetch-control" content="off" />
 ```
 **_WARNING:_** THIS MAY MAKE YOUR SITE SLOWER IF YOU RELY ON RESOURCES FROM FOREIGN DOMAINS.
 
@@ -25,7 +27,7 @@ You can use as many of these as you need, but it's best if they are all immediat
 [[Learn how to make a sitemap|http://www.sitemaps.org/protocol.php]]
 
 ```
-<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
 ```
 
 **&#9733; Hiding pages from search engines**
@@ -84,7 +86,7 @@ If the site should go to a specific URL when it is pinned (such as the homepage)
 IE9 will automatically use the overall color of your Pinned Site's favicon to shade its browser buttons.  UNLESS you give it another color here. Only use named colors ("red") or hex colors ("#f00").
 
 ```
-<meta name="msapplication-navbutton-color" content="#f00"/>
+<meta name="msapplication-navbutton-color" content="#f00" />
 ```
 
 **&#9733; Manually Set the Window Size of a Pinned Site**
@@ -92,15 +94,15 @@ IE9 will automatically use the overall color of your Pinned Site's favicon to sh
 If the site should open at a certain window size once pinned, you can specify the dimensions here. It only supports static pixel dimensions. 800x600 minimum.
 
 ```
-<meta name="msapplication-window" content="width=800;height=600"/>
+<meta name="msapplication-window" content="width=800;height=600" />
 ```
 
 **&#9733; Jump List (Right-Click) "Tasks"**
 
 Add Jump List Tasks that will appear when the Pinned Site's icon gets a right-click. Each Task goes to the specified URL, and gets its own mini icon (essentially a favicon, a 16x16 .ICO).  You can add as many of these as you need.
 ```
-<meta name="msapplication-task" content="name=Task 1;action-uri=http://host/Page1.html;icon-uri=http://host/icon1.ico"/>
-<meta name="msapplication-task" content="name=Task 2;action-uri=http://microsoft.com/Page2.html;icon-uri=http://host/icon2.ico"/>
+<meta name="msapplication-task" content="name=Task 1;action-uri=http://host/Page1.html;icon-uri=http://host/icon1.ico" />
+<meta name="msapplication-task" content="name=Task 2;action-uri=http://microsoft.com/Page2.html;icon-uri=http://host/icon2.ico" />
 ```
 
 ##### Facebook Open Graph Data
@@ -134,7 +136,7 @@ Signal to the world "This is the shortened URL to use this page!" Poorly support
 Have an RSS feed? Link to it here. Want to [[learn how to write an RSS feed from scratch|http://www.rssboard.org/rss-specification]]?
 
 ```
-<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="/rss.xml" />
 ```
 
 **&#9733; Atom**
@@ -142,13 +144,13 @@ Have an RSS feed? Link to it here. Want to [[learn how to write an RSS feed from
 Atom is similar to RSS, and you might prefer to use it instead of or in addition to it. [[See what Atom's all about|http://www.atomenabled.org/developers/protocol/]].
 
 ```
-<link rel="alternate" type="application/x.atom+xml" title="Atom" href="/atom.xml">
+<link rel="alternate" type="application/x.atom+xml" title="Atom" href="/atom.xml" />
 ```
 
 ##### Pingbacks
 Your server may be notified when another site links to yours. The href attribute should contain the location of your pingback service.
 ```
-<link rel="pingback" href="">
+<link rel="pingback" href="" />
 ```
 
 * High-level explanation: http://codex.wordpress.org/Introduction_to_Blogging#Pingbacks
