@@ -141,7 +141,7 @@ Have an RSS feed? Link to it here. Want to [[learn how to write an RSS feed from
 
 **&#9733; Atom**
 
-Atom is similar to RSS, and you might prefer to use it instead of or in addition to it. [[See what Atom's all about|http://www.atomenabled.org/developers/protocol/]].
+Atom is similar to RSS, and you might prefer to use it instead of or in addition to it. [[See what Atom's all about|http://www.atomenabled.org/developers/syndication/]].
 
 ```
 <link rel="alternate" type="application/x.atom+xml" title="Atom" href="/atom.xml" />
