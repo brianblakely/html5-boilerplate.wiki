@@ -116,7 +116,7 @@ You can control the information that Facebook displays when users share your sit
 ##### URLs
 **&#9733; Canonical URL**
 
-Signal to search engines and others "Use this URL for this page!" Useful when parameters after a # or ? is used to control the display state of a page.  _http://www.example.com/cart.html?shopping-cart-open=true_ can be indexed as the cleaner, more accurate _http://www.example.com/cart.html_.
+Signal to search engines and others "Use this URL for this page!" Useful when parameters after a # or ? is used to control the display state of a page.  `http://www.example.com/cart.html?shopping-cart-open=true` can be indexed as the cleaner, more accurate `http://www.example.com/cart.html`.
 
 ```
 <link rel="canonical" href="" />
