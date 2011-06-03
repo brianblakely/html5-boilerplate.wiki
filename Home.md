@@ -1,6 +1,6 @@
-# HTML5 Boilerplate Documentation *(beta)**
+# HTML5 Boilerplate Documentation *(beta)*
 
-### Get Started!
+### Get Started!!
 * [[Get Started!]] - Read this before you begin tweaking the boilerplate.
 
 ### The basics of Boilerplate
