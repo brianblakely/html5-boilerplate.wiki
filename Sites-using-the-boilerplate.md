@@ -62,5 +62,6 @@
 * [[Jerry Seinfeld|http://www.jerryseinfeld.com/]] Jerry Seinfeld Personal Archives
 * [[Join Me @ Deloitte|http://joindeloitte.com.au]] - Deloitte Australia's social media recruitment app
 * [[Radisson Blu|http://design.radissonblu.com]] - Find the hotel that speaks to your sense of style
+* [[Isobar Code Standards|http://na.isobar.com/standards/]] - Front-end Code Standards & Best Practices
 
 *This page may be edited from time to time by the project leads.*
