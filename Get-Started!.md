@@ -35,3 +35,6 @@ If you actually know what goes within each of these files, consider going throug
 * You might also want to update the apple-touch-icon.png with the same. 
 * Edit the 404.html to add some professional touch.
 * There might be pages that you want to hide from search engines, add them to robots.txt
+
+### Articles on getting started with HTML5 Boilerplate
+* Dan Wahlin has a nice article on [how to get started with HTML5 Boilerplate](http://weblogs.asp.net/dwahlin/archive/2011/06/05/getting-started-using-html5-boilerplate.aspx), including some explanation of the QUnit tests
