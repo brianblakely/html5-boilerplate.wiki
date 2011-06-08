@@ -48,7 +48,7 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
 ### Integration with other frameworks
 * [[960.gs]] how to use the 960gs with boilerplate
 * [[Compass| http://github.com/sporkd/compass-html5-boilerplate ]] a boilerplate fork written in compass
-* [[Less.js | http://github.com/DominikGuzei/flawless.css]] flawless.css : a boilerplate-based project using less.js
+* [[Flaw{LESS} | http://github.com/DominikGuzei/flawless.css]] : a boilerplate-based project using less.js
 * [[node-boilerplate | https://github.com/robrighter/node-boilerplate]] : joins html5-boilerplate with Node.js, Expressjs, and Socket.io
 * [[Grails | http://ghads.wordpress.com/2011/01/21/grails-html5-works/]] : a description of how to integrate with Grails
 * [[ASP.NET MVC 3|https://github.com/mhamrah/Html5OpenIdTemplate]]: with OpenID and OAuth
