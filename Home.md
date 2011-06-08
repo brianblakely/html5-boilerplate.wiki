@@ -65,22 +65,24 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
 * [[WordPress CMS - Integrating the HTML5 Boilerplate (including Build Script) with WordPress | http://www.jaygeorge.co.uk/tag/boilerplate/]] : Tutorials on adjusting the HTML5 Boilerplate to fit your WordPress theme.
 
 ### HTML5 Boilerplate themes
-* [[WordPress Roots Starting Theme based on Blueprint CSS (or 960.gs) and Starkers | http://www.rootstheme.com/]]
-* [[WordPress Theme built with Compass (scss) and the Susy Grid Framework | https://github.com/jayroh/html5_boilerplate_wordpress]]
-* [[WordPress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
-* [[WordPress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
-* [[WordPress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
-* [[WordPress Bones Development Theme | http://themble.com/bones]]
-* [[WordPress Handcrafted WP Starter Theme | http://randyjensenonline.com/thoughts/handcrafted-wp-starter-theme]]
-* [[Wordpress Brunelleschi Theme with 1140 Grid integration | http://kitmacallister.com/2011/brunelleschi/]]
+* **WordPress Themes**
+ * [[WordPress Roots Starting Theme based on Blueprint CSS (or 960.gs) and Starkers | http://www.rootstheme.com/]]
+ * [[WordPress Theme built with Compass (scss) and the Susy Grid Framework | https://github.com/jayroh/html5_boilerplate_wordpress]]
+ * [[WordPress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
+ * [[WordPress Thematic Theme | http://github.com/sams/Thematic-html5boilerplate]]
+ * [[WordPress Theme with Bruce Lawson's HTML5 layout | http://github.com/zencoder/html5-boilerplate-for-wordpress]]
+ * [[WordPress Bones Development Theme | http://themble.com/bones]]
+ * [[WordPress Handcrafted WP Starter Theme | http://randyjensenonline.com/thoughts/handcrafted-wp-starter-theme]]
+ * [[Wordpress Brunelleschi Theme with 1140 Grid integration | http://kitmacallister.com/2011/brunelleschi/]]
 * [[Django template with boilerplate |https://github.com/HowlingEverett/django-html5boilerplate]]
 * [[Umbraco theme | http://our.umbraco.org/projects/starter-kits/html5-boilerplate-v091-html5-backbone-starter-kit]]
-* [[HTML5Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
-* [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
-* [[HTML5Boilerplate Extension for Contao|http://www.contao.org/extension-list/view/html5boilerplate.90053.en.html]]
-* [[HTML5 Boilerplate Template Bundle for TextMate|http://www.dontcom.com/post/1546820479/html5-boilerplate-textmate-template-bundles]]
-* [[Magento HTML5 Boilerplate Theme including CSS3PIE | https://github.com/zeljkoprsa/Magento-Boilerplate]]
-* [[Concrete5 HTML5 Boilerplate Starter Theme | http://www.concrete5.org/marketplace/themes/theme-blank-html5-boilerplate/]]
+* **HTML5Boilerplate for [x]**
+ * [[HTML5Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
+ * [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
+ * [[HTML5Boilerplate Extension for Contao|http://www.contao.org/extension-list/view/html5boilerplate.90053.en.html]]
+ * [[HTML5 Boilerplate Template Bundle for TextMate|http://www.dontcom.com/post/1546820479/html5-boilerplate-textmate-template-bundles]]
+ * [[Magento HTML5 Boilerplate Theme including CSS3PIE | https://github.com/zeljkoprsa/Magento-Boilerplate]]
+ * [[Concrete5 HTML5 Boilerplate Starter Theme | http://www.concrete5.org/marketplace/themes/theme-blank-html5-boilerplate/]]
 
 ### Better web development
 * [[Patterns for writing better JavaScript]]
