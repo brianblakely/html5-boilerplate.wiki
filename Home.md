@@ -83,6 +83,7 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
  * [[HTML5 Boilerplate Template Bundle for TextMate|http://www.dontcom.com/post/1546820479/html5-boilerplate-textmate-template-bundles]]
  * [[Magento HTML5 Boilerplate Theme including CSS3PIE | https://github.com/zeljkoprsa/Magento-Boilerplate]]
  * [[Concrete5 HTML5 Boilerplate Starter Theme | http://www.concrete5.org/marketplace/themes/theme-blank-html5-boilerplate/]]
+ * [[Jekyll HTML5 Boilerplate Template with Compass | https://github.com/ericdfields/HTML5-Boilerplate-Jekyll-Template]]
 
 ### Better web development
 * [[Patterns for writing better JavaScript]]
