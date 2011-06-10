@@ -14,8 +14,6 @@ Make a DNS handshake with a foreign domain, so the connection goes faster when t
 ```
 You can use as many of these as you need, but it's best if they are all immediately after the [[Meta Charset|https://developer.mozilla.org/en/HTML/Element/meta#attr-charset]] element (which should go right at the top of the &lt;head&gt;), so the browser can act on them ASAP.
 
-**&#9733; Cloud it be archived by setting headers?.**
-
 **&#9733; Disable automatic DNS prefetching.**
 
 ```
