@@ -40,3 +40,6 @@ Consider settings your base styles and mobile-friendly less-image-heavy styles f
 
 ### DNS-Prefetching 
 Read more on [DNS-Prefetching](https://github.com/paulirish/html5-boilerplate/wiki/DNS-Prefetching)
+
+### Common analytics augments
+Read more on [Common-Analytics-Augments](https://github.com/paulirish/html5-boilerplate/wiki/Common-Analytics-Augments)
