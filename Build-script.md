@@ -247,7 +247,7 @@ If you receive the following errors:
       build.xml:136: The following error occurred while executing this line:
       build.xml:441: concat doesn't support the "overwrite" attribute
 
-This is because versions of Ant prior to 1.8.0 do not support the overwrite="no" attribute.
+This is because versions of Ant prior to 1.8.2 do not support the overwrite="no" attribute.
 
 You will need to either upgrade to a later version of Ant or remove all of the occurrences of overwrite="no" from the build.xml file.
 
