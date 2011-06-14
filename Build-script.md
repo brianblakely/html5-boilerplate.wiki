@@ -231,6 +231,14 @@ Then drop this into the top of your .htaccess:
 This allows you to serve a subfolder as if its the root of your site. So now to update production you can just to do a `git pull && cd build && ant build` or what have you, whenever you want it updated.
 
 
+## Troubleshooting
+
+If you are using Ubuntu Linux and receiving the following error when running ant:
+
+    Unable to locate tools.jar. Expected to find it in /usr/lib/jvm/java-6-openjdk/lib/tools.jar
+
+See [this blog post](http://www.ichilton.co.uk/blog/linux/fixing-the-ubuntu-unable-to-locate-tools-jar-error-447.html) for how to resolve the problem.
+
 ## Ports
 
 It has been roughly ported to Rake:  [[http://github.com/avdgaag/html5-boilerplate/commits/rake]] (a while ago)
