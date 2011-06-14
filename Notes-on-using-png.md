@@ -1,5 +1,5 @@
 # Notes on using PNGs
-[Here are some useful image optimization techniques](http://www.slideshare.net/stoyan/image-optimization-for-the-web-at-phpworks-presentation). There are some things to keep in mind while using PNG image format. 
+[Here are some useful image optimization techniques](http://www.slideshare.net/stoyan/image-optimization-for-the-web-at-phpworks-presentation). There are some things to keep in mind while using PNG image format.
 
 PNG comes in three flavours; 8-bit, 24-bit and 32-bit. A 32-bit PNG is a 24-bit PNG with a transparent Alpha channel. [8-bit pngs with transparency are recognized mostly by IE6](http://blogs.sitepoint.com/2007/09/18/png8-the-clear-winner/), while transparent 32-bit PNG are not. So, you can do one of three things with transparent/semi-transparent 32-bit PNG images for IE6:
 
@@ -18,3 +18,8 @@ Mostly 8-bit PNGs are smaller than the 32-bit variety. There is no discernable d
 
 DD_BelatedPNG script uses VML to render the transparency and is useful if you have few PNGs on which the script needs to work on. If you have a page with scores of PNG images, using DD_BelatedPNG might end up slowing down your page. You could either target a small set of PNGs for it, or convert them into 8-bit PNGs.
 
+### Additional optimization
+Here are some more interesting techniques:
+
+ * [Clever PNG optimization techniques](http://www.smashingmagazine.com/2009/07/15/clever-png-optimization-techniques/)
+ * [Clever JPEG optimization techniques](http://www.smashingmagazine.com/2009/07/01/clever-jpeg-optimization-techniques/)
