@@ -239,11 +239,13 @@ If you are using Ubuntu Linux and receiving the following error when running ant
 
 See [this blog post](http://www.ichilton.co.uk/blog/linux/fixing-the-ubuntu-unable-to-locate-tools-jar-error-447.html) for how to resolve the problem.
 
+---
 
 If you receive the following errors:
-    UILD FAILED
-    build.xml:136: The following error occurred while executing this line:
-    build.xml:441: concat doesn't support the "overwrite" attribute
+
+      UILD FAILED
+build.xml:136: The following error occurred while executing this line:
+build.xml:441: concat doesn't support the "overwrite" attribute
 
 This is because versions of Ant prior to 1.8.0 do not support the overwrite="no" attribute.
 
