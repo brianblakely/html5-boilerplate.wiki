@@ -243,7 +243,7 @@ See [this blog post](http://www.ichilton.co.uk/blog/linux/fixing-the-ubuntu-unab
 
 If you receive the following errors:
 
-      UILD FAILED
+      BUILD FAILED
       build.xml:136: The following error occurred while executing this line:
       build.xml:441: concat doesn't support the "overwrite" attribute
 
