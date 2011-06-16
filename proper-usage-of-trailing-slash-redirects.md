@@ -6,7 +6,7 @@ Here is a short instruction to show you how to integrate the rewrite rules in H5
 If you use H5BP htaccess on an existing site, always keep a backup of your htaccess and test thoroughly on your staging server before using it on a production server.
 
 ### 2. merge not replace your existing rules
-for example, if you use CodeIgnighter, you may have existing URL rewrite rules like: 
+for example, if you use CodeIgniter, you may have existing URL rewrite rules like: 
 ```
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
