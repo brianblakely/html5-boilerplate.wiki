@@ -66,5 +66,6 @@
 * [[Radisson Blu|http://design.radissonblu.com]] - Find the hotel that speaks to your sense of style
 * [[Isobar Code Standards|http://na.isobar.com/standards/]] - Front-end Code Standards & Best Practices
 * [[ala [illustration screendesign code]|http://ala.ch/]]
+* [[#beerblogging|http://beerblogging.org]] - #beerblogging
 
 *This page may be edited from time to time by the project leads.*
