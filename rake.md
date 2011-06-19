@@ -9,6 +9,9 @@ For details see https://github.com/paulirish/html5-boilerplate/issues/516
 ##Documentation for current build script
 
  - https://github.com/paulirish/html5-boilerplate/wiki/Build-script
+ - [the build.xml file](https://github.com/paulirish/html5-boilerplate/blob/master/build/build.xml)
+ - [build script docs.. what it does in English](http://html5boilerplate.com/docs/#build-script)
+ - [existing open buildscript tickets](https://github.com/paulirish/html5-boilerplate/issues?labels=build&sort=created&direction=desc&state=open&page=1)
 
 ##Ideas
 
