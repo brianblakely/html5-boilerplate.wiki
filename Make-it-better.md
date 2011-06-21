@@ -11,7 +11,7 @@
 * [Tell your users to Enable JavaScript](http://github.com/paulirish/html5-boilerplate/issues/closed#issue/115/comment/439219)
 * [Color considerations for printing](http://www.merttol.com/articles/css/too-light-for-print.html)
 * Use Google's recommendations for SEO: [the Google SEO Starter Guide](http://googlewebmastercentral.blogspot.com/2008/11/googles-seo-starter-guide.html)
-* Dig into the new [link rela`tions](http://blog.whatwg.org/the-road-to-html-5-link-relations)
+* Dig into the new [link relations](http://blog.whatwg.org/the-road-to-html-5-link-relations)
 * Consider some opinionated [web do's and web dont's](http://webdosanddonts.com/)
 * To remove gloss from iPhone home screen rel value should be "apple-touch-icon-precomposed"
 * [Simulate link printing in IE with JS](http://beckelman.net/post/2009/02/16/Use-jQuery-to-Show-a-Linke28099s-Address-After-its-Text-When-Printing-In-IE6-and-IE7.aspx)
