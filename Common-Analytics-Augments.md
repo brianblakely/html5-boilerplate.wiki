@@ -13,7 +13,7 @@ All you need is to add to the js/plugins.js :
  */
 if (typeof _gaq !== "undefined" && _gaq !== null) {
   $(document).ajaxSend(function(event, xhr, settings){
-    gaq.push(['_trackPageview', settings.url]);
+    _gaq.push(['_trackPageview', settings.url]);
   });
 }
 ```
