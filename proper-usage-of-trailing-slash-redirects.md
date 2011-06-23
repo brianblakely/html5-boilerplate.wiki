@@ -1,9 +1,24 @@
+Trailing slash redirects can be done by adding one of the options below in .htaccess
+
+Option 1
+Rewrite "domain.com/foo -> domain.com/foo/"
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_URI} !(\.[a-zA-Z0-9]{1,5}|/|#(.*))$
+    RewriteRule ^(.*)$ $1/ [R=301,L]
+
+
+Option 2
+Rewrite "domain.com/foo/ -> domain.com/foo"
+
+    RewriteRule ^(.*)/$ $1 [R=301,L]
+
 There has been a lot of cases lately when people copy and paste .htaccess to their existing development environment and gets redirect errors and 404 errors.
 
-Here is a short instruction to show you how to integrate the rewrite rules in H5BP with different CMS tools. There are 4 areas you need to look out for:
+Here is a short instruction to show you how to integrate the rewrite rules with different CMS tools. There are 4 areas you need to look out for:
 
 ### 1. keep a backup
-If you use H5BP htaccess on an existing site, always keep a backup of your htaccess and test thoroughly on your staging server before using it on a production server.
+If you use trailing slash redirects on an existing site, always keep a backup of your htaccess and test thoroughly on your staging server before using it on a production server.
 
 ### 2. merge not replace your existing rules
 for example, if you use CodeIgniter, you may have existing URL rewrite rules like: 
