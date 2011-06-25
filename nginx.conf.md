@@ -98,7 +98,7 @@ The listen directive specifies the address and port accepted by the enclosing se
 
 **server_name example.com** - The name becomes the basic name of server. By default the name of the machine (hostname) is used. In this case, it's specified as example.com
 
-**expires 1M** - expires in 1 minute
+**expires 1M** - expires in 1 month
 
 **root** - root specifies the document root for the requests. For example, with this configuration, /sites/example.com/public is the root. 
 
