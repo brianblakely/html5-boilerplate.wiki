@@ -58,7 +58,8 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
 * [[django-cms-html5-1140px-boilerplate|https://github.com/bitmazk/django-cms-html5-1140px-boilerplate]]: A django-cms project starting template with html5-boilerplate integrated
 * [[MODX Revolution „HTML5Boilerplate Template Basis“ with control.js | https://github.com/smooth-graphics/modx-boilerplate]]
 * [[Rails-3-HTML5-Boilerplate | https://github.com/Xac/Rails-3-HTML5-Boilerplate]] : Rails 3 implementation of HTML5 BoilerPlate
-* [[Rails-HTML5-Boilerplate-Template | https://github.com/russfrisch/Rails-HTML5-Boilerplate-Template]] : Rails application template (rails new appname -m template) that HTML5 BoilerPlate-ifies new Rails projects.
+* [[h5bp-rails | https://github.com/russfrisch/h5bp-rails]] : Rails 3.1+ application template (rails new appname -m template) that HTML5 BoilerPlate-ifies new Rails projects
+* [[Rails-HTML5-Boilerplate-Template | https://github.com/russfrisch/Rails-HTML5-Boilerplate-Template]] : Rails 3.0.x application template (rails new appname -m template) that HTML5 BoilerPlate-ifies new Rails projects.
 * [[Flask-Boilerplate | http://github.com/swaroopch/flask-boilerplate]] : Flask skeleton for Apache/mod_wsgi deployment
 * [[Flask Engine | https://github.com/zachwill/flask-engine]] : Flask skeleton for Google App Engine with html5 boilerplate templating
 * [[Stacey CMS - HTML5Boilerplate Edition | https://github.com/svnlto/stacey]] : joins staceyapp and html5-boilerplate
