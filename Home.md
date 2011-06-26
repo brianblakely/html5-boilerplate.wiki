@@ -86,6 +86,7 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
  * [[Magento HTML5 Boilerplate Theme including CSS3PIE | https://github.com/zeljkoprsa/Magento-Boilerplate]]
  * [[Concrete5 HTML5 Boilerplate Starter Theme | http://www.concrete5.org/marketplace/themes/theme-blank-html5-boilerplate/]]
  * [[Jekyll HTML5 Boilerplate Template with Compass | https://github.com/ericdfields/HTML5-Boilerplate-Jekyll-Template]]
+ * [[HTML5 Boilerplate extension for TYPO3 with some additional, TYPO3 specific, best practice setup code  | http://typo3.org/extensions/repository/view/html5boilerplate/current/]]
 
 ### Better web development
 * [[Patterns for writing better JavaScript]]
