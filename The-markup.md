@@ -118,7 +118,7 @@ Towards the bottom of the page we find the final few lines of code, beginning wi
 
 **Why not version `/1/` so you always get the latest version?**
 
-The `/1/` version is [[only cached for 1 hour |http://paulirish.com/2009/caching-and-googles-ajax-libraries-api/]]. Also there can be breaking changes in jQuery 1.5 or whatever. You will want to deliberately upgrade your users. 
+The `/1/` version is [[only cached for 1 hour |http://paulirish.com/2009/caching-and-googles-ajax-libraries-api/]]. Also there can be breaking changes in jQuery 1.7 or whatever. You will want to deliberately upgrade your users. 
 
 **Note:** We load a protocol-independent absolute path of jQuery so you’re good to go on secure and non-secure pages. This works on all browsers as long as there is no redirection to a different URL after switching protocols. For more details on the technique, read [[The Protocol-relative URL |http://paulirish.com/2010/the-protocol-relative-url/]]. 
 
