@@ -8,5 +8,8 @@ To help with translation, visit <a href="https://github.com/nimbupani/html5boile
 ## Build Tool
 We are planning to have a Rake version of the Build Script, for the latest info, visit issue: https://github.com/paulirish/html5-boilerplate/issues/516
 
+## Discussion
+Where to find people of H5BP if you have something to discuss? Most of us can be found in freenode IRC channel #HTML5. 
+
 
 
