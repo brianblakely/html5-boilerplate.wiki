@@ -96,3 +96,5 @@ Less.js is a superset of css, meaning there is no need for a special version. He
 ## Is anything in the .htaccess conflicting with a wordpress theme, or can I just update my .htaccess with boiler plate goodness?
 
 ## Is there a way to integrate this with Zend Framework and still use the build script?
+
+## Why is the doctype used as "doctype" and not "DOCTYPE"?
