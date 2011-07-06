@@ -90,4 +90,4 @@ Microsoft Ajax Content Delivery Network:
  - http://dev.chromium.org/developers/design-documents/dns-prefetching
  - http://www.apple.com/safari/whats-new.html
  - http://blogs.msdn.com/b/ie/archive/2011/03/17/internet-explorer-9-network-performance-improvements.aspx
- - http://dayofjs.com/videos/22158462/web-browsers_alex-russel
+ - http://dayofjs.com/videos/22158462/web-browsers_alex-russel 
