@@ -16,3 +16,4 @@ For details see https://github.com/paulirish/html5-boilerplate/issues/516
 ##Ideas
 
 - we can take some ideas from https://github.com/cjohansen/juicer
+- http://documentcloud.github.com/jammit/
