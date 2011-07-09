@@ -140,6 +140,8 @@ The following require a bit more work, often touching on editing or creating tas
 If you want to concatenate several JavaScript files and the order is important then you can replace the wildcard based concat with specific file names. It's more work, but hopefully you won't have to tweak  this too often. 
 
 For example, the JavaScript task (around line 445) will go from: 
+
+
 ```xml
     <target name="-js.main.concat" depends="-load-build-info" description="(PRIVATE) Concatenates the JS files in dir.js">
         <echo message="Concatenating Main JS scripts..."/>
