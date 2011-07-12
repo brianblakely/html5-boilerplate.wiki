@@ -4,8 +4,8 @@
 * [[Get Started!]] - Read this before you begin tweaking the boilerplate.
 
 ### The basics of Boilerplate
-* [[The HTML]] - a markup techniques walkthrough
-* [[The CSS]] - a stylesheet techniques walkthrough
+* [[the markup]] - a markup techniques walkthrough
+* [[the style]] - a stylesheet techniques walkthrough
 * [[plugins.js and script.js]] - sample usage of the two JavaScript files
 * [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it’s used for and why
 * [[FAQs]] - Some questions that come up often
