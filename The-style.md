@@ -1,3 +1,5 @@
+# The CSS
+
 ### Reset Syles
 * The Reset styles are based on Eric Meyer's reset styles [[updated for HTML5 elements by Rich Clark|http://html5doctor.com/html-5-reset-stylesheet/]].  
 * Set `display: block` for HTML5 elements as browsers treat them as inline elements.
