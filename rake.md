@@ -5,6 +5,7 @@ For details see https://github.com/paulirish/html5-boilerplate/issues/516
 
  - https://github.com/avdgaag/html5-boilerplate/blob/rake/Rakefile
  - https://github.com/joshuaclayton/html5-boilerplate/blob/rake/Rakefile
+ - https://github.com/KushalP/html5-boilerplate/tree/rake
 
 ##Documentation for current build script
 
