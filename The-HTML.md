@@ -16,12 +16,12 @@ This way, we can use consistent quotes when writing HTML inside of JS:
 
 A series of ‘if’ statements detecting the IE browser version and applying the relevant class to the html tag. The benefit of this is it allows CSS fixes for specific IE version without hacks such as:
 
-    div.this_element { float:right; margin-top: 10px; *margin-top: 5px; }
+    .this_element { float:right; margin-top: 10px; *margin-top: 5px; }
 
 Hacks like these are commonly used to overcome bugs in the IE6 rendering engine. If you're using Modernizr, you can replace these hacks like so:
 
-    div.this_element { float:right; margin-top: 10px; }
-    .ie6 div.this_element { margin-top: 5px; }
+    .this_element { float:right; margin-top: 10px; }
+    .ie6 .this_element { margin-top: 5px; }
 
 **Why?**
 
