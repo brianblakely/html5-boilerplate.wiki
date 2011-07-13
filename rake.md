@@ -1,11 +1,9 @@
 This page is for collaborating, documenting current state of porting build script to rake.
 For details see https://github.com/paulirish/html5-boilerplate/issues/516
 
-##Current development branches
+##Current development branch
 
- - https://github.com/avdgaag/html5-boilerplate/blob/rake/Rakefile
- - https://github.com/joshuaclayton/html5-boilerplate/blob/rake/Rakefile
- - https://github.com/KushalP/html5-boilerplate/tree/rake
+ - https://github.com/paulirish/html5-boilerplate/tree/rake (led by KushalP and joshuaclayton)
 
 ##Documentation for current build script
 
