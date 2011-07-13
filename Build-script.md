@@ -248,4 +248,4 @@ You will need to either upgrade to a later version of Ant or remove all of the o
 
 ## Ports
 
-It has been roughly ported to Rake:  [[http://github.com/avdgaag/html5-boilerplate/commits/rake]] (a while ago)
+There is an effort underway to port things to [[rake]]. Woo!
