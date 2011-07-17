@@ -135,21 +135,6 @@ You can check if your CSS files have any issues by running your files through CS
 ### Advanced Tasks 
 The following require a bit more work, often touching on editing or creating tasks in the build.xml itself
 
-#### Minifying HTML in a PHP based project
-If you are working with PHP-HTML files and would like to minify the HTML within them there's a couple of things you have to do:
-
-1. List the files in your project.properties's `file.pages` array.
-
-2. Open up build.xml, go to the -htmlcompress block (around line 650), add the argument to preserve php:
- 
-   `<arg line="--preserve-php"/>`
-
-3. Within that block, modify the mapper's from & to extension values from html to php
-
-   `<mapper type="glob" from="*.php" to="../${dir.publish}/*.php"/>`
-  
-
-Save and go! Run 'ant minify' and Bob's your uncle.
 
 ### Controlling the order of JavaScript
 If you want to concatenate several JavaScript files and the order is important then you can replace the wildcard based concat with specific file names. It's more work, but hopefully you won't have to tweak  this too often. 
