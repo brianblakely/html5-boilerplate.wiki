@@ -78,6 +78,10 @@ The following outlines some basic (and not so basic) tasks that you might need t
 
 As always, feel free to pitch in and add your own examples. 
 
+### Wordpress integration
+
+Check out Jay George's wordpress screencast videos: http://www.jaygeorge.co.uk/1-html5-buildscript-wordpress-1/
+
 ### Basic Tasks
 
 Almost every project that uses the build script will need to add/delete or move files and folders from the build script. In the simplest cases this can be achieved by editing the `project.properties` file included in `build/config/`
