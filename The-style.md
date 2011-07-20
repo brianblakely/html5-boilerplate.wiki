@@ -2,11 +2,13 @@
 
 The HTML5Boilerplate uses CSS normalization combined with other useful default styles. It comes packaged with a handful of common helper classes and a base print style sheet. The boilerplate favours a "mobile first" approach to design and development; some placeholder Media Queries are included to help you on your way. Read on for a detailed look at each part of the CSS.
 
-## HTML5 element display
+## HTML5 display definitions
 
 * Set `display: block` for HTML5 block elements in browsers (without an HTML5 parser) that treat them as inline elements.
 
 * Set `display: inline-block` for HTML5 inline-block elements in browsers that treat them as inline elements. Include the IE6/7 inline-block hack: `*display: inline; *zoom: 1`.
+
+* `audio:not([controls]) { display: none; }` ensures that `audio` elements without controls remain hidden in modern browsers than have native support for `audio`. Chrome and IE9 do not seem to need this rule as they will always hide control-less `audio` elements.
 
 ## Base Styles
 
