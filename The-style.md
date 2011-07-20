@@ -14,17 +14,17 @@ The HTML5Boilerplate uses CSS normalization combined with other useful default s
 
 ### html
 
-* `font-size: 100%;` : Corrects text resizing oddly in IE6/7 when body font-size is set using em units
+* `font-size: 100%;` : Corrects text resizing oddly in IE6/7 when body font-size is set using `em` units.
 
 * `overflow-y: scroll;` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar irrespective of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages.
 
-* `-webkit-tap-highlight-color: rgba(0,0,0,0);` : Removes Android and iOS tap highlight color to prevent entire container being highlighted. Uses `rgba` because Android doesn't work with `transparent`
+* `-webkit-tap-highlight-color: rgba(0,0,0,0);` : Removes Android and iOS tap highlight color to prevent entire container being highlighted. Uses `rgba` because Android doesn't work with `transparent`.
 
-* `-webkit-text-size-adjust: 100%;` : Prevents iOS text size adjust after orientation change, without disabling user zoom
+* `-webkit-text-size-adjust: 100%;` : Prevents iOS text size adjust after orientation change, without disabling user zoom.
 
 ### body 
 
-* `margin: 0;` : Removes margin in all browsers
+* `margin: 0;` : Removes margin in all browsers.
 
 * `font-size: 13px; line-height: 1.231;` : Set base font size to 13px and line height to 16px. A known limitation is the prevention of text resizing in IE6/7. Changing the `font-size` to use `em` or `%` units will allow resizing in those legacy browsers.
 
@@ -48,33 +48,33 @@ Declaring the default link and visited link colours ensures that they are applie
 
 ### a:hover, a:active {}
 
-* `outline: 0;` : Improves readability when focused and also mouse hovered in all browsers by making the outline available only in the link gains keyboard focus. [[Source|http://people.opera.com/patrickl/experiments/keyboard/test]]
+* `outline: 0;` : Improves readability in all browsers when a link gains keyboard focus *and* it is hovered over with the mouse. The outline is shown only if the link gains keyboard focus. [[Source|http://people.opera.com/patrickl/experiments/keyboard/test]]
 
 ## Typography
 
 ### General
 
-* `abbr[title] { border-bottom: 1px dotted; }` : Addresses styling not present in IE7/8/9, S5, Chrome. By not specifying a border color it default to the text color it inherits.
+* `abbr[title] { border-bottom: 1px dotted; }` : Addresses styling not present in IE7/8/9, S5, Chrome. By not specifying a border color it defaults to the text color it inherits.
 
-* `b, strong { font-weight: bold; }` : Addresses style set to 'bolder' in FF3/4, S4/5, Chrome
+* `b, strong { font-weight: bold; }` : Addresses style set to 'bolder' in FF3/4, S4/5, Chrome.
 
-* `blockquote { margin: 1em 40px; }` : Normalize blockquote margins, which differ between modern browsers and IE6/7
+* `blockquote { margin: 1em 40px; }` : Normalize blockquote margins, which differ between modern browsers and IE6/7.
 
-* `dfn { font-style: italic; }` : Addresses styling not present in S5, Chrome
+* `dfn { font-style: italic; }` : Addresses styling not present in S5, Chrome.
 
-* `mark { background: #ff0; color: #000; }` : Addresses styling not present in IE6/7/8/9
+* `mark { background: #ff0; color: #000; }` : Addresses styling not present in IE6/7/8/9.
 
-* `q { quotes: none; }` : Remove quotes because they are not supported in IE6/7
+* `q { quotes: none; }` : Remove quotes because they are not supported in IE6/7.
 
 * `q:before, q:after { content: ""; content: none; }` : Quotes require resetting twice as [[Safari does not support the "quotes" property|http://www.paulchaplin.com/blog/css-reset-and-quirky-quotes]].
 
 ### pre, code, kbd, samp {}
 
-* `font-family: monospace, monospace;` : Allows proper font-size control en.wikipedia.org/wiki/User:Davidgothberg/Test59
+* `font-family: monospace, monospace;` : Allows proper font-size control. [[Source|http://en.wikipedia.org/wiki/User:Davidgothberg/Test59]]
 
-* `_font-family: 'courier new', monospace;` : Improves poor text-rendering of monospace in IE6
+* `_font-family: 'courier new', monospace;` : Improves poor text-rendering of monospace in IE6.
 
-* `font-size: 1em;` : Set font-size to be equal to ancestor's font-size
+* `font-size: 1em;` : Set font-size to be equal to ancestor's font-size.
 
 ### pre {}
 
@@ -88,17 +88,17 @@ Declaring the default link and visited link colours ensures that they are applie
 
 Prevents `sub` and `sup` affecting line-height in all browsers [[Source|http://gist.github.com/413930]]
 
-* `font-size: 75%;` : specified in % so that the sup/sup is the right size relative to the surrounding text
+* `font-size: 75%;` : specified in % so that the sup/sup is the right size relative to the surrounding text.
 
-* `line-height: 0;` : zero out the line-height so that it doesn't interfere with the positioning that follows
+* `line-height: 0;` : zero out the line-height so that it doesn't interfere with the positioning that follows.
 
-* `position: relative;` : makes all browsers position the sup/sup relative to the surrounding text
+* `position: relative;` : makes all browsers position the sup/sup relative to the surrounding text.
 
-* `vertical-align: baseline;` : set the vertical alignment from the baseline
+* `vertical-align: baseline;` : set the vertical alignment from the baseline.
 
-* `sup { top: -0.5em; }` : Move the superscripted text up
+* `sup { top: -0.5em; }` : Move the superscripted text up.
 
-* `sub { bottom: -0.25em; }` : Move the subscripted text down, but only half as far down as the superscript moved up 
+* `sub { bottom: -0.25em; }` : Move the subscripted text down, but only half as far down as the superscript moved up.
 
 ## Lists
 
@@ -108,7 +108,7 @@ Prevents `sub` and `sup` affecting line-height in all browsers [[Source|http://g
 
 ## Embedded content
 
-* `img { border: 0; vertical-align: middle; }` : Removing the border prevents a border from appearing around images wrapped in links in IE. The `vertical-align` removes the gap between images and borders on image containers [[More info|http://h5bp.com/e]]
+* `img { border: 0; vertical-align: middle; }` : Removing the border prevents a border from appearing around images wrapped in links in IE. The `vertical-align` removes the gap between images and borders on image containers. [[More info|http://h5bp.com/e]]
 
 * `img { -ms-interpolation-mode: bicubic; }` improves image resizing in IE. It is on by default in IE8 and is not implemented in IE6, so we only need it on IE7. Firefox has a similar style `image-rendering:optimizeQuality;` but it is a default, so we don't need to include it in the styles. [[More info|http://h5bp.com/d]]
 
@@ -118,37 +118,37 @@ Prevents `sub` and `sup` affecting line-height in all browsers [[Source|http://g
 
 We zero out the padding, border, and margin on `form` and `fieldset`.
 
-`label { cursor: pointer; }` : indicate that 'label' will shift focus to the associated form element
+`label { cursor: pointer; }` : indicate that 'label' will shift focus to the associated form element.
 
 ### legend
 
-* `border: 0;` : Corrects `color` not being inherited in IE6/7/8/9
+* `border: 0;` : Corrects `color` not being inherited in IE6/7/8/9.
 
-* `*margin-left: -7px;` : Corrects alignment displayed oddly in IE6/7
+* `*margin-left: -7px;` : Corrects alignment displayed oddly in IE6/7.
 
 ### button, input, select, textarea
 
-* `font-size: 100%;` : Corrects font size not being inherited in all browsers
+* `font-size: 100%;` : Corrects font size not being inherited in all browsers.
 
-* `margin: 0;` : Addresses margins set differently in IE6/7, F3/4, S5, Chrome
+* `margin: 0;` : Addresses margins set differently in IE6/7, F3/4, S5, Chrome.
 
 * `vertical-align: baseline;` : Produces best looking alignment in modern browsers.
 
-* `*vertical-align: middle;` : Improves appearance in IE6/7 to more closely match baseline value position in other browsers
+* `*vertical-align: middle;` : Improves appearance in IE6/7 to more closely match baseline value position in other browsers.
 
 ### button, input
 
-* `line-height: normal;` : Addresses FF3/4 setting line-height using !important in the UA stylesheet
+* `line-height: normal;` : Addresses FF3/4 setting line-height using !important in the UA stylesheet.
 
-* `*overflow: visible;` : Corrects inner spacing displayed oddly in IE6/7 (problems for both IE6/7 for inputs in tables)
+* `*overflow: visible;` : Corrects inner spacing displayed oddly in IE6/7 (problems for both IE6/7 for inputs in tables).
 
 * `table button, table input { *overflow: auto }` : IE6/7 has issues with the `*overflow: visible` fix when the elements are inside a table. The `input` elements other than those with `type` of `reset`, `button`, and `submit` will not be completely contained by table cells. This is the only solution that doesn't introduce other significant layout problems or inconsistencies with other browsers. However, it involves reverting back to displaying excess inner padding for these elements in IE6/7 when they are within `table`.
 
-* `button::-moz-focus-inner, input::-moz-focus-inner { border: 0; padding: 0; }` : Removes inner padding and border in FF3/4
+* `button::-moz-focus-inner, input::-moz-focus-inner { border: 0; padding: 0; }` : Removes inner padding and border in FF3/4.
 
 * `cursor: pointer;` : Applied only to `button` and clickable `input` types. Improves usability of cursor style. Type `image` already has pointer cursor, so this also improves consistency.
 
-* `-webkit-appearance: button;` : Corrects the inability to style clickable 'input' types in iOS
+* `-webkit-appearance: button;` : Corrects the inability to style clickable 'input' types in iOS.
 
 ### input[type="checkbox"], input[type="radio"] and input[type="search"]
 
@@ -158,7 +158,7 @@ We zero out the padding, border, and margin on `form` and `fieldset`.
 
 ### textarea {}
 
-* `overflow: auto;` : Removes default vertical scrollbar on empty textarea in IE6/7/8/9
+* `overflow: auto;` : Removes default vertical scrollbar on empty textarea in IE6/7/8/9.
 
 * `vertical-align: top;` : Improves readability and alignment in all browsers when accompanied by `label` text.
 
