@@ -1,5 +1,7 @@
 # The CSS
 
+The HTML5Boilerplate uses CSS normalization combined with other useful default styles. It comes packaged with a handful of common helper classes and a base print style sheet. The boilerplate favours a "mobile first" approach to design and development; some placeholder Media Queries are included to help you on your way. Read on for a detailed look at each part of the CSS.
+
 ## HTML5 element display
 
 * Set `display: block` for HTML5 block elements in browsers (without an HTML5 parser) that treat them as inline elements.
