@@ -1,6 +1,6 @@
 # The CSS
 
-The HTML5Boilerplate uses CSS normalization combined with other useful default styles. It comes packaged with a handful of common helper classes and a base print style sheet. The boilerplate favours a "mobile first" approach to design and development; some placeholder Media Queries are included to help you on your way. Read on for a detailed look at each part of the CSS.
+The HTML5Boilerplate uses [[CSS normalization|http://necolas.github.com/normalize.css]] combined with other useful default styles. It comes packaged with a handful of common helper classes and a base print style sheet. The boilerplate favours a "mobile first" approach to design and development; some placeholder Media Queries are included to help you on your way. Read on for a detailed look at each part of the CSS.
 
 ## HTML5 display definitions
 
@@ -37,6 +37,8 @@ The HTML5Boilerplate uses CSS normalization combined with other useful default s
 ### ::-moz-selection and ::selection 
 
 Highlighted text can look a mess if it also has text shadows of certain colours or sizes. Existing browsers don't let you reset just `text-shadow` in `::selection` without reset the background highlight color. Therefore, to avoid the text-shadow-when-highlighted problem we set `text-shadow: none` but must also declare a `background` and `color`.
+
+Consider changing the selection background color to fit with the color palette being used on your site.
 
 ## Links
 
