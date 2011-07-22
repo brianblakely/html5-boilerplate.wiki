@@ -65,6 +65,7 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
 * [[Stacey CMS - HTML5Boilerplate Edition | https://github.com/svnlto/stacey]] : joins staceyapp and html5-boilerplate
 * [[WordPress CMS - Integrating the HTML5 Boilerplate (including Build Script) with WordPress | http://www.jaygeorge.co.uk/tag/boilerplate/]] : Tutorials on adjusting the HTML5 Boilerplate to fit your WordPress theme.
 * [[Codeigniter-Boilerplate | http://ariok.github.com/codeigniter-boilerplate]] : Codeigniter-Boilerplate helps Codeigniter developers to start a new project in just a few minutes thanks to a simple template based on HTML5 Boilerplate.
+* [[CakePHP BakingPlate | http://github.com/proloser/bakingplate]] : Boost your CakePHP baking with a collection of community best-practices and built with HTML5BoilerPlate
 
 ### HTML5 Boilerplate themes
 * **WordPress Themes**
