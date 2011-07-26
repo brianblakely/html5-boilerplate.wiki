@@ -1,46 +1,194 @@
 # The CSS
 
-### Reset Syles
-* The Reset styles are based on Eric Meyer's reset styles [[updated for HTML5 elements by Rich Clark|http://html5doctor.com/html-5-reset-stylesheet/]].  
-* Set `display: block` for HTML5 elements as browsers treat them as inline elements.
-* quotes and block quotes require resetting twice as [[Safari does not support the "quotes" property|http://www.paulchaplin.com/blog/css-reset-and-quirky-quotes]].
-* The anchor is reset separate from all other elements as it should not have `outline: 0`.
-* `abbr[title], dfn[title]` does not specify a border color so it defaults to the text color it inherits (which would be `color` specified or inherited.
+The HTML5Boilerplate uses [[CSS normalization|http://necolas.github.com/normalize.css]] combined with other useful default styles. It comes packaged with a handful of common helper classes and a base print style sheet. The boilerplate favours a "mobile first" approach to design and development; some placeholder Media Queries are included to help you on your way. Read on for a detailed look at each part of the CSS.
 
-### Font Styles
-* Uses [[Yahoo’s CSS Fonts|http://developer.yahoo.com/yui/3/cssfonts/]].
-* Yahoo also has a font-reset for `table` element but it is already covered in Reset styles above, so it has been removed.
-* Finding a font that does not alter radically in size across all browsers is a nightmare solved with `font-family: monospace, sans-serif;`
+## HTML5 display definitions
 
-### Base Styles
+* Set `display: block` for HTML5 block elements in browsers (without an HTML5 parser) that treat them as inline elements.
 
-* ` -ms-interpolation-mode: bicubic;` does much better image resizing on IE. It is on by default in IE8 and is not implemented in IE6, so we only need it on IE7. Firefox has a similar style `image-rendering:optimizeQuality;` but it is a default, so we don't need to include it in the styles.
-*  Because of the reset, all headings do not have `font-weight: bold` on, so we define it here.
-* IE removes a scrollbar area if, the page is smaller than the viewport height, so when you click into a page which is longer, it appears as though there is a pixel shift but only a scrollbar appears on the right. So, `overflow-y: scroll` forces it to display the scrollbar even on pages which are smaller than the viewport height.
-* [[Remove the outlines for links when hovering or clicking|http://people.opera.com/patrickl/experiments/keyboard/test]]. Make it available only if it is tabbed into or gains keyboard focus. 
-* Clean up the treatment of navigation `ul, li`s. No margin or list-like styling. We also have to double-force `list-style-image:none;` for IE6 and 7 because they don't zero it out after the first `list-style:none;` combo.
-* Contents in `pre` scroll by default. `white-spacing` defined multiple times here are [[necessary|http://www.pathf.com/blogs/2008/05/formatting-quoted-code-in-blog-posts-css21-white-space-pre-wrap/]]. 
-* IE [[renders a scrollbar on empty textarea|http://www.sitepoint.com/blogs/2010/08/20/ie-remove-textarea-scrollbars/]] fields, so `overflow: auto` removes that. 
-* IE6 and IE7 render the `legend` element with some padding, so `margin-left: -7px;` reduces that space. 
-* Radio and Checkboxes need to be aligned correctly with their labels. So, `vertical-align: text-bottom;` and the rest of the `vertical-align`s do that. 
-* Webkit browsers add a 2px margin outside the chrome of form elements, so if you stack a label with an input or textarea, they are out of line (literally!), so use `margin: 0;` to reset the form elements. 
-* A subtle `box-shadow` adds some zing to mark elements that are invalid (this works only for browsers that support the new form elements). The browsers that do not support box-shadow are given a slightly orange-white background. 
-* Webkit provides a vendor-prefixed property to indicate if a link has been "tapped", so we use that for all anchor links: `-webkit-tap-highlight-color`
-* [[IE stacks padding for buttons|http://www.viget.com/inspire/styling-the-button-element-in-internet-explorer/]], so adding `width: auto; overflow: visible;` fixes that. 
+* Set `display: inline-block` for HTML5 inline-block elements in browsers that treat them as inline elements. Include the IE6/7 inline-block hack: `*display: inline; *zoom: 1`.
+
+* `audio:not([controls]) { display: none; }` ensures that `audio` elements without controls remain hidden in modern browsers than have native support for `audio`. Chrome and IE9 do not seem to need this rule as they will always hide control-less `audio` elements.
+
+## Base Styles
+
+### html
+
+* `font-size: 100%;` : Corrects text resizing oddly in IE6/7 when body font-size is set using `em` units.
+
+* `overflow-y: scroll;` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar irrespective of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages.
+
+* `-webkit-tap-highlight-color: rgba(0,0,0,0);` : Removes Android and iOS tap highlight color to prevent entire container being highlighted. Uses `rgba` because Android doesn't work with `transparent`.
+
+* `-webkit-text-size-adjust: 100%;` : Prevents iOS text size adjust after orientation change, without disabling user zoom.
+
+### body 
+
+* `margin: 0;` : Removes margin in all browsers.
+
+* `font-size: 13px; line-height: 1.231;` : Set base font size to 13px and line height to 16px. A known limitation is the prevention of text resizing in IE6/7. Changing the `font-size` to use `em` or `%` units will allow resizing in those legacy browsers.
+
+### body, button, input, select, textarea {}
+
+* `font-family: sans-serif;` : Setting the font-family on `body` and various form elements ensures font-family consistency between body copy, `textarea`, and other form elements. Using the `sans-serif` value will most likely mean Helvetica as the default font for Mac and Arial for Windows.
+
+* `color: #222;` : Set the default text color to be slightly lighter than pure black to avoid excessive contrast.
+
+### ::-moz-selection and ::selection 
+
+Highlighted text can look a mess if it also has text shadows of certain colours or sizes. Existing browsers don't let you reset just `text-shadow` in `::selection` without reset the background highlight color. Therefore, to avoid the text-shadow-when-highlighted problem we set `text-shadow: none` but must also declare a `background` and `color`.
+
+Consider changing the selection background color to fit with the color palette being used on your site.
+
+## Links
+
+Declaring the default link and visited link colours ensures that they are applied in IE6/7.
+
+### a:focus {}
+
+* `outline: thin dotted;` : WebKit on OSX uses a focus halo of a fixed color (usually blue). Chrome on Windows uses an orange outline. Neither of these outlines change with link or background color and people frequently look to remove it with `:focus {outline:0;}`. They are also different from the focus outline used by other browsers on Windows or OSX. To improve consistency and avoid either having: a fixed focus style that can clash quite badly or be nearly invisible in certain designs; or removing an important accessibility aide, the outline is normalized to thin and dotted with no fixed color.
+
+### a:hover, a:active {}
+
+* `outline: 0;` : Improves readability in all browsers when a link gains keyboard focus *and* it is hovered over with the mouse. The outline is shown only if the link gains keyboard focus. [[Source|http://people.opera.com/patrickl/experiments/keyboard/test]]
+
+## Typography
+
+### General
+
+* `abbr[title] { border-bottom: 1px dotted; }` : Addresses styling not present in IE7/8/9, S5, Chrome. By not specifying a border color it defaults to the text color it inherits.
+
+* `b, strong { font-weight: bold; }` : Addresses style set to 'bolder' in FF3/4, S4/5, Chrome.
+
+* `blockquote { margin: 1em 40px; }` : Normalize blockquote margins, which differ between modern browsers and IE6/7.
+
+* `dfn { font-style: italic; }` : Addresses styling not present in S5, Chrome.
+
+* `mark { background: #ff0; color: #000; }` : Addresses styling not present in IE6/7/8/9.
+
+* `q { quotes: none; }` : Remove quotes because they are not supported in IE6/7.
+
+* `q:before, q:after { content: ""; content: none; }` : Quotes require resetting twice as [[Safari does not support the "quotes" property|http://www.paulchaplin.com/blog/css-reset-and-quirky-quotes]].
+
+### pre, code, kbd, samp {}
+
+* `font-family: monospace, monospace;` : Allows proper font-size control. [[Source|http://en.wikipedia.org/wiki/User:Davidgothberg/Test59]]
+
+* `_font-family: 'courier new', monospace;` : Improves poor text-rendering of monospace in IE6.
+
+* `font-size: 1em;` : Set font-size to be equal to ancestor's font-size.
+
+### pre {}
+
+* `white-space: pre;` : This value makes the element behave as a `pre`: all line breaks, tabs and other oddities of the source code are literally followed.
+
+* `white-space: pre-wrap;` : This value behaves as the pre value, except that it adds extra line breaks to prevent the text breaking out of the element's box. But it is not supported by IE6/7, so...
+
+* `word-wrap: break-word;` : ...this property allows long words to be broken and wrap onto the next line in IE6/7
+
+### sub, sup {}
+
+Prevents `sub` and `sup` affecting line-height in all browsers [[Source|http://gist.github.com/413930]]
+
+* `font-size: 75%;` : specified in % so that the sup/sup is the right size relative to the surrounding text.
+
+* `line-height: 0;` : zero out the line-height so that it doesn't interfere with the positioning that follows.
+
+* `position: relative;` : makes all browsers position the sup/sup relative to the surrounding text.
+
+* `vertical-align: baseline;` : set the vertical alignment from the baseline.
+
+* `sup { top: -0.5em; }` : Move the superscripted text up.
+
+* `sub { bottom: -0.25em; }` : Move the subscripted text down, but only half as far down as the superscript moved up.
+
+## Lists
+
+* Set consistent cross-browser defaults, in line with modern standards, for `ul`, `ol`, and `dd`.
+
+* `nav ul, nav ol { list-style: none; margin: 0; padding: 0; }` : zero out padding and margin, and remove bullets, from any lists used in `nav` elements.
+
+## Embedded content
+
+* `img { border: 0; vertical-align: middle; }` : Removing the border prevents a border from appearing around images wrapped in links in IE. The `vertical-align` removes the gap between images and borders on image containers. [[More info|http://h5bp.com/e]]
+
+* `img { -ms-interpolation-mode: bicubic; }` improves image resizing in IE. It is on by default in IE8 and is not implemented in IE6, so we only need it on IE7. Firefox has a similar style `image-rendering:optimizeQuality;` but it is a default, so we don't need to include it in the styles. [[More info|http://h5bp.com/d]]
+
+* `svg:not(:root) { overflow: hidden; }` : Corrects overflow not being hidden in IE9. Earlier versions of IE don't support SVG, so we can safely use the `:not()` and `:root` selectors that modern browsers use in the default UA stylesheets to apply this style.
+
+## Forms
+
+We zero out the padding, border, and margin on `form` and `fieldset`.
+
+`label { cursor: pointer; }` : indicate that 'label' will shift focus to the associated form element.
+
+### legend
+
+* `border: 0;` : Corrects `color` not being inherited in IE6/7/8/9.
+
+* `*margin-left: -7px;` : Corrects alignment displayed oddly in IE6/7.
+
+### button, input, select, textarea
+
+* `font-size: 100%;` : Corrects font size not being inherited in all browsers.
+
+* `margin: 0;` : Addresses margins set differently in IE6/7, F3/4, S5, Chrome.
+
+* `vertical-align: baseline;` : Produces best looking alignment in modern browsers.
+
+* `*vertical-align: middle;` : Improves appearance in IE6/7 to more closely match baseline value position in other browsers.
+
+### button, input
+
+* `line-height: normal;` : Addresses FF3/4 setting line-height using !important in the UA stylesheet.
+
+* `*overflow: visible;` : Corrects inner spacing displayed oddly in IE6/7 (problems for both IE6/7 for inputs in tables).
+
+* `table button, table input { *overflow: auto }` : IE6/7 has issues with the `*overflow: visible` fix when the elements are inside a table. The `input` elements other than those with `type` of `reset`, `button`, and `submit` will not be completely contained by table cells. This is the only solution that doesn't introduce other significant layout problems or inconsistencies with other browsers. However, it involves reverting back to displaying excess inner padding for these elements in IE6/7 when they are within `table`.
+
+* `button::-moz-focus-inner, input::-moz-focus-inner { border: 0; padding: 0; }` : Removes inner padding and border in FF3/4.
+
+* `cursor: pointer;` : Applied only to `button` and clickable `input` types. Improves usability of cursor style. Type `image` already has pointer cursor, so this also improves consistency.
+
+* `-webkit-appearance: button;` : Corrects the inability to style clickable 'input' types in iOS.
+
+### input[type="checkbox"], input[type="radio"] and input[type="search"]
+
+* `box-sizing: border-box;` : For checkbox and radio element this normalizes the box-sizing, which is set to content-box in IE8/9 but border-box in all other browsers.
+
+* `box-sizing: content-box` : For search input normalizes the box-sizing, which is set to border-box in Safari 5 and Chrome but content-box in all other browsers.
+
+### textarea {}
+
+* `overflow: auto;` : Removes default vertical scrollbar on empty textarea in IE6/7/8/9.
+
+* `vertical-align: top;` : Improves readability and alignment in all browsers when accompanied by `label` text.
+
+* `resize: vertical` : Allow only vertical resizing to prevent instances when trying to resize a textarea accidently results in it being resized horizontally over adjacent content.
+
+## Tables
+
+* Remove spacing.
+
+## Non-semantic helper classes
+ 
 * `.ir` is a class you can add to any element you are applying image replacement to. Just be sure to use `background-image: url(pathtoimage.png);` for that specific element so that image replacement can occur.
+
 * `.hidden` is to be used for hiding elements that you do not want to show both website users and screen readers. It could be an element that will be populated later with JavaScript or an element you will hide with JavaScript. Do not use this for SEO keyword stuffing. That is just not cool. 
+
 * `.visuallyhidden` hides text from browsers but is available for screen readers. You can [[use this to hide text that are specific to screen readers that users should not see|http://adaptivethemes.com/using-css-clip-as-an-accessible-method-of-hiding-content]]. 
-* Clearfix: If you have floated elements, you apply the `clearfix` class to the immediate parent container of the floated elements ([[More information here|http://www.paulrhayes.com/2010-08/useful-css-snippets/]]). The original clearfix solution fails in certain cases because of the ".", so it has been [[updated to output a single whitespace|http://blueprintcss.lighthouseapp.com/projects/15318/tickets/5-extra-margin-padding-bottom-of-page]]. Other people may have other approaches to clearfix--that's fine--all approaches are hacks though, and this one has proven its stability over many years. :) Also, if you're an overflow-based clearfix proponent, read [[this|http://www.impressivewebs.com/overflow-hidden-problem/]].
+
+* `.clearfix`: If you have floated elements, you apply the `clearfix` class to the immediate parent container of the floated elements ([[More information here|http://www.paulrhayes.com/2010-08/useful-css-snippets/]]). The original clearfix solution fails in certain cases because of the ".", so it has been [[updated to output a single whitespace|http://blueprintcss.lighthouseapp.com/projects/15318/tickets/5-extra-margin-padding-bottom-of-page]]. Other people may have other approaches to clearfix--that's fine--all approaches are hacks though, and this one has proven its stability over many years. :) Also, if you're an overflow-based clearfix proponent, read [[this|http://www.impressivewebs.com/overflow-hidden-problem/]].
 
 
-### Print Styles
+## Print Styles
 * Print styles are inlined to [[reduce the number of page requests|http://www.phpied.com/delay-loading-your-print-css/ ]]. 
 * We strip all background colors and change the font color to dark gray and remove text-shadow. This saves your printer's ass. 
 * Anchors do not need colors to indicate they are linked. They are underlined to indicate so.
 * Anchors and Abbreviations are expanded to indicate where users reading the printed page can refer to.
 * But we do not want to show link text for image replaced elements (given that they are primarily images). 
 
-#### Paged Media Styles
+### Paged Media Styles
 * Paged media is supported only in a [[few browsers|http://en.wikipedia.org/wiki/Comparison_of_layout_engines_%28Cascading_Style_Sheets%29#Grammar_and_rules]].
 * Paged media support means browsers would know how to interpret instructions on breaking content into pages and on orphans/widows.
 * We use `page-break-inside: avoid;` to prevent an image and table row from being split into two different pages, so use the same `page-break-inside: avoid;` for that as well.
@@ -48,10 +196,10 @@
 * We also apply a default margin for the page specified in cm.
 * We do not want [[orphans and widows|http://en.wikipedia.org/wiki/Widows_and_orphans]] to appear on pages you print. So, by defining `orphans: 3` and `widows: 3` you define the minimal number of words that every line should contain. 
 
-### Media Queries
+## Media Queries
 * You would typically want to use it for [[Responsive Web Design|http://www.alistapart.com/articles/responsive-web-design/]], if not, for smart phone design targeting.
 * Most large smart phones offer two modes for rendering pages: landscape and portrait. You can apply custom styles for each display mode within `@media all and (orientation:portrait)` and `@media all and (orientation:landscape)`.
 * `@media screen and (max-device-width: 480px)` is what you would use to target mobile devices like iOS Safari, Android Chrome, Opera Mobile. 
 * Also, if you want to do responsive web design, you might want to look into this: [[CSS Media Query for Mobile is Fool's Gold|http://www.cloudfour.com/css-media-query-for-mobile-is-fools-gold/]].
-* Take a look into the [['320 and up'|http://stuffandnonsense.co.uk/projects/320andup/]] boilerplate extension if you wan't to have more real gold when using Media Queries.
+* Take a look into the [[Mobile Boilerplate|http://html5boilerplate.com/mobile/]] if you want to control the styling of your site for mobile devices in closer detail.
 * You'll notice we're using '@media screen and (max-device-width: 480px)' rather than '@media _only_ screen and (max-device-width: 480px)' in our style sheet.  The keyword 'only' was left out.  Browsers that don't support MQ, on encountering "screen and (foo)" on a link element (to link to a separate mobile.css) will treat it as "screen".  In our case it doesn't matter and it's safe to leave 'only' out, as it's an inlined MQ within the stylesheet.
