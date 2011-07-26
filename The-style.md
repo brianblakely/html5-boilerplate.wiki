@@ -138,25 +138,49 @@ We zero out the padding, border, and margin on `form` and `fieldset`.
 
 * `*vertical-align: middle;` : Improves appearance in IE6/7 to more closely match baseline value position in other browsers.
 
-### button, input
+### button, input {}
 
 * `line-height: normal;` : Addresses FF3/4 setting line-height using !important in the UA stylesheet.
 
-* `*overflow: visible;` : Corrects inner spacing displayed oddly in IE6/7 (problems for both IE6/7 for inputs in tables).
+* `*overflow: visible;` : Corrects inner spacing displayed oddly in IE6/7 (but causes IE6/7 problems for `input` in `table`. Corrected by the following rule).
 
-* `table button, table input { *overflow: auto }` : IE6/7 has issues with the `*overflow: visible` fix when the elements are inside a table. The `input` elements other than those with `type` of `reset`, `button`, and `submit` will not be completely contained by table cells. This is the only solution that doesn't introduce other significant layout problems or inconsistencies with other browsers. However, it involves reverting back to displaying excess inner padding for these elements in IE6/7 when they are within `table`.
+### table button, table input {}
 
-* `button::-moz-focus-inner, input::-moz-focus-inner { border: 0; padding: 0; }` : Removes inner padding and border in FF3/4.
+* `*overflow: auto'` : IE6/7 has issues with the `*overflow: visible` fix when the elements are inside a table. The `input` elements other than those with `type` of `reset`, `button`, and `submit` will not be completely contained by table cells. This is the only solution that doesn't introduce other significant layout problems or inconsistencies with other browsers. However, it involves reverting back to displaying excess inner padding for these elements in IE6/7 when they are within `table`.
 
-* `cursor: pointer;` : Applied only to `button` and clickable `input` types. Improves usability of cursor style. Type `image` already has pointer cursor, so this also improves consistency.
+### button, input[type="button"], input[type="reset"], input[type="submit"] {}
 
-* `-webkit-appearance: button;` : Corrects the inability to style clickable 'input' types in iOS.
+* `cursor: pointer;` : Improves usability by indicating that an action will be performed. Type `image` already has pointer cursor, so this also improves consistency between related `input` types.
 
-### input[type="checkbox"], input[type="radio"] and input[type="search"]
+* `-webkit-appearance: button;` : Corrects inability to style clickable 'input' types in iOS.
 
-* `box-sizing: border-box;` : For checkbox and radio element this normalizes the box-sizing, which is set to content-box in IE8/9 but border-box in all other browsers.
+### input[type="checkbox"], input[type="radio"] {}
 
-* `box-sizing: content-box` : For search input normalizes the box-sizing, which is set to border-box in Safari 5 and Chrome but content-box in all other browsers.
+* `box-sizing: border-box;` : Normalizes the box sizing, which is set to `content-box` in IE8/9 but `border-box` in all other browsers.
+
+### input[type="search"] {}
+
+* `-webkit-appearance: textfield;` : Addresses appearance set to `searchfield` in Safari 5 and Chrome, without removing the benefits of search inputs (e.g. showing past searches).
+
+If the `-webkit-appearance` property value is not changed from `searchfield`:
+
+...in WebKit on OSX/iOS you can't control font, padding, border, and background.
+
+...in WebKit on Windows you can't control border properly. It will apply `border-width` but will only show a border color (which cannot be controlled) for the outer 1px of that border.
+
+* `-webkit-box-sizing: content-box;` : Normalizes the box sizing, which is set to `border-box` in Safari 5 and Chrome but `content-box` in all other browsers.
+
+* `-moz-box-sizing: content-box;` : Future-proofing.
+
+* `box-sizing: content-box;` : Future-proofing.
+
+### input[type="search"]::-webkit-search-decoration {}
+
+* `-webkit-appearance: none;` : Remove excess inner padding that appears in Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`.
+
+### button::-moz-focus-inner, input::-moz-focus-inner {}
+
+* `border: 0; padding: 0;` : Removes inner padding and border from FF3/4.
 
 ### textarea {}
 
