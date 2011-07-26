@@ -12,7 +12,7 @@
 ## No Seriously, it's Boilerplate's fault!
 * If that's the case, [submit an issue](https://github.com/paulirish/html5-boilerplate/issues) ASAP! Even better if you know the solution, as that would make it faster to fix (everyone wins!) 
 
-## Why is the URL for jQuery without "http""?
+## Why is the URL for jQuery without "http"?
 - Read more about [protocol-relative URLs](http://paulirish.com/2010/the-protocol-relative-url/)
 
 ## Can I integrate [[960.gs|http://960.gs/]] with HTML5 Boilerplate?
