@@ -93,3 +93,7 @@ Less.js is a superset of css, meaning there is no need for a special version. He
 ## Is there a way to integrate this with Zend Framework and still use the build script?
 
 ## Why is the doctype used as "doctype" and not "DOCTYPE"?
+
+## Why doesn’t it use HTML5 Elements instead of DIV in its index.html?
+
+## Can I integrate [[jQuery Mobile|http://jquerymobile.com/]] with HTML5 Boilerplate?
