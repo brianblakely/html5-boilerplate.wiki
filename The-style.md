@@ -1,6 +1,6 @@
 # The CSS
 
-The HTML5Boilerplate uses [[CSS normalization|http://necolas.github.com/normalize.css]] combined with other useful default styles. It comes packaged with a handful of common helper classes and a base print style sheet. The boilerplate favours a "mobile first" approach to design and development; some placeholder Media Queries are included to help you on your way. Read on for a detailed look at each part of the CSS.
+The HTML5 Boilerplate uses [[CSS normalization|http://necolas.github.com/normalize.css]] combined with other useful default styles. It comes packaged with a handful of common helper classes and a base print style sheet. The HTML5 Boilerplate favours a "mobile first" approach to design and development; some placeholder Media Queries are included to help you on your way. Read on for a detailed look at each part of the CSS.
 
 ## HTML5 display definitions
 
@@ -14,25 +14,25 @@ The HTML5Boilerplate uses [[CSS normalization|http://necolas.github.com/normaliz
 
 ### html
 
-* `font-size: 100%;` : Corrects text resizing oddly in IE6/7 when body font-size is set using `em` units.
+* `font-size: 100%` : Corrects text resizing oddly in IE6/7 when body font-size is set using `em` units.
 
-* `overflow-y: scroll;` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar irrespective of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages.
+* `overflow-y: scroll` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar irrespective of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages.
 
-* `-webkit-tap-highlight-color: rgba(0,0,0,0);` : Removes Android and iOS tap highlight color to prevent entire container being highlighted. Uses `rgba` because Android doesn't work with `transparent`.
+* `-webkit-tap-highlight-color: rgba(0,0,0,0)` : Removes Android and iOS tap highlight color to prevent entire container being highlighted. Uses `rgba` because Android doesn't work with `transparent`.
 
-* `-webkit-text-size-adjust: 100%;` : Prevents iOS text size adjust after orientation change, without disabling user zoom.
+* `-webkit-text-size-adjust: 100%` : Prevents iOS text size adjust after orientation change, without disabling user zoom.
 
 ### body 
 
-* `margin: 0;` : Removes margin in all browsers.
+* `margin: 0` : Removes margin in all browsers.
 
-* `font-size: 13px; line-height: 1.231;` : Set base font size to 13px and line height to 16px. A known limitation is the prevention of text resizing in IE6/7. Changing the `font-size` to use `em` or `%` units will allow resizing in those legacy browsers.
+* `font-size: 13px; line-height: 1.231` : Set base font size to 13px and line height to 16px. A known limitation is the prevention of text resizing in IE6/7. Changing the `font-size` to use `em` or `%` units will allow resizing in those legacy browsers.
 
 ### body, button, input, select, textarea {}
 
-* `font-family: sans-serif;` : Setting the font-family on `body` and various form elements ensures font-family consistency between body copy, `textarea`, and other form elements. Using the `sans-serif` value will most likely mean Helvetica as the default font for Mac and Arial for Windows.
+* `font-family: sans-serif` : Setting the font-family on `body` and various form elements ensures font-family consistency between body copy, `textarea`, and other form elements. Using the `sans-serif` value will most likely mean Helvetica as the default font for Mac and Arial for Windows.
 
-* `color: #222;` : Set the default text color to be slightly lighter than pure black to avoid excessive contrast.
+* `color: #222` : Set the default text color to be slightly lighter than pure black to avoid excessive contrast.
 
 ### ::-moz-selection and ::selection 
 
@@ -46,11 +46,11 @@ Declaring the default link and visited link colours ensures that they are applie
 
 ### a:focus {}
 
-* `outline: thin dotted;` : WebKit on OSX uses a focus halo of a fixed color (usually blue). Chrome on Windows uses an orange outline. Neither of these outlines change with link or background color and people frequently look to remove it with `:focus {outline:0;}`. They are also different from the focus outline used by other browsers on Windows or OSX. To improve consistency and avoid either having: a fixed focus style that can clash quite badly or be nearly invisible in certain designs; or removing an important accessibility aide, the outline is normalized to thin and dotted with no fixed color.
+* `outline: thin dotted` : WebKit on OSX uses a focus halo of a fixed color (usually blue). Chrome on Windows uses an orange outline. Neither of these outlines change with link or background color and people frequently look to remove it with `:focus {outline:0}`. They are also different from the focus outline used by other browsers on Windows or OSX. To improve consistency and avoid either having: a fixed focus style that can clash quite badly or be nearly invisible in certain designs; or removing an important accessibility aide, the outline is normalized to thin and dotted with no fixed color.
 
 ### a:hover, a:active {}
 
-* `outline: 0;` : Improves readability in all browsers when a link gains keyboard focus *and* it is hovered over with the mouse. The outline is shown only if the link gains keyboard focus. [[Source|http://people.opera.com/patrickl/experiments/keyboard/test]]
+* `outline: 0` : Improves readability in all browsers when a link gains keyboard focus *and* it is hovered over with the mouse. The outline is shown only if the link gains keyboard focus. [[Source|http://people.opera.com/patrickl/experiments/keyboard/test]]
 
 ## Typography
 
@@ -72,31 +72,31 @@ Declaring the default link and visited link colours ensures that they are applie
 
 ### pre, code, kbd, samp {}
 
-* `font-family: monospace, monospace;` : Allows proper font-size control. [[Source|http://en.wikipedia.org/wiki/User:Davidgothberg/Test59]]
+* `font-family: monospace, monospace` : Allows proper font-size control. [[Source|http://en.wikipedia.org/wiki/User:Davidgothberg/Test59]]
 
-* `_font-family: 'courier new', monospace;` : Improves poor text-rendering of monospace in IE6.
+* `_font-family: 'courier new', monospace` : Improves poor text-rendering of monospace in IE6.
 
-* `font-size: 1em;` : Set font-size to be equal to ancestor's font-size.
+* `font-size: 1em` : Set font-size to be equal to ancestor's font-size.
 
 ### pre {}
 
-* `white-space: pre;` : This value makes the element behave as a `pre`: all line breaks, tabs and other oddities of the source code are literally followed.
+* `white-space: pre` : This value makes the element behave as a `pre`: all line breaks, tabs and other oddities of the source code are literally followed.
 
-* `white-space: pre-wrap;` : This value behaves as the pre value, except that it adds extra line breaks to prevent the text breaking out of the element's box. But it is not supported by IE6/7, so...
+* `white-space: pre-wrap` : This value behaves as the pre value, except that it adds extra line breaks to prevent the text breaking out of the element's box. But it is not supported by IE6/7, so...
 
-* `word-wrap: break-word;` : ...this property allows long words to be broken and wrap onto the next line in IE6/7
+* `word-wrap: break-word` : ...this property allows long words to be broken and wrap onto the next line in IE6/7
 
 ### sub, sup {}
 
 Prevents `sub` and `sup` affecting line-height in all browsers [[Source|http://gist.github.com/413930]]
 
-* `font-size: 75%;` : specified in % so that the sup/sup is the right size relative to the surrounding text.
+* `font-size: 75%` : Specified in % so that the sup/sup is the right size relative to the surrounding text.
 
-* `line-height: 0;` : zero out the line-height so that it doesn't interfere with the positioning that follows.
+* `line-height: 0` : Zero out the line-height so that it doesn't interfere with the positioning that follows.
 
-* `position: relative;` : makes all browsers position the sup/sup relative to the surrounding text.
+* `position: relative` : Makes all browsers position the sup/sup relative to the surrounding text.
 
-* `vertical-align: baseline;` : set the vertical alignment from the baseline.
+* `vertical-align: baseline` : Set the vertical alignment from the baseline.
 
 * `sup { top: -0.5em; }` : Move the superscripted text up.
 
@@ -124,43 +124,43 @@ We zero out the padding, border, and margin on `form` and `fieldset`.
 
 ### legend
 
-* `border: 0;` : Corrects `color` not being inherited in IE6/7/8/9.
+* `border: 0` : Corrects `color` not being inherited in IE6/7/8/9.
 
-* `*margin-left: -7px;` : Corrects alignment displayed oddly in IE6/7.
+* `*margin-left: -7px` : Corrects alignment displayed oddly in IE6/7.
 
 ### button, input, select, textarea
 
-* `font-size: 100%;` : Corrects font size not being inherited in all browsers.
+* `font-size: 100%` : Corrects font size not being inherited in all browsers.
 
-* `margin: 0;` : Addresses margins set differently in IE6/7, F3/4, S5, Chrome.
+* `margin: 0` : Addresses margins set differently in IE6/7, F3/4, S5, Chrome.
 
-* `vertical-align: baseline;` : Produces best looking alignment in modern browsers.
+* `vertical-align: baseline` : Produces best looking alignment in modern browsers.
 
-* `*vertical-align: middle;` : Improves appearance in IE6/7 to more closely match baseline value position in other browsers.
+* `*vertical-align: middle` : Improves appearance in IE6/7 to more closely match baseline value position in other browsers.
 
 ### button, input {}
 
-* `line-height: normal;` : Addresses FF3/4 setting line-height using !important in the UA stylesheet.
+* `line-height: normal` : Addresses FF3/4 setting line-height using !important in the UA stylesheet.
 
-* `*overflow: visible;` : Corrects inner spacing displayed oddly in IE6/7 (but causes IE6/7 problems for `input` in `table`. Corrected by the following rule).
+* `*overflow: visible` : Corrects inner spacing displayed oddly in IE6/7 (but causes IE6/7 problems for `input` in `table`. Corrected by the following rule).
 
 ### table button, table input {}
 
-* `*overflow: auto'` : IE6/7 has issues with the `*overflow: visible` fix when the elements are inside a table. The `input` elements other than those with `type` of `reset`, `button`, and `submit` will not be completely contained by table cells. This is the only solution that doesn't introduce other significant layout problems or inconsistencies with other browsers. However, it involves reverting back to displaying excess inner padding for these elements in IE6/7 when they are within `table`.
+* `*overflow: auto` : IE6/7 has issues with the `*overflow: visible` fix when the elements are inside a table. The `input` elements other than those with `type` of `reset`, `button`, and `submit` will not be completely contained by table cells. This is the only solution that doesn't introduce other significant layout problems or inconsistencies with other browsers. However, it involves reverting back to displaying excess inner padding for these elements in IE6/7 when they are within `table`.
 
 ### button, input[type="button"], input[type="reset"], input[type="submit"] {}
 
-* `cursor: pointer;` : Improves usability by indicating that an action will be performed. Type `image` already has pointer cursor, so this also improves consistency between related `input` types.
+* `cursor: pointer` : Improves usability by indicating that an action will be performed. Type `image` already has pointer cursor, so this also improves consistency between related `input` types.
 
-* `-webkit-appearance: button;` : Corrects inability to style clickable 'input' types in iOS.
+* `-webkit-appearance: button` : Corrects inability to style clickable 'input' types in iOS.
 
 ### input[type="checkbox"], input[type="radio"] {}
 
-* `box-sizing: border-box;` : Normalizes the box sizing, which is set to `content-box` in IE8/9 but `border-box` in all other browsers.
+* `box-sizing: border-box` : Normalizes the box sizing, which is set to `content-box` in IE8/9 but `border-box` in all other browsers.
 
 ### input[type="search"] {}
 
-* `-webkit-appearance: textfield;` : Addresses appearance set to `searchfield` in Safari 5 and Chrome, without removing the benefits of search inputs (e.g. showing past searches).
+* `-webkit-appearance: textfield` : Addresses appearance set to `searchfield` in Safari 5 and Chrome, without removing the benefits of search inputs (e.g. showing past searches).
 
 If the `-webkit-appearance` property value is not changed from `searchfield`:
 
@@ -168,25 +168,25 @@ If the `-webkit-appearance` property value is not changed from `searchfield`:
 
 ...in WebKit on Windows you can't control border properly. It will apply `border-width` but will only show a border color (which cannot be controlled) for the outer 1px of that border.
 
-* `-webkit-box-sizing: content-box;` : Normalizes the box sizing, which is set to `border-box` in Safari 5 and Chrome but `content-box` in all other browsers.
+* `-webkit-box-sizing: content-box` : Normalizes the box sizing, which is set to `border-box` in Safari 5 and Chrome but `content-box` in all other browsers.
 
-* `-moz-box-sizing: content-box;` : Future-proofing.
+* `-moz-box-sizing: content-box` : Future-proofing.
 
-* `box-sizing: content-box;` : Future-proofing.
+* `box-sizing: content-box` : Future-proofing.
 
 ### input[type="search"]::-webkit-search-decoration {}
 
-* `-webkit-appearance: none;` : Remove excess inner padding that appears in Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`.
+* `-webkit-appearance: none` : Remove excess inner padding that appears in Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`.
 
 ### button::-moz-focus-inner, input::-moz-focus-inner {}
 
-* `border: 0; padding: 0;` : Removes inner padding and border from FF3/4.
+* `border: 0; padding: 0` : Removes inner padding and border from FF3/4.
 
 ### textarea {}
 
-* `overflow: auto;` : Removes default vertical scrollbar on empty textarea in IE6/7/8/9.
+* `overflow: auto` : Removes default vertical scrollbar on empty textarea in IE6/7/8/9.
 
-* `vertical-align: top;` : Improves readability and alignment in all browsers when accompanied by `label` text.
+* `vertical-align: top` : Improves readability and alignment in all browsers when accompanied by `label` text.
 
 * `resize: vertical` : Allow only vertical resizing to prevent instances when trying to resize a textarea accidently results in it being resized horizontally over adjacent content.
 
@@ -195,15 +195,59 @@ If the `-webkit-appearance` property value is not changed from `searchfield`:
 * Remove spacing.
 
 ## Non-semantic helper classes
- 
-* `.ir` is a class you can add to any element you are applying image replacement to. Just be sure to use `background-image: url(pathtoimage.png);` for that specific element so that image replacement can occur.
 
-* `.hidden` is to be used for hiding elements that you do not want to show both website users and screen readers. It could be an element that will be populated later with JavaScript or an element you will hide with JavaScript. Do not use this for SEO keyword stuffing. That is just not cool. 
+### .ir
 
-* `.visuallyhidden` hides text from browsers but is available for screen readers. You can [[use this to hide text that are specific to screen readers that users should not see|http://adaptivethemes.com/using-css-clip-as-an-accessible-method-of-hiding-content]]. 
+Add the `.ir` class to any element you are applying image-replacement to. Be sure to include `background-image: url(pathtoimage.png);` for that specific element so that image replacement can occur.
 
-* `.clearfix`: If you have floated elements, you apply the `clearfix` class to the immediate parent container of the floated elements ([[More information here|http://www.paulrhayes.com/2010-08/useful-css-snippets/]]). The original clearfix solution fails in certain cases because of the ".", so it has been [[updated to output a single whitespace|http://blueprintcss.lighthouseapp.com/projects/15318/tickets/5-extra-margin-padding-bottom-of-page]]. Other people may have other approaches to clearfix--that's fine--all approaches are hacks though, and this one has proven its stability over many years. :) Also, if you're an overflow-based clearfix proponent, read [[this|http://www.impressivewebs.com/overflow-hidden-problem/]].
+* `display: block` :
+* `border: 0` : 
+* `text-indent: -999em` :
+* `overflow: hidden` :
+* `background-color: transparent` :
+* `background-repeat: no-repeat` :
+* `text-align: left` :
+* `direction: ltr` :
 
+* `.ir br { display: none; }` : 
+
+### .hidden and [hidden]
+
+Add the `.hidden` class to any elements that you want to hide from all presentations, including screen readers. It could be an element that will be populated later with JavaScript or an element you will hide with JavaScript. Do not use this for SEO keyword stuffing. That is just not cool.
+
+Although `.hidden` and `[hidden]` apply the same styles, they are kept as two separate rules because IE6 does not recognise the `[hidden]` attribute selector and will ignore any ruleset that includes selectors it does not recognise.
+
+* `display: none` :
+* `visibility: hidden` :
+
+### .visuallyhidden
+
+`.visuallyhidden` hides text from browsers but is available for screen readers. You can [[use this to hide text that are specific to screen readers that users should not see|http://adaptivethemes.com/using-css-clip-as-an-accessible-method-of-hiding-content]]. 
+
+http://www.webaim.org/techniques/css/invisiblecontent/ 
+
+* `border: 0` :
+* `clip: rect(0 0 0 0)` : 
+* `height: 1px` : 
+* `margin: -1px` : 
+* `overflow: hidden` : 
+* `padding: 0` : 
+* `position: absolute` : 
+* `width: 1px` :
+
+### .invisible
+
+* `visibility: hidden` :
+
+### clearfix
+
+If you have floated elements, you apply the `clearfix` class to the immediate parent container of the floated elements ([[More information here|http://www.paulrhayes.com/2010-08/useful-css-snippets/]]). The original clearfix solution fails in certain cases because of the ".", so it has been [[updated to output a single whitespace|http://blueprintcss.lighthouseapp.com/projects/15318/tickets/5-extra-margin-padding-bottom-of-page]]. Other people may have other approaches to clearfix--that's fine--all approaches are hacks though, and this one has proven its stability over many years. :)
+
+http://nicolasgallagher.com/micro-clearfix-hack/
+
+* `.clearfix:before, .clearfix:after { content: ""; display: table; }` :
+* `.clearfix:after { clear: both; }` :
+* `.clearfix { zoom: 1; }` :
 
 ## Print Styles
 * Print styles are inlined to [[reduce the number of page requests|http://www.phpied.com/delay-loading-your-print-css/ ]]. 
