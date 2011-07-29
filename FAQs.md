@@ -1,7 +1,7 @@
 ## wtf is this thing?
-* boilerplate ships with some default configuration for **web servers** like  [[.htaccess]] ,  [[web.config]] and [[nginx.conf]]
+* boilerplate ships with a default configuration for the apache **web servers**. It's documented in [[.htaccess]]. Configuration files for  [[web.config]], [[nginx.conf]], node.js, and lighthttpd are available in our [server-configs](https://github.com/paulirish/html5-boilerplate-server-configs/) repo.
 * **Modernizr** detects HTML5 and CSS3 features and adds classes to the html tag to let you style accordingly. [[http://modernizr.com/docs/]]
-* the `?v=2` thing in the asset URLs freak you out? read [[Version Control with Cachebusting]]
+* the `?v=2` thing in the asset URLs freak you out? read [[Version Control with Cachebusting]] (this technique was removed as of v1.1pre)
 
 ## Help! My code with Boilerplate is not working!
 * Breathe in and out
