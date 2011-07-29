@@ -4,7 +4,9 @@
 
 ## Reporting issues
 
-Use the GitHub issue tracker. Where possible, please include a reduced test case (a small example that isolates and highlights the problem being experienced) so that people have access to some code that will quickly reproduce the issue. Please try to be as detailed as possible in your report too - what browser? what OS? what steps to reproduce the issues?
+Use the GitHub issue tracker. Where possible, please include a [reduced test case](http://css-tricks.com/6263-reduced-test-cases/) because it really helps [make troubleshooting easier](http://css-tricks.com/13414-seriously-just-make-a-jsfiddle/).
+
+Please try to be as detailed as possible in your report too. What is your environment? What steps will reproduce the issue? What browser(s) and OS experience the problem?
 
 ## Contributing code
 
