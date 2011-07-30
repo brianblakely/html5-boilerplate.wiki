@@ -1,4 +1,3 @@
-
 ## What it does
 
 * Combines and minifies javascript (via yui compressor)
@@ -259,3 +258,7 @@ You will need to either upgrade to a later version of Ant or remove all of the o
 ## Ports
 
 There is an effort underway to port things to [[rake]]. Woo!
+
+
+
+<img src="http://html5boilerplate.com/img/optim.png">
