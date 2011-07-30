@@ -21,6 +21,8 @@
 ### Web server configuration
 Boilerplate comes with an apache config. Others can be found in the [[server-configs repo|https://github.com/paulirish/html5-boilerplate-server-configs]]. They offer settings which aid in site performance. Below are guides on how to use them and what’s inside each.
 
+<img src="http://html5boilerplate.com/img/server-logos.png">
+
 * [[.htaccess]] -  for Apache
 * [[web.config]] -  for IIS
 * [[nginx.conf]] -  for nginx
