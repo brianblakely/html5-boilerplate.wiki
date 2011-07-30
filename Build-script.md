@@ -1,3 +1,4 @@
+
 ## What it does
 
 * Combines and minifies javascript (via yui compressor)
@@ -11,6 +12,9 @@
 * Updates your HTML to use the minified jQuery instead of the development version
 * Remove unneeded references from HTML (like a root folder favicon)
 * Runs your JavaScript through a code quality tool (optional)
+
+<img src="http://html5boilerplate.com/img/chart.png">
+
 
 ## How to Use
 
