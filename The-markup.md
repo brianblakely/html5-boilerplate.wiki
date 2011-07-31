@@ -67,7 +67,7 @@ If you are serving your site on a non-standard port, you will need to set this h
 
 The next key line that’s worth looking at is the Viewport meta tag:
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
 
 As the comments above it (see the commented and online versions of the boilerplate) explain, there are a few different options that you can use with this meta tag. You can find out more in [the Apple developer docs](http://j.mp/mobileviewport).
 
@@ -82,7 +82,7 @@ Both of these are used by multiple browsers and devices. The favicon.ico file is
 
 If you put the icon files in the root of the domain, you can delete these lines. Unless you want this to show up for Android. Android 2.2 needs the hardcoded reference to the touch-icon. If you want to support Android 2.1 too, you’ll even have to use `rel="apple-touch-icon-precomposed"`. Read [more about this on Rob’s blog](http://www.ravelrumba.com/blog/android-apple-touch-icon/).
 
-The 'shortcut icon' reference can safely be removed from the HTML if it’s in the root, unless you want it to work in Seamonkey. Mathias Bynens [wrote some more about `rel="shortcut icon"`](http://mathiasbynens.be/notes/rel-shortcut-icon), if you’re interested.
+The `shortcut icon` reference can safely be removed from the HTML if it’s in the root, unless you want it to work in Seamonkey. Mathias Bynens [wrote some more about `rel="shortcut icon"`](http://mathiasbynens.be/notes/rel-shortcut-icon), if you’re interested.
 
 ### CSS Media and Caching
 
