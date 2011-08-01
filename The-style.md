@@ -106,7 +106,7 @@ Prevents `sub` and `sup` affecting line-height in all browsers [[Source|http://g
 
 * Set consistent cross-browser defaults, in line with modern standards, for `ul`, `ol`, and `dd`.
 
-* `nav ul, nav ol { list-style: none; margin: 0; padding: 0; }` : zero out padding and margin, and remove bullets, from any lists used in `nav` elements.
+* `nav ul, nav ol { list-style: none; list-style-image: none; margin: 0; padding: 0; }` : zero out padding and margin, and remove bullets from any lists used in `nav` elements. We need to include `list-style-image` for IE6/7 in case a list image is set on the default `ul`, because those browsers won't remove it otherwise.
 
 ## Embedded content
 
