@@ -8,19 +8,21 @@ The HTML5 Boilerplate uses [[CSS normalization|http://necolas.github.com/normali
 
 * Set `display: inline-block` for HTML5 inline-block elements in browsers that treat them as inline elements. Include the IE6/7 inline-block hack: `*display: inline; *zoom: 1`.
 
-* `audio:not([controls]) { display: none; }` ensures that `audio` elements without controls remain hidden in modern browsers than have native support for `audio`. Chrome and IE9 do not seem to need this rule as they will always hide control-less `audio` elements.
+* `audio:not([controls]) { display: none }` : Ensures that `audio` elements without controls remain hidden in modern browsers than have native support for `audio`. Chrome and IE9 do not seem to need this re-hiding of control-less `audio` as they seem to always hide them, irrespective of what you do in the CSS.
+
+* `[hidden] { display: none }` : Adds support for the `[hidden]` attribute in legacy browsers (with attribute selector support) that do not include it in their UA stylesheet.
+
 
 ## Base Styles
 
 ### html
 
-* `font-size: 100%` : Corrects text resizing oddly in IE6/7 when body font-size is set using `em` units.
+* `font-size: 100%` : Corrects an IE6/7 bug where text is resized to much greater sizes than normal when the body font-size is set using `em` units. [[More info|http://clagnut.com/blog/348/#c790]]
 
 * `overflow-y: scroll` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar irrespective of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages.
 
-* `-webkit-tap-highlight-color: rgba(0,0,0,0)` : Removes Android and iOS tap highlight color to prevent entire container being highlighted. Uses `rgba` because Android doesn't work with `transparent`.
+* `-webkit-text-size-adjust: 100%` : Prevents iOS text size adjust after orientation change, without disabling user zoom...unlike `none`. [[Source|http://www.456bereastreet.com/archive/201012/controlling_text_size_in_safari_for_ios_without_disabling_user_zoom/]]
 
-* `-webkit-text-size-adjust: 100%` : Prevents iOS text size adjust after orientation change, without disabling user zoom.
 
 ### body 
 
@@ -162,11 +164,11 @@ We zero out the padding, border, and margin on `form` and `fieldset`.
 
 * `-webkit-appearance: textfield` : Addresses appearance set to `searchfield` in Safari 5 and Chrome, without removing the benefits of search inputs (e.g. showing past searches).
 
-If the `-webkit-appearance` property value is not changed from `searchfield`:
+    If the `-webkit-appearance` property value is not changed from `searchfield`:
 
-...in WebKit on OSX/iOS you can't control font, padding, border, and background.
+    ...in WebKit on OSX/iOS you can't control font, padding, border, and background.
 
-...in WebKit on Windows you can't control border properly. It will apply `border-width` but will only show a border color (which cannot be controlled) for the outer 1px of that border.
+    ...in WebKit on Windows you can't control border properly. It will apply `border-width` but will only show a border color (which cannot be controlled) for the outer 1px of that border.
 
 * `-webkit-box-sizing: content-box` : Normalizes the box sizing, which is set to `border-box` in Safari 5 and Chrome but `content-box` in all other browsers.
 
@@ -192,7 +194,7 @@ If the `-webkit-appearance` property value is not changed from `searchfield`:
 
 ## Tables
 
-* Remove spacing.
+* Remove spacing and tweak vertical alignment
 
 ## Non-semantic helper classes
 
@@ -211,18 +213,13 @@ Add the `.ir` class to any element you are applying image-replacement to. Be sur
 
 * `.ir br { display: none; }` : 
 
-### .hidden and [hidden]
+### .hidden
 
-Add the `.hidden` class to any elements that you want to hide from all presentations, including screen readers. It could be an element that will be populated later with JavaScript or an element you will hide with JavaScript. Do not use this for SEO keyword stuffing. That is just not cool.
-
-Although `.hidden` and `[hidden]` apply the same styles, they are kept as two separate rules because IE6 does not recognise the `[hidden]` attribute selector and will ignore any ruleset that includes selectors it does not recognise.
-
-* `display: none` :
-* `visibility: hidden` :
+Add the `.hidden` class to any elements that you want to hide from all presentations, including screen readers. It could be an element that will be populated later with JavaScript or an element you will hide with JavaScript. Do not use this for SEO keyword stuffing. That is just not cool. [[Source|http://css-discuss.incutio.com/wiki/Screenreader_Visibility]]
 
 ### .visuallyhidden
 
-`.visuallyhidden` hides text from browsers but is available for screen readers. You can [[use this to hide text that are specific to screen readers that users should not see|http://adaptivethemes.com/using-css-clip-as-an-accessible-method-of-hiding-content]]. 
+Add the `.visuallyhidden` class to hide text from browsers but make it available for screen readers. You can [[use this to hide text that is specific to screen readers but that other users should not see|http://adaptivethemes.com/using-css-clip-as-an-accessible-method-of-hiding-content]]. [[Further discussion|http://groups.drupal.org/node/120224]]
 
 http://www.webaim.org/techniques/css/invisiblecontent/ 
 
@@ -237,7 +234,7 @@ http://www.webaim.org/techniques/css/invisiblecontent/
 
 ### .invisible
 
-* `visibility: hidden` :
+Add the `.invisible` class to any element you want to hide without affecting layout
 
 ### clearfix
 
