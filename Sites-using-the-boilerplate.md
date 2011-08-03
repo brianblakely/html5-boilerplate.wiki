@@ -1,4 +1,5 @@
 ### sites using boilerplate in the wild
+* [[ninite.com|http://ninite.com]]
 * [[about.com|http://www.about.com]]
 * [[astonmartin|http://astonmartin.com/]]
 * [[Satellite Voices|http://www.satellitevoices.com]]
