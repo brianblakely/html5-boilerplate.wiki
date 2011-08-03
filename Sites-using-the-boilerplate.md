@@ -68,5 +68,6 @@
 * [[Isobar Code Standards|http://na.isobar.com/standards/]] - Front-end Code Standards & Best Practices
 * [[ala [illustration screendesign code]|http://ala.ch/]]
 * [[The Showcase School of Photography|http://www.theshowcaseschool.com/]] - Adult Education Photography Classes in Atlanta, GA
+* [[Oblomov Na Presne Restauarnt|http://oblomovnapresne.ru/]]
 
 *This page may be edited from time to time by the project leads.*
