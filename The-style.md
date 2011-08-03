@@ -202,16 +202,16 @@ We zero out the padding, border, and margin on `form` and `fieldset`.
 
 Add the `.ir` class to any element you are applying image-replacement to. Be sure to include `background-image: url(pathtoimage.png);` for that specific element so that image replacement can occur.
 
-* `display: block` :
-* `border: 0` : 
-* `text-indent: -999em` :
-* `overflow: hidden` :
-* `background-color: transparent` :
-* `background-repeat: no-repeat` :
-* `text-align: left` :
-* `direction: ltr` :
+* `display: block` : Without this, image-replacement won't work on inline elements (e.g. `span`)
+* `border: 0` : Remove the default border from elements like `button`
+* `text-indent: -999em` : Hide the text off-screen
+* `overflow: hidden` : Clip the text and prevent the focus outline from extending off-screen in some browsers.
+* `background-color: transparent` : Hide the default background color on elements like `button`
+* `background-repeat: no-repeat` : Prevent tiling of the background image
+* `text-align: left` : Make sure the text is left aligned for the negative text-indent to work
+* `direction: ltr` : Avoid problems with the off-screen text in `rtl` settings
 
-* `.ir br { display: none; }` : 
+* `.ir br { display: none; }` : Hide line breaks within the element as these mess up the off-screen positioning of the text
 
 ### .hidden
 
@@ -219,9 +219,7 @@ Add the `.hidden` class to any elements that you want to hide from all presentat
 
 ### .visuallyhidden
 
-Add the `.visuallyhidden` class to hide text from browsers but make it available for screen readers. You can [[use this to hide text that is specific to screen readers but that other users should not see|http://adaptivethemes.com/using-css-clip-as-an-accessible-method-of-hiding-content]]. [[Further discussion|http://groups.drupal.org/node/120224]]
-
-http://www.webaim.org/techniques/css/invisiblecontent/ 
+Add the `.visuallyhidden` class to hide text from browsers but make it available for screen readers. You can use this to hide text that is specific to screen readers but that other users should not see. [[About invisible content|http://www.webaim.org/techniques/css/invisiblecontent/]], [[Accessible hiding|http://adaptivethemes.com/using-css-clip-as-an-accessible-method-of-hiding-content]], [[Further discussion|http://groups.drupal.org/node/120224]]
 
 * `border: 0` :
 * `clip: rect(0 0 0 0)` : 
@@ -238,13 +236,11 @@ Add the `.invisible` class to any element you want to hide without affecting lay
 
 ### clearfix
 
-If you have floated elements, you apply the `clearfix` class to the immediate parent container of the floated elements ([[More information here|http://www.paulrhayes.com/2010-08/useful-css-snippets/]]). The original clearfix solution fails in certain cases because of the ".", so it has been [[updated to output a single whitespace|http://blueprintcss.lighthouseapp.com/projects/15318/tickets/5-extra-margin-padding-bottom-of-page]]. Other people may have other approaches to clearfix--that's fine--all approaches are hacks though, and this one has proven its stability over many years. :)
+Adding `.clearfix` to an element will ensure that it always fully contains its floated children. There have been many variants of the clearfix hack over the years, and there are other hacks that can also help you to contain floated children, but the H5BP currently provides this [[micro clearfix|http://nicolasgallagher.com/micro-clearfix-hack/]] helper class.
 
-http://nicolasgallagher.com/micro-clearfix-hack/
-
-* `.clearfix:before, .clearfix:after { content: ""; display: table; }` :
-* `.clearfix:after { clear: both; }` :
-* `.clearfix { zoom: 1; }` :
+* `.clearfix:before, .clearfix:after { content: ""; display: table; }` : This rule is understood by all browsers except for IE6/7. It generates a pseudo-element before and after the content of the element that contains floats. Setting `display: table` creates an anonymous `table-cell` and a new block formatting context. This acts to prevent top-margin collapse and improve the consistency between modern browsers and IE6/7.
+* `.clearfix:after { clear: both; }` : Makes the `:after` pseudo-element clear the floated children of this element, thereby making the element expand to contain the floats.
+* `.clearfix { zoom: 1; }` : Create new block formatting context in IE6/7 by triggering `hasLayout`
 
 ## Print Styles
 * Print styles are inlined to [[reduce the number of page requests|http://www.phpied.com/delay-loading-your-print-css/ ]]. 
