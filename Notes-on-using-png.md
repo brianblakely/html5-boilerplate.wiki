@@ -23,3 +23,4 @@ Here are some more interesting techniques:
 
  * [Clever PNG optimization techniques](http://www.smashingmagazine.com/2009/07/15/clever-png-optimization-techniques/)
  * [Clever JPEG optimization techniques](http://www.smashingmagazine.com/2009/07/01/clever-jpeg-optimization-techniques/)
+ * [How to Optimize PNG and JPEG without Quality Loss part 1](http://www.splashnology.com/article/how-to-optimize-png-and-jpeg-without-quality-loss-part-1/2071/)
