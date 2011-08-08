@@ -23,7 +23,7 @@ You've got all your dependencies pre-installed, likely. You _may_ need a `yum in
 
 ### If you're on Windows...
 
-* Get the [[Java JRE|http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (or JDK)
+* Get the [[Java JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (JRE isn't enough)
 * Get [[WinAnt|http://code.google.com/p/winant/]] and point the installer to `Program Files/Java/jre6/bin/`
 * Then open up a command line interface by doing Start Menu > Run > `cmd.exe`.  
   * And of course, navigate to your project folder.
