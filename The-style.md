@@ -120,7 +120,7 @@ Prevents `sub` and `sup` affecting line-height in all browsers [[Source|http://g
 
 ## Forms
 
-We zero out the padding, border, and margin on `form` and `fieldset`.
+We zero out the border, margin, and padding on `form` and `fieldset`.
 
 `label { cursor: pointer; }` : indicate that 'label' will shift focus to the associated form element.
 
@@ -129,6 +129,8 @@ We zero out the padding, border, and margin on `form` and `fieldset`.
 * `border: 0` : Corrects `color` not being inherited in IE6/7/8/9.
 
 * `*margin-left: -7px` : Corrects alignment displayed oddly in IE6/7.
+
+* `padding: 0` : Since we've removed the `fieldset` border, margin, and padding, we remove the default padding on `legend` to avoid unwanted horizontal whitespace.
 
 ### button, input, select, textarea
 
