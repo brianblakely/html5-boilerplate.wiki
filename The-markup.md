@@ -16,11 +16,11 @@ This way, we can use consistent quotes when writing HTML inside of JS:
 
 ### IE `html` tag classes
 
-A series of ‘if’ statements detecting the IE browser version and applying the relevant class to the html tag. The benefit of this is it allows CSS fixes for specific IE version without hacks such as:
+A series of ‘if’ statements detecting the IE browser version and applying the relevant class to the html tag. The benefit of this is it allows CSS fixes for specific IE version without needing to use hacks such as:
 
     .this_element { float:right; margin-top: 10px; *margin-top: 5px; }
 
-Hacks like these are commonly used to overcome bugs in the IE6 rendering engine. If you're using Modernizr, you can replace these hacks like so:
+Hacks like these are commonly used to overcome bugs in the IE6/7 rendering engines. But if you are using conditional classnames on the `html` element, you could write your CSS like this:
 
     .this_element { float:right; margin-top: 10px; }
     .ie6 .this_element { margin-top: 5px; }
@@ -33,8 +33,7 @@ Hacks like these are commonly used to overcome bugs in the IE6 rendering engine.
 * It doesn't validate as HTML4 but does validate as HTML5. Deal with it.
 * It plays nicely with a technique to kick off your page-specific Javascript [based on your markup](http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/).
 * It uses the same element as Modernizr (and Dojo). That feels nice.
-
-If the extra comments around that last tag look weird to you, blame Dreamweaver, which chokes on normal !IE conditional comments.
+* It can improve the clarity of code in multi-developer teams.
 
 ### The `<html>`,`<head>` and `<body>` tags  
 
