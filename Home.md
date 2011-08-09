@@ -15,7 +15,7 @@
 * [[Notes on using PNG]] - Things to consider while using PNG images. 
 
 ### Build tools 
-* [[build script]] - intro and how to use the build script
+* [[Build script]] - intro and how to use the build script
 * [[createproject.sh]] bash script for creating a new project from the git clone easily.
 
 ### Web server configuration
