@@ -227,9 +227,9 @@ Add the `.visuallyhidden` class to hide text from browsers but make it available
 * `clip: rect(0 0 0 0)` : 
 * `height: 1px` : 
 * `margin: -1px` : 
-* `overflow: hidden` : 
+* `overflow: hidden` : Prevent any content overflow
 * `padding: 0` : 
-* `position: absolute` : 
+* `position: absolute` : Remove from the flow of the document
 * `width: 1px` :
 
 ### .invisible
@@ -260,9 +260,7 @@ Adding `.clearfix` to an element will ensure that it always fully contains its f
 * We do not want [[orphans and widows|http://en.wikipedia.org/wiki/Widows_and_orphans]] to appear on pages you print. So, by defining `orphans: 3` and `widows: 3` you define the minimal number of words that every line should contain. 
 
 ## Media Queries
-* You would typically want to use it for [[Responsive Web Design|http://www.alistapart.com/articles/responsive-web-design/]], if not, for smart phone design targeting.
-* Most large smart phones offer two modes for rendering pages: landscape and portrait. You can apply custom styles for each display mode within `@media all and (orientation:portrait)` and `@media all and (orientation:landscape)`.
-* `@media screen and (max-device-width: 480px)` is what you would use to target mobile devices like iOS Safari, Android Chrome, Opera Mobile. 
-* Also, if you want to do responsive web design, you might want to look into this: [[CSS Media Query for Mobile is Fool's Gold|http://www.cloudfour.com/css-media-query-for-mobile-is-fools-gold/]].
-* Take a look into the [[Mobile Boilerplate|http://html5boilerplate.com/mobile/]] if you want to control the styling of your site for mobile devices in closer detail.
-* You'll notice we're using '@media screen and (max-device-width: 480px)' rather than '@media _only_ screen and (max-device-width: 480px)' in our style sheet.  The keyword 'only' was left out.  Browsers that don't support MQ, on encountering "screen and (foo)" on a link element (to link to a separate mobile.css) will treat it as "screen".  In our case it doesn't matter and it's safe to leave 'only' out, as it's an inlined MQ within the stylesheet.
+* The boilerplate makes it easy to get started with a "Mobile First" and [[Responsive Web Design|http://www.alistapart.com/articles/responsive-web-design/]] approach to development. But it's worth remembering that there are [[no silver bullets|http://www.cloudfour.com/css-media-query-for-mobile-is-fools-gold/]].
+* We include a couple of placeholder Media Queries to build up your mobile styles for wider viewports. It is recommended that you adapt these Media Queries based on the content of your site rather than mirroring the fixed dimensions of specific devices.
+* If you do not want to take a "Mobile First" approach, you can simply edit or remove these placeholder Media Queries. One possibility would be to work from wide viewports down and use `max-width` MQs instead, e.g., `@media only screen and (max-width: 480px)`.
+* Take a look into the [[Mobile Boilerplate|http://html5boilerplate.com/mobile/]] for additional features that are useful when developing mobile websites.
