@@ -197,7 +197,9 @@ If everything went correctly you should see no difference in the behavior of you
 
 ### Importing Rules
 
-Browser rules for @imports are very strict.  They must be the first thing in the .css file, before blank lines and comments.  Putting a comment or blank line after an @import line means that no further imports will be processed.  The build script isn't this strict, but if you want to maintain browser compatibility you should adhere to these rules.
+Browser rules for @imports are very strict.  They must follow any `@charset` rules and come before anything else. Any @imports that follow other blocks in the .css file will be ignored by the browser.  The build script isn't this strict, but if you want to maintain browser compatibility you should adhere to these rules.
+
+[w3.org @import rules](http://www.w3.org/TR/css3-cascade/#import)
 
 ### Building with Imports
 
