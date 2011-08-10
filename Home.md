@@ -4,15 +4,15 @@
 * [[Get Started!]] - Read this before you begin tweaking the boilerplate.
 
 ### The basics of Boilerplate
-* [[the markup]] - a markup techniques walkthrough
-* [[the style]] - a stylesheet techniques walkthrough
+* [[The markup]] - a markup techniques walkthrough
+* [[The style]] - a stylesheet techniques walkthrough
 * [[plugins.js and script.js]] - sample usage of the two JavaScript files
 * [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it’s used for and why
 * [[FAQs]] - Some questions that come up often
 * [[&lt;head&gt; Tips|head-Tips]] - Helpful things to keep in your `<head>`
-* [[Make it Better]] - Tips and techniques to make it better
-* [[Internationalization Tips]] - Things to watch out for when using languages other than English
-* [[Notes on using PNG]] - Things to consider while using PNG images. 
+* [[Make it better]] - Tips and techniques to make it better
+* [[Internationalization tips]] - Things to watch out for when using languages other than English
+* [[Notes on using png]] - Things to consider while using PNG images. 
 
 ### Build tools 
 * [[Build script]] - intro and how to use the build script
@@ -33,7 +33,7 @@ Boilerplate comes with an apache config. Others can be found in the [[server-con
 * [[experimental]] - experimental boilerplate stuff you can try out
 
 ### This looks great, but I don't think I can use all of it
-* If you think so, look into [[tips for customizing boilerplate]]
+* If you think so, look into [[Tips For Customizing Boilerplate]]
 
 ### Mobile branch
 * [Reference Sheet for Mobile Platforms](https://github.com/shichuan/mobile-html5-boilerplate/wiki/Mobile-Matrices)
