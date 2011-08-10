@@ -1,10 +1,12 @@
 ## What it does
 
 * Combines and minifies javascript (via yui compressor)
+* Inlines stylesheets specified using `@import` in your CSS
 * Combines and minifies CSS
 * Optimizes JPGs and PNGs (with jpegtran & optipng)
 * Removes development only code (any remaining console.log files, profiling, test suite)
 * Basic to aggressive html minification (via htmlcompressor)
+* Autogenerates a cache manifest file (and links from the `html` tag) when you enable a property in the project config file.
 * Revises the file names of your assets so that you can use heavy caching (1 year expires).
 * Upgrades the .htaccess to use heavier caching
 * Updates your HTML to reference these new hyper-optimized CSS + JS files
@@ -58,6 +60,8 @@ You might also need to dig into the `build.xml` to make stuff happen. It might l
 You can now add multiple stylesheets to the project (defined in the `project.properties` file) and they will be concatenated into 1 file, with any default stylesheets defined in the `default.properties` file being added at the end.
 
 Adding new 'pages' (html, php, etc) is handled in the same way and the script should iterate through any files listed here and update the css / javascript references as per the original script
+
+All script files that are added within these two lines: `<!-- scripts concatenated and minified via ant build script-->` and `<!-- end scripts-->` will be concatenated and minimized. If you do not wish a script file to be concatenated and minimized, you should link to it outside of those two lines. 
 
 We have also added the ability to define 'environments' for the build process. The original targets still exist, and run the same functions, however each target now has a prod, test and dev environment too. 
 
