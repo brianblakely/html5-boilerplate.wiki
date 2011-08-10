@@ -221,11 +221,15 @@ Add the `.ir` class to any element you are applying image-replacement to. Be sur
 
 ### .hidden
 
-Add the `.hidden` class to any elements that you want to hide from all presentations, including screen readers. It could be an element that will be populated later with JavaScript or an element you will hide with JavaScript. Do not use this for SEO keyword stuffing. That is just not cool. [[Source|http://css-discuss.incutio.com/wiki/Screenreader_Visibility]]
+Add the `.hidden` class to any elements that you want to hide from all presentations, including screen readers. It could be an element that will be populated later with JavaScript or an element you will hide with JavaScript. Do not use this for SEO keyword stuffing. That is just not cool.
+
+* `display: none !important` : Ensure that elements remain hidden even when their `display` property is set in selectors with a specificity greater than or equal to the `.hidden` selector.
+
+* `visibility: hidden` : Only included to avoid possible edge-cases in Window-Eyes where text is read out. [[Source|http://h5bp.com/u]]
 
 ### .visuallyhidden
 
-Add the `.visuallyhidden` class to hide text from browsers but make it available for screen readers. You can use this to hide text that is specific to screen readers but that other users should not see. [[About invisible content|http://www.webaim.org/techniques/css/invisiblecontent/]], [[Accessible hiding|http://adaptivethemes.com/using-css-clip-as-an-accessible-method-of-hiding-content]], [[Further discussion|http://groups.drupal.org/node/120224]]
+Add the `.visuallyhidden` class to hide text from browsers but make it available for screen readers. You can use this to hide text that is specific to screen readers but that other users should not see. [[About invisible content|http://www.webaim.org/techniques/css/invisiblecontent/]], [[Hiding content for accessibility|http://snook.ca/archives/html_and_css/hiding-content-for-accessibility]], [[H5BP issue/research|https://github.com/paulirish/html5-boilerplate/issues/194/]]
 
 * `border: 0` :
 * `clip: rect(0 0 0 0)` : 
