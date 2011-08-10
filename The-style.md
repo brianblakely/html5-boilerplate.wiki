@@ -225,7 +225,7 @@ Add the `.hidden` class to any elements that you want to hide from all presentat
 
 * `display: none !important` : Ensure that elements remain hidden even when their `display` property is set in selectors with a specificity greater than or equal to the `.hidden` selector.
 
-* `visibility: hidden` : Only included to avoid possible edge-cases in Window-Eyes where text is read out. [[Source|http://h5bp.com/u]]
+* `visibility: hidden` : Only included to avoid possible edge-cases in Window-Eyes screenreader where text is read out even when `display: none` is used. [[Source|http://h5bp.com/x]]
 
 ### .visuallyhidden
 
