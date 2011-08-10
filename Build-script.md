@@ -206,6 +206,7 @@ Now whenever the build script is creating a publish directory for you it will at
   * If you are adding your own @imports you should make the path relative to the .css you are adding the @import to.  
   * @import URLs that start with http: or https: won't be inlined, because it is assumed that these are meant to change independent of the file importing them.  
   * @import URLs that start with http: or https: need to come before any @imports that will be inlined, otherwise they will break (see the strict rules above).
+  * You can specify media types after an @import (ex: `@import url('print.styles.css') print;`).  The build script will wrap these in an `@media [type]{[file contents]}` block.
 
 ## Some notes
 
