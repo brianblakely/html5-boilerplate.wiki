@@ -70,32 +70,39 @@ The next key line that’s worth looking at is the Viewport meta tag:
 
 As the comments above it (see the commented and online versions of the boilerplate) explain, there are a few different options that you can use with this meta tag. You can find out more in [the Apple developer docs](http://j.mp/mobileviewport).
 
-### The two icons
+### Favicons and Touch Icons
 
-The next few lines reference both the favicon and apple touch icon:
+The shortcut icons should be put in the root directory of your site. The H5BP comes with a default set of icons that you can use as a baseline to create yours. 
 
-    <link rel="shortcut icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-Both of these are used by multiple browsers and devices. The favicon.ico file is used on tabs, in title bars and bookmark menus of all the major browsers. The Apple Touch icon is used on all Apple’s iOS devices and (ironically) some Android devices.
-
-If you put the icon files in the root of the domain, you can delete these lines. Unless you want this to show up for Android. Android 2.2 needs the hardcoded reference to the touch-icon. If you want to support Android 2.1 too, you’ll even have to use `rel="apple-touch-icon-precomposed"`. Read [more about this on Rob’s blog](http://www.ravelrumba.com/blog/android-apple-touch-icon/).
-
-The `shortcut icon` reference can safely be removed from the HTML if it’s in the root, unless you want it to work in Seamonkey. Mathias Bynens [wrote some more about `rel="shortcut icon"`](http://mathiasbynens.be/notes/rel-shortcut-icon), if you’re interested.
+If your site is in a sub-directory, make sure you add the `link` tags too so that the favicons can render as we noted in an [earlier version of this document](https://github.com/paulirish/html5-boilerplate/wiki/The-markup/5ab89f343a95483b068b22d8bbabaaffa3ad30fd). 
 
 ### CSS Media and Caching
 
-The CSS link is fairly straight-forward though it is worth mentioning that `media="all"` is implied simply by not including it. The interesting part of this link is the use of a query string `?v=1` on the end of the CSS URL. This forces the browser to refresh its cache of the CSS file each time this number is incremented, because, as far as the browser can tell, a different file is being served.
+The CSS link is fairly straight-forward though it is worth mentioning that `media="all"` is implied simply by not including it. 
 
-This trick is particularly useful for sites where regular updates to the CSS are commonplace. You’ll ensure that users are always seeing the latest version of the CSS if you increment the version number when you upload the new version of your stylesheet.  
+### Modernizr, Yepnope, Respond
 
-Read more about this technique: [[Version Control with Cachebusting]]
-
-### Modernizr, Javascript and HTML classes
-
-Modernizr is a Javascript library which hooks into the class attribute of the opening `html` tag (Line 2 in both versions of the Boilerplate), generates some useful classes, and sets up all browsers to properly render HTML5 elements.
+[Modernizr](http://modernizr.com) is a Javascript library which hooks into the class attribute of the opening `html` tag (Line 2 in both versions of the Boilerplate), generates class names using feature detection, and sets up all browsers to properly render HTML5 elements.
 
 (Wondering why the [HTML5 Shiv](https://code.google.com/p/html5shiv/) project, which uses JavaScript to fix the issues IE and others have with rendering HTML5, hasn’t been included in the boilerplate? The HTML5 Shiv is actually incorporated into Modernizr.)
+
+H5BP 2.0 uses a custom build of Modernizr which also includes Yepnope script loading framework and Respond, a media query polyfill. 
+
+#### Respond
+
+[Respond](https://github.com/scottjehl/Respond) is a media query polyfill that allows IE6, 7, 8 and other browsers that do not support media queries to render @media rules you specify in your CSS using JavaScript. 
+
+If you provided a basic style first and provided detailed styling rules based on the device widths to target mobile and desktop browsers, it would mean desktop browsers that do not support media queries would not get those styles (basically IE6, 7, and 8). But with Respond, all of these browsers can render the styles you specify in media queries which means you can continue to do _Mobile First_ designs that work in all desktop browsers. 
+
+
+#### Yepnope
+
+[yepnope](http://yepnopejs.com/) is an asynchronous conditional resource loader that's super-fast, and allows you to load only the scripts that your users need. 
+
+In H5BP 2.0, Yepnope is also used to load Google Analytics snippet asynchronously.
+
+If you do not wish to use this custom build of modernizr, make sure you also change the Google analytics snippet to not be loaded via the Yepnope resource loader (See section on Google Analytics below). 
+
 
 ### `no-js`
 
@@ -129,7 +136,12 @@ The following line provides the page with a fallback should the CDN version of t
 
 Finally, we get the latest version of the Google Analytics tracking code. This latest version includes a few new handy tricks from an analytics perspective, and also loads faster than the previous version. Google recommends that this script be placed at the top of the page. Factors to consider: if you place this script at the top of the page, you’ll be able to count users who don’t fully load the page, and you’ll incur the max number of simultaneous connections of the browser.
 
-HTML5 Boilerplate is using an optimized version of the new Google Analytics async snippet so `ga.js` isn’t blocking. For more information, go to <http://mathiasbynens.be/notes/async-analytics-snippet> and <http://code.google.com/apis/analytics/docs/tracking/asyncTracking.html>.
+H5BP 2.0 uses Yepnope to load the analytics script asynchronously. As mentioned earlier, if you intend to use
+without Modernizr's custom build, look up <http://mathiasbynens.be/notes/async-analytics-snippet> and <http://code.google.com/apis/analytics/docs/tracking/asyncTracking.html>. 
+
+### Google Chrome Frame
+
+We finally have a Chrome Frame that [you do not need administrative rights to install](http://blog.chromium.org/2011/06/introducing-non-admin-chrome-frame.html). Because of this, we have included the prompt to install Chrome Frame by default for IE6 users. If you intend to support IE6, you should remove [this snippet](https://github.com/paulirish/html5-boilerplate/blob/93f0e38c510fdba16cbb68abe4dcfefa1f7034eb/index.html#L72-77). 
 
 ### Thanks!
 
