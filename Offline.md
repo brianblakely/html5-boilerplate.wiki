@@ -1,6 +1,6 @@
 # Offline
 
-There are a couple of interesting techniques that can be used to create web sites and applications that continue to work even if your internet connection goes offline. Making use of these techniques may also result in performance improvements.
+There are a couple of interesting techniques that can be used to create web sites and applications that continue to work even if your internet connection goes offline. Making use of these techniques may also result in performance improvements. H5BP is in a great position to help you out with these..
 
 The [HTML5 Rocks Offline Tutorial](http://www.html5rocks.com/en/tutorials/offline/whats-offline/) lists the following technologies:
 
@@ -29,4 +29,4 @@ To enable appcache on a web page, all you need to do is reference a manifest fil
 </html>
 ```
 
-This is included by default in the HTML5 Boilerplate.
+However, H5BP's [[Build Script]] can automate this for you. To enable the appcache, just uncomment the `file.manifest` line in the `project.properties` file. It'll create a manifest.appcache file and wire it all up.
