@@ -24,7 +24,7 @@ The Application Cache (or AppCache) allows a developer to specify which files th
 To enable appcache on a web page, all you need to do is reference a manifest file, like so:
 
 ```html
-<html manifest="example.appcache">
+<html manifest="manifest.appcache">
   …
 </html>
 ```
