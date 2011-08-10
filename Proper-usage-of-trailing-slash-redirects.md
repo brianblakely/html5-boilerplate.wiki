@@ -22,6 +22,7 @@ If you use trailing slash redirects on an existing site, always keep a backup of
 
 ### 2. merge not replace your existing rules
 for example, if you use CodeIgniter, you may have existing URL rewrite rules like: 
+
 ```
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
@@ -29,6 +30,7 @@ RewriteRule ^(.*)$ index.php/$1
 ```
 
 merge the above with H5BP rules below:
+
 ```
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_URI} !(\.[a-zA-Z0-9]{1,5}|/|#(.*))$
