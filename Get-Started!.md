@@ -21,11 +21,11 @@ After you have downloaded the boilerplate zip file by clicking the funky Downloa
 * Use script.js to put any script you use to invoke plugins or third-party tools. This way, it will be cached and does not need to be added to the page load. 
 
 ### Server Side Configurations
-You could host your files on Apache, IIS, ngnix, or lighttpd servers. You can also host on other obscure servers, but Boilerplate has server side goodies only for these. The following shows which needs to be used for what server:
+You could host your files on Apache, IIS, nginx, or lighttpd servers. You can also host on other obscure servers, but Boilerplate has server side goodies only for these. The following shows which needs to be used for what server:
  
 * .htaccess - Apache 
 * web.config - IIS
-* ngnix.conf & mime.types - ngnix 
+* nginx.conf & mime.types - nginx  
 * lighttpd.conf - lighttpd
 
 If you actually know what goes within each of these files, consider going through the file you need and verifying it does all you require it to. 
