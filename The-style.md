@@ -78,7 +78,7 @@ Declaring the default link and visited link colours ensures that they are applie
 
 ### pre, code, kbd, samp {}
 
-* `font-family: monospace, monospace` : Allows proper font-size control. [[Source|http://en.wikipedia.org/wiki/User:Davidgothberg/Test59]]
+* `font-family: monospace, serif` : Allows proper font-size control. [[Source|http://en.wikipedia.org/wiki/User:Davidgothberg/Test59]]
 
 * `_font-family: 'courier new', monospace` : Improves poor text-rendering of monospace in IE6.
 
