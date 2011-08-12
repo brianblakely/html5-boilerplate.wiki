@@ -130,7 +130,7 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 
 ### legend
 
-* `border: 0` : Corrects `color` not being inherited in IE6/7/8/9.
+* `border: 0` : Corrects `color` not being inherited in IE6/7/8/9. Without this, `legend` text will always be blue in IE.
 
 * `*margin-left: -7px` : Corrects alignment displayed oddly in IE6/7.
 
