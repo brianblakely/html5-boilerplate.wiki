@@ -61,9 +61,6 @@ Some of your users might have installed the Skype browser extension, which detec
 ## Help! IE does not seem to apply styles to :focus?!
 It is a [known issue](http://www.quirksmode.org/css/contents.html#t19) for IE8 and below. Try using either `:active` or [pseudo-focus script](http://james.padolsey.com/javascript/fixing-focus-in-internet-explorer/) to fix it.
 
-## Have you considered head.js?
-We have been looking into it. You can keep your eyes peeled on [this issue](https://github.com/paulirish/html5-boilerplate/issues#issue/229) for updates.
-
 ## What is profiling, and how do I use it, why do I want it?
 [Firebug](http://michaelsync.net/2007/09/10/firebug-tutorial-logging-profiling-and-commandline-part-ii) and [Chrome Dev tools](http://code.google.com/chrome/devtools/docs/profiles.html) offer profiling, but there is no easy way to profile IE6 and IE7. The YUI profiling script that is integrated can identify parts of your code that take an extra long time to run. If you're focused on providing the most responsive experience possible (you should be!) then profiling should be part of your development workflow. 
 
