@@ -1,7 +1,16 @@
 ## wtf is this thing?
 * boilerplate ships with a default configuration for the apache **web server**. It's documented in [[.htaccess]]. Configuration files for  [[web.config]], [[nginx.conf]], node.js, and lighthttpd are available in our [server-configs](https://github.com/paulirish/html5-boilerplate-server-configs/) repo.
-* **Modernizr** detects HTML5 and CSS3 features and adds classes to the html tag to let you style accordingly. [[http://modernizr.com/docs/]]
-* the `?v=2` thing in the asset URLs freak you out? read [[Version Control with Cachebusting]] (this technique was removed as of v1.1pre)
+* A custom build of **Modernizr** which includes: 
+ * Modernizr itself which detects HTML5 and CSS3 features and adds classes to the html tag to let you style accordingly. [[http://modernizr.com/docs/]]
+ * Respond.js which is a polyfill that allows you to use media queries with browsers that do not support media queries such as IE6, 7, & 8 [[https://github.com/scottjehl/Respond]].
+ * Yepnope an asynchronous resource loader that you can use to load scripts, styles, and resources asynchronously and conditionally [[http://yepnopejs.com]]. 
+
+Note that by default we have a '//' in front of the jQuery library that is linked to Google's CDN:
+`<script src="//ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js"></script>` 
+
+More information about this at http://paulirish.com/2010/the-protocol-relative-url/
+
+This also means that if you access your file from your folders, the page will take forever to load or 404 on the jQuery as it will attempt to fetch `jquery.min.js` from `file://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js`. We recommend you use a handy local server to test your pages - either dropbox or if you have python installed run `python -m SimpleHTTPServer`. 
 
 ## Help! My code with Boilerplate is not working!
 * Breathe in and out
@@ -78,8 +87,6 @@ However, the .htaccess and Build Script you probably didn't edit and therefore c
 
 Why sure it is. The markup is a bit more friendly to validation in HTML4, but with enough tweaks you can make it validate fine in either. An important thing to point out is that the browser doesn't really care which doctype you have (just as long as you have one). It won't render a page differently just because you switch it from the html5 doctype to XHTML. So it's only for declaring your relationship with the validator.
 
-## Does it support hsla or rgba?
-
 ## Is there a Less.js version of the css?
 
 Less.js is a superset of css, meaning there is no need for a special version. Here is what you do:
@@ -89,11 +96,12 @@ Less.js is a superset of css, meaning there is no need for a special version. He
 * link the less.js *after* the style-files.
 
 ## Is anything in the .htaccess conflicting with a wordpress theme, or can I just update my .htaccess with boiler plate goodness?
+Theoretically none, but we have not investigated this. There are [Wordpress themes already available that work with H5BP](https://github.com/paulirish/html5-boilerplate/wiki/) extensively, you can use them as a reference when you create yours. 
 
 ## Is there a way to integrate this with Zend Framework and still use the build script?
 
 ## Why is the doctype used as "doctype" and not "DOCTYPE"?
-
-## Why doesn’t it use HTML5 Elements instead of DIV in its index.html?
+Because you can also use DoCTypE or DocTYPE or DOCtype or DOctYPe 
 
 ## Can I integrate [[jQuery Mobile|http://jquerymobile.com/]] with HTML5 Boilerplate?
+Yes of course. We see no reason for conflict. 
