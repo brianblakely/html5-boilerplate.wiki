@@ -99,9 +99,10 @@ Less.js is a superset of css, meaning there is no need for a special version. He
 Theoretically none, but we have not investigated this. There are [Wordpress themes already available that work with H5BP](https://github.com/paulirish/html5-boilerplate/wiki/) extensively, you can use them as a reference when you create yours. 
 
 ## Is there a way to integrate this with Zend Framework and still use the build script?
+Not sure. We do recommend you try and report back any issues! We can take it from there on. 
 
 ## Why is the doctype used as "doctype" and not "DOCTYPE"?
-Because you can also use DoCTypE or DocTYPE or DOCtype or DOctYPe 
+Because you can also use [DoCTypE or DocTYPE or DOCtype or DOctYPe](http://diveintohtml5.org/semantics.html) We also like code that does not yell at you. 
 
 ## Can I integrate [[jQuery Mobile|http://jquerymobile.com/]] with HTML5 Boilerplate?
 Yes of course. We see no reason for conflict. 
