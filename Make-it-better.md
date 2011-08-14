@@ -39,7 +39,7 @@
 * Screen readers currently have less-than-stellar support for HTML5 but the JS script [accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js) can help increase accessibility by adding ARIA roles to HTML5 elements
 
 ### Using a mobile-first approach
-Consider settings your base styles and mobile-friendly less-image-heavy styles first, and [use media queries to set the more intensive desktop friendly styles](https://github.com/paulirish/html5-boilerplate/issues#issue/166). For IE8- consider using [respond.js](https://github.com/scottjehl/Respond) to make sure media-queries are detected. 
+Consider settings your base styles and mobile-friendly less-image-heavy styles first, and [use media queries to set the more intensive desktop friendly styles](https://github.com/paulirish/html5-boilerplate/issues#issue/166). Our 2.0 release includes [respond.js](https://github.com/scottjehl/Respond) within the modernizr js and enables all media-queries to work in IE6,7,8.
 
 ### DNS-Prefetching 
 Read more on [DNS-Prefetching](https://github.com/paulirish/html5-boilerplate/wiki/DNS-Prefetching)
