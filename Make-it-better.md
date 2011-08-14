@@ -36,6 +36,7 @@
 * Consider less visually intese colors for text selection when the [window is inactive](http://css-tricks.com/window-inactive-styling/).
 * Using trailing-slash-redirects in your htaccess <a href="https://github.com/paulirish/html5-boilerplate/wiki/Proper-usage-of-trailing-slash-redirects">Proper usage of trailing slash redirects</a>
 * If you're building a web app you may want [[native style momentum scrolling in iOS5|http://johanbrook.com/browsers/native-momentum-scrolling-ios-5/]] using `-webkit-overflow-scrolling: touch`
+* Screen readers currently have less-than-stellar support for HTML5 but the JS script [accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js) can help increase accessibility by adding ARIA roles to HTML5 elements
 
 ### Using a mobile-first approach
 Consider settings your base styles and mobile-friendly less-image-heavy styles first, and [use media queries to set the more intensive desktop friendly styles](https://github.com/paulirish/html5-boilerplate/issues#issue/166). For IE8- consider using [respond.js](https://github.com/scottjehl/Respond) to make sure media-queries are detected. 
