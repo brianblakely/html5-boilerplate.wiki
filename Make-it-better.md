@@ -37,6 +37,7 @@
 * Using trailing-slash-redirects in your htaccess <a href="https://github.com/paulirish/html5-boilerplate/wiki/Proper-usage-of-trailing-slash-redirects">Proper usage of trailing slash redirects</a>
 * If you're building a web app you may want [[native style momentum scrolling in iOS5|http://johanbrook.com/browsers/native-momentum-scrolling-ios-5/]] using `-webkit-overflow-scrolling: touch`
 * Screen readers currently have less-than-stellar support for HTML5 but the JS script [accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js) can help increase accessibility by adding ARIA roles to HTML5 elements
+* Using `text-decoration: underline;` for anchors cause some issues specially for languages that have dots under some letters. Use `border-bottom: 1px solid currentcolor;` in such cases. Note: consider that `text-shadow` does not effect borders.
 
 ### Using a mobile-first approach
 Consider setting your base styles and mobile-friendly less-image-heavy styles first, and [use media queries to set the more intensive desktop friendly styles](https://github.com/paulirish/html5-boilerplate/issues#issue/166). Our 2.0 release includes [respond.js](https://github.com/scottjehl/Respond) within the modernizr js and enables all media-queries to work in IE6,7,8.
