@@ -10,7 +10,7 @@ Please try to be as detailed as possible in your report too. What is your enviro
 
 ## Contributing code
 
-GitHub pull request. (link to GitHub tutorial on submitting pull requests)
+[Submit a pull request](http://help.github.com/send-pull-requests/)
 
 Please thoroughly test any code before submitting a pull request, and it would be great if you could also try and follow the existing conventions used in the boilerplate (2 space indentation, consistent use of single and double quotes, etc).
 
