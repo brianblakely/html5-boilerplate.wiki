@@ -1,10 +1,10 @@
-Granularly adjust the way your application interacts with search engines, browsers, and other applications with easy-to-include elements within the &lt;head&gt; of your HTML documents.
+Granularly adjust the way your application interacts with search engines, browsers, and other applications with easy-to-include elements within the <code>&lt;head&gt;</code> of your HTML documents.
 
 **Contributor:** [[Brian Blakely|https://github.com/brianblakely]] (Gmail: anewpage.media)
 
 ### &lt;head&gt;
   
-##### [[DNS prefetching|http://html5boilerplate.com/docs/#DNS-Prefetching]]    
+##### [[DNS prefetching|http://html5boilerplate.com/docs/DNS-Prefetching]]    
 **&#9733; Enable manual DNS prefetching.**
 
 Make a DNS handshake with a foreign domain, so the connection goes faster when the user eventually needs to access it.  This works well for loading in assets (like images) from another domain, or a JavaScript library from a CDN.
@@ -20,6 +20,9 @@ You can use as many of these as you need, but it's best if they are all immediat
 <meta http-equiv="x-dns-prefetch-control" content="off" />
 ```
 **_WARNING:_** THIS MAY MAKE YOUR SITE SLOWER IF YOU RELY ON RESOURCES FROM FOREIGN DOMAINS.
+
+##### Read a lot more on our comprehensive page about [[DNS prefetching|http://html5boilerplate.com/docs/DNS-Prefetching]]  
+
 
 ##### Search
 **&#9733; Direct Search Spiders to Your Sitemap**
