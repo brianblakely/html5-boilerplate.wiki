@@ -1,5 +1,7 @@
 <h3>iOS (iPhone and iPad) useful guidelines</h3>
 
+Taken from [45 most useful guidelines for mobile web design & development](http://www.mobilexweb.com/blog/guidelines-mobile-web-design).
+
 <ul>
 <li><a href="http://developer.apple.com/library/safari/#documentation/AppleApplications/Reference/SafariWebContent/Introduction/Introduction.html#//apple_ref/doc/uid/TP40002051" target="_blank">Safari Web Content Guide</a> (<a href="http://developer.apple.com/library/safari/documentation/AppleApplications/Reference/SafariWebContent/SafariWebContent.pdf" target="_blank">PDF version</a>)</li>
 <li><a href="http://developer.apple.com/library/safari/#technotes/tn2010/tn2262/index.html" target="_blank">Preparing your Web Content for iPad</a></li>
