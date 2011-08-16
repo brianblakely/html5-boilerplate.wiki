@@ -98,8 +98,8 @@ Theoretically none, but we have not investigated this. There are [Wordpress them
 ## Is there a way to integrate this with Zend Framework and still use the build script?
 Not sure. We do recommend you try and report back any issues! We can take it from there on. 
 
-## Why is the doctype used as "doctype" and not "DOCTYPE"?
-Because you can also use [DoCTypE or DocTYPE or DOCtype or DOctYPe](http://diveintohtml5.org/semantics.html) We also like code that does not yell at you. 
+## Why is the DOCTYPE lowercase rather than uppercase?
+Because you can also use [DoCTypE or DocTYPE or DOCtype or DOctYPe](http://diveintohtml5.org/semantics.html). We also like code that does not yell at you. 
 
 ## Can I integrate [[jQuery Mobile|http://jquerymobile.com/]] with HTML5 Boilerplate?
 Yes of course. We see no reason for conflict. 
