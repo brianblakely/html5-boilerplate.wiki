@@ -10,13 +10,19 @@ Please try to be as detailed as possible in your report too. What is your enviro
 
 ## Contributing code
 
-GitHub pull request. (link to GitHub tutorial on submitting pull requests)
+[Submit a pull request](http://help.github.com/send-pull-requests/)
 
 Please thoroughly test any code before submitting a pull request, and it would be great if you could also try and follow the existing conventions used in the boilerplate (2 space indentation, consistent use of single and double quotes, etc).
 
 ## Documentation
 
 Our docs are used by nearly all of our users, getting to know the rationale behind certain decisions and also learning how to use the parts of the boilerplate effectively. We'd love help adding detail to the docs; we're looking for writers and also caretakers to watch incoming contributions to them.
+
+### These pages could do with some love
+* [[Home]] - better organization and links to orphan pages
+* [[Build Script]] - better organization, culling old information, and making sure all project customizable properties are documented, and all the different build options are documented.
+* [[Offline]] - needs more detail on creating a manifest
+
 
 ## Build Tool
 We are planning to have a Rake version of the Build Script, for the latest info, visit issue: https://github.com/paulirish/html5-boilerplate/issues/516
