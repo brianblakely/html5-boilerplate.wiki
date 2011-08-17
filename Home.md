@@ -23,7 +23,7 @@ Boilerplate comes with an apache config. Others can be found in the [[server-con
 
 <img src="http://html5boilerplate.com/img/server-logos.png">
 
-* [[.htaccess]] -  for Apache
+* .[[htaccess]] -  for Apache
 * [[web.config]] -  for IIS
 * [[nginx.conf]] -  for nginx
 * [[Cachebusting|Version Control with Cachebusting]] - why and how to use `?v=1`
