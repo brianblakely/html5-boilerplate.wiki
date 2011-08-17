@@ -30,7 +30,7 @@ Boilerplate comes with an apache config. Others can be found in the [[server-con
 * [[Security]] - always try to nail down your installation 
 
 ### Experiments
-* [[experimental]] - experimental boilerplate stuff you can try out
+* [[Experimental]] - experimental boilerplate stuff you can try out
 
 ### This looks great, but I don't think I can use all of it
 * If you think so, look into [[Tips For Customizing Boilerplate]]
