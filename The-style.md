@@ -242,7 +242,11 @@ Add the `.visuallyhidden` class to hide text from browsers but make it available
 
 ### .invisible
 
-Add the `.invisible` class to any element you want to hide without affecting layout
+Add the `.invisible` class to any element you want to hide without affecting layout. When you use `display: none` the element would effectively be removed from the layout (width = 0, height = 0), in some cases, you want the element to simply remain invisible while occupying the width and height that it has. 
+
+Examples would be, having a form element that is hidden until another choice is selected (or having select dropdowns disappear in IE if over flash), Containers for tabbed navigation to occupy space, even when invisible, making advertisements invisible while a video is played in a modal window and the screen behind is darkened. 
+
+If you need the layout to not shift when you show/hide an element, this would be a class you would add/remove.   
 
 ### clearfix
 
