@@ -23,7 +23,6 @@
 * [[Pacific Northwest College of Art calendar |http://cal.pnca.edu]]
 * [[10, The TV Series|http://www.10-la-serie.ch/]]
 * [[mother effing text-shadow.com |http://mothereffingtextshadow.com/]]
-* [[T.H.Seeds Colorado |http://www.thseedscolorado.com/]]
 * [[Who Dribbled? |http://www.whodribbled.com/]]
 * [[W3Fools|http://w3fools.com]]
 * [[http://yourfuckingpollingplace.com]] for voting.
