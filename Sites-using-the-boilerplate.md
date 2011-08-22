@@ -42,7 +42,6 @@
 * [[Meraki |http://meraki.com/]] Cloud-managed Networking.
 * [[masondesu |http://masondesu.com/]] BETA as hell, but you'll have a good time anyway. 
 * [[Twist our Words | http://twist.channel4.com/]] Innovative site by Channel4 splice together clips of Celebs to create sentences
-* [[Sopibo | http://sopibo.lu/]] Farm with an on-site holiday home people can book (site is in French, Dutch and German).
 * [[Radio Sarajevo | http://radiosarajevo.ba/]] — News portal for a Sarajevo radio station.
 * [[BAE Systems - Astute Class Submarines | http://www.astuteclass.com/]] — A BAE Systems information microsite for the Astute Class Nuclear Submarine
 * [[Stafford & Rural Homes | http://www.sarh.co.uk/]] — Website for a UK based Housing Association
@@ -67,6 +66,5 @@
 * [[Isobar Code Standards|http://na.isobar.com/standards/]] - Front-end Code Standards & Best Practices
 * [[ala [illustration screendesign code]|http://ala.ch/]]
 * [[The Showcase School of Photography|http://www.theshowcaseschool.com/]] - Adult Education Photography Classes in Atlanta, GA
-* [[Oblomov Na Presne Restauarnt|http://oblomovnapresne.ru/]]
 
 *This page may be edited from time to time by the project leads.*
