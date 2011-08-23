@@ -10,7 +10,7 @@ Note that by default we have a '//' in front of the jQuery library that is linke
 
 More information about this at http://paulirish.com/2010/the-protocol-relative-url/
 
-This also means that if you access your file from your folders, the page will take forever to load or 404 on the jQuery as it will attempt to fetch `jquery.min.js` from `file://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js`. We recommend you use a handy local server to test your pages - either dropbox or if you have python installed, run `python -m SimpleHTTPServer` from your local directory or you could install and run [adsf](https://rubygems.org/gems/asdf) for ruby. 
+This also means that if you access your file from your folders, the page will take forever to load or 404 on the jQuery as it will attempt to fetch `jquery.min.js` from `file://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js`. We recommend you use a handy local server to test your pages - either dropbox or if you have python installed, run `python -m SimpleHTTPServer` from your local directory or you could install and run [asdf](https://rubygems.org/gems/asdf) for ruby. 
 
 ## Help! My code with Boilerplate is not working!
 * Breathe in and out
