@@ -1,3 +1,9 @@
+## What is the Build Script?
+In short, a tool that optimizes your for code for Web.
+
+## Why use it?
+Faster page load times and happy end users :)
+
 ## What it does
 
 * Combines and minifies javascript (via yui compressor)
