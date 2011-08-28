@@ -1,5 +1,6 @@
 ### sites using boilerplate in the wild
 
+* [[intellisult.com|http://www.intellisult.com]] The best and most intelligent insult generator on the web!
 * [[about.com|http://www.about.com]]
 * [[astonmartin|http://astonmartin.com/]]
 * [[Satellite Voices|http://www.satellitevoices.com]]
