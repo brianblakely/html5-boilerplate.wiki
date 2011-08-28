@@ -22,6 +22,23 @@ Faster page load times and happy end users :)
 
 <img src="http://html5boilerplate.com/img/chart.png">
 
+## Quick Start Guide
+
+Let's Get Started…
+
+### Mac Users
+
+* 1) Open the terminal application and navigate to the build directory within your project. For those of you new to terminal, use the change directory command followed by the directory path. for example...
+
+    cd sites/your-site/build/
+
+> Note: To ensure you've navigated to the correct directory, you may want to now type "ls" in terminal which will list the files within the current directory.  If the file list returned is what you were expecting, move to step 2. Otherwise, check the directory location in Finder and start over.
+
+* 2) Next, simply type: ant build within terminal.  The H5BP build script will begin to run and compress your files.  At the very end you should see "BUILD SUCCESSFUL" followed by the total time it took to build.
+
+* 3) Now open Finder and navigate to the newly created "publish" directory within your project.  Inside, you will find your minified CSS, JS and along with duplicates of the files from your original directory. This new set of files within "publish" is your production code.  The site should look and function the same in browser as it did before, but only now faster!
+
+> Note: If your new pages do not render in browser the same as they did before your ran the build script, click here.
 
 ## How to Use
 
