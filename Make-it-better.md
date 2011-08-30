@@ -1,5 +1,5 @@
 # Make your H5BP-project better #
-Here are some useful advices how you can make your project with HTML5 Boilerpate even better. We don't want to include them as they do not fit for everyone and are more like an addition.
+Here are some useful advices how you can make your project with HTML5 Boilerplate even better. We don't want to include them as they do not fit for everyone and are more like an addition.
 
 ## JS ##
 * Use a script loader like [yepnope.js](http://github.com/SlexAxton/yepnope.js) in combo with your [HTML5 polyfills](http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills) to bring the future to all browsers.
