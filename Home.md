@@ -84,7 +84,7 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
  * [[WordPress Essence Theme with working build script integration | https://github.com/kevva/essence]]
 * [[Django template with boilerplate |https://github.com/HowlingEverett/django-html5boilerplate]]
 * **HTML5Boilerplate for [x]**
- * [[HTML5Boilerplate Prototype for Shopify | http://html5boilerplateforshopify.com/]]
+ * [[HTML5Boilerplate for Shopify | http://html5boilerplateforshopify.com/]]
  * [[HTML5Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
  * [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
  * [[HTML5Boilerplate Extension for Contao|http://www.contao.org/extension-list/view/html5boilerplate.90053.en.html]]
