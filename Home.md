@@ -71,6 +71,7 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
 * [[Codeigniter-Boilerplate | http://ariok.github.com/codeigniter-boilerplate]] : Codeigniter-Boilerplate helps Codeigniter developers to start a new project in just a few minutes thanks to a simple template based on HTML5 Boilerplate.
 * [[CakePHP BakingPlate | http://github.com/proloser/bakingplate]] : Boost your CakePHP baking with a collection of community best-practices and built with HTML5BoilerPlate
 * [[HTML5 Boilerplate Plus+ | https://github.com/jaimie-van-santen/html5-boilerplate-plus]] : Bulletproof HTML5 polyfilling addition for non-modern browsers
+* [[rails-boilerplate | https://github.com/khelben/rails-boilerplate]]: Rails (>= 3.1) library that helps you at starting out with the html5 boilerplate very easy, it provides generators, assets for the javascripts and stylesheets.
 
 ### HTML5 Boilerplate themes
 * **WordPress Themes**
