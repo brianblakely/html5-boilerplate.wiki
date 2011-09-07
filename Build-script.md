@@ -24,23 +24,7 @@ Faster page load times and happy end users :)
 
 ## Quick Start Guide
 
-Let's Get Started…
-
-### Mac Users
-
-* 1) Open the terminal application and navigate to the build directory within your project. For those of you new to terminal, use the change directory command followed by the directory path. for example...
-
-    cd sites/your-site/build/
-
-> Note: To ensure you've navigated to the correct directory, you may want to now type "ls" in terminal which will list the files within the current directory.  If the file list returned is what you were expecting, move to step 2. Otherwise, check the directory location in Finder and start over.
-
-* 2) Next, simply type: ant build within terminal.  The H5BP build script will begin to run and compress your files.  At the very end you should see "BUILD SUCCESSFUL" followed by the total time it took to build.
-
-* 3) Now open Finder and navigate to the newly created "publish" directory within your project.  Inside, you will find your minified CSS, JS and along with duplicates of the files from your original directory. This new set of files within "publish" is your production code.  The site should look and function the same in browser as it did before, but only now faster!
-
-> Note: If your new pages do not render in browser the same as they did before your ran the build script, click here.
-
-## How to Use
+### Requirements
 
 ### If you're on Mac or Linux...
 
@@ -50,18 +34,28 @@ You've got all your dependencies pre-installed, likely. You _may_ need a `yum in
 
 * Get the [[Java JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (JRE isn't enough)
 * Get [[WinAnt|http://code.google.com/p/winant/]] and point the installer to `Program Files/Java/jre6/bin/`
-* Then open up a command line interface by doing Start Menu > Run > `cmd.exe`.  
-  * And of course, navigate to your project folder.
-* However, We created a friendly `runbuildscript.bat` file for you windows users if you'd like to avoid the command line. 
 
-Navigate into the build folder:
+### Using the Build Script
 
-    cd build
+* 1) Mac users, open the application "Terminal".  Windows users, open command line interface by doing Start Menu > Run > `cmd.exe`.  However, Windows users, we created a friendly `runbuildscript.bat` file for you if you'd like to avoid the command line and navigate to the build directory within your project. 
 
-Build your site:
+For those of you new to terminal or command line, use the change directory command followed by the directory path. for example...
+
+    cd sites/your-site/build/
+
+> Note: To ensure you've navigated to the correct directory, you may want to now check the files within the current directory. Mac users can type "ls" in terminal. Windows users should type "dir" in command line. If the file list returned is what you were expecting, move to step 2. Otherwise, check the directory location in Finder or Windows Explorer and start over.
+
+* 2) Next, simply type:
 
     ant build
 
+The H5BP build script will begin to run and compress your files.  At the very end you should see "BUILD SUCCESSFUL" followed by the total time it took to build.
+
+* 3) Now, look in your H5BP project folder and see that there is a newly created "publish" directory within your project.  Inside, you will find your minified CSS, JS and along with duplicates of the files from your original directory. This new set of files within "publish" is your production code.  The site should look and function the same in browser as it did before, but only now faster!
+
+> Note: If your new pages do not render in browser the same as they did before your ran the build script, click here.
+
+### Going Further
 
 There are a few different build options:
 
