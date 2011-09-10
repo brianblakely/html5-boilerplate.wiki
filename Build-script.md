@@ -53,7 +53,7 @@ The H5BP build script will begin to run and compress your files.  At the very en
 
 * 3) Now, look in your H5BP project folder and see that there is a newly created "publish" directory within your project.  Inside, you will find your minified CSS, JS and along with duplicates of the files from your original directory. This new set of files within "publish" is your production code.  The site should look and function the same in browser as it did before, but only now faster!
 
-> Note: If your new pages do not render in browser the same as they did before your ran the build script, click here.
+> Note: If your new pages do not render in browser the same as they did before your ran the build script, visit the Troubleshooting section below.
 
 ### Going Further
 
