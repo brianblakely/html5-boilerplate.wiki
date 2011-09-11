@@ -47,6 +47,7 @@ Here are some useful advices how you can make your project with HTML5 Boilerplat
 
 * To remove gloss from iPhone home screen rel value should be "apple-touch-icon-precomposed"
 * [How to make Android recognize Apple Touch Icons](http://www.ravelrumba.com/blog/android-apple-touch-icon/)
+* Use the [favicon PSD template](http://drublic.de/blog/html5-boilerplate-favicons-psd-template/) to generate all of the touch icons
 * Read more on [DNS-Prefetching](https://github.com/paulirish/html5-boilerplate/wiki/DNS-Prefetching)
 * Use `table-layout: fixed` to make [large tables render faster](http://eriwen.com/css/use-the-table-layout-css-property-to-speed-up-table-rendering/)
 
