@@ -73,8 +73,7 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
 * [[HTML5 Boilerplate Plus+ | https://github.com/jaimie-van-santen/html5-boilerplate-plus]] : Bulletproof HTML5 polyfilling addition for non-modern browsers
 * [[rails-boilerplate | https://github.com/khelben/rails-boilerplate]]: Rails (>= 3.1) gem that helps you at starting out with the html5 boilerplate very easy, it provides a generator for the layout, and provides the javascripts and stylesheets as assets.
 
-### HTML5 Boilerplate themes
-* **WordPress Themes**
+### HTML5 Boilerplate themes for Wordpress
  * [[WordPress Roots Starting Theme based on Blueprint CSS (or 960.gs) and Starkers | http://www.rootstheme.com/]]
  * [[WordPress Theme built with Compass (scss) and the Susy Grid Framework | https://github.com/jayroh/html5_boilerplate_wordpress]]
  * [[WordPress Starkers Theme | http://wordpress.org/extend/themes/boilerplate]]
@@ -86,7 +85,8 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
  * [[WordPress Theme powered by h5bp | https://github.com/Gavrisimo/h5bp-wp]]
  * [[WordPress Essence Theme with working build script integration | https://github.com/kevva/essence]]
 * [[Django template with boilerplate |https://github.com/HowlingEverett/django-html5boilerplate]]
-* **HTML5Boilerplate for [x]**
+
+### HTML5 Boilerplate Frameworks
  * [[HTML5Boilerplate for Shopify | http://html5boilerplateforshopify.com/]]
  * [[HTML5Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
  * [[HTML5Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
