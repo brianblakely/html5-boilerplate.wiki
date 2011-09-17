@@ -82,7 +82,6 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
  * [[WordPress Bones Development Theme | http://themble.com/bones]]
  * [[WordPress Handcrafted WP Starter Theme | http://randyjensenonline.com/thoughts/handcrafted-wp-starter-theme]]
  * [[Wordpress Brunelleschi Theme with 1140 Grid integration | http://kitmacallister.com/2011/brunelleschi/]]
- * [[WordPress Theme powered by h5bp | https://github.com/Gavrisimo/h5bp-wp]]
  * [[WordPress Essence Theme with working build script integration | https://github.com/kevva/essence]]
 * [[Django template with boilerplate |https://github.com/HowlingEverett/django-html5boilerplate]]
 
