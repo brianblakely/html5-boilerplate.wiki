@@ -7,7 +7,7 @@
 * [[The markup]] - a markup techniques walkthrough
 * [[The style]] - a stylesheet techniques walkthrough
 * [[plugins.js and script.js]] - sample usage of the two JavaScript files
-* [[crossdomain.xml|http://github.com/paulirish/html5-boilerplate/wiki/crossdomain.xml]] - what it’s used for and why
+* [[crossdomain.xml]] - what it’s used for and why
 * [[FAQs]] - Some questions that come up often
 * [[&lt;head&gt; Tips|head-Tips]] - Helpful things to keep in your `<head>`
 * [[Make it better]] - Tips and techniques to make it better
