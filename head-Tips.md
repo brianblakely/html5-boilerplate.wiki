@@ -159,5 +159,12 @@ Your server may be notified when another site links to yours. The href attribute
 * High-level explanation: http://codex.wordpress.org/Introduction_to_Blogging#Pingbacks
 * Step-by-step example case: http://www.hixie.ch/specs/pingback/pingback-1.0#TOC5
 * PHP pingback service: http://blog.perplexedlabs.com/2009/07/15/xmlrpc-pingbacks-using-php/
+
+##### Humans.txt
+If you want, you can also add a reference to the [humans.txt](http://humanstxt.org/Standard.html):
+
+```
+<link rel="author" href="/humans.txt" />
+```
   
 ### &lt;/head&gt;
