@@ -166,6 +166,8 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 
 * `box-sizing: border-box` : Normalizes the box sizing, which is set to `content-box` in IE8/9 but `border-box` in all other browsers.
 
+* `padding: 0` : Remove excess space around checkboxes and radios in IE8/9
+
 ### input[type="search"] {}
 
 * `-webkit-appearance: textfield` : Addresses appearance set to `searchfield` in Safari 5 and Chrome, without removing the benefits of search inputs (e.g. showing past searches).
