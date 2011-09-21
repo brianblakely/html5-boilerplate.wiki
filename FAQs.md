@@ -103,3 +103,5 @@ Because you can also use [DoCTypE or DocTYPE or DOCtype or DOctYPe](http://divei
 
 ## Can I integrate [[jQuery Mobile|http://jquerymobile.com/]] with HTML5 Boilerplate?
 Yes of course. We see no reason for conflict. 
+
+## If I have Joomla, how do I integrate boilerplate with it? Do I install Joomla first, then find the locations of the scripts and css, so they can be moved into the proper (using it loosely) locations. What of the template folders?
