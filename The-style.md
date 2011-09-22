@@ -150,17 +150,13 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 
 * `line-height: normal` : Addresses FF3/4 setting line-height using !important in the UA stylesheet.
 
-* `*overflow: visible` : Corrects inner spacing displayed oddly in IE6/7 (but causes IE6/7 problems for `input` in `table`. Corrected by the following rule).
-
-### table button, table input {}
-
-* `*overflow: auto` : IE6/7 has issues with the `*overflow: visible` fix when the elements are inside a table. The `input` elements other than those with `type` of `reset`, `button`, and `submit` will not be completely contained by table cells. This is the only solution that doesn't introduce other significant layout problems or inconsistencies with other browsers. However, it involves reverting back to displaying excess inner padding for these elements in IE6/7 when they are within `table`.
-
 ### button, input[type="button"], input[type="reset"], input[type="submit"] {}
 
 * `cursor: pointer` : Improves usability by indicating that an action will be performed. Type `image` already has pointer cursor, so this also improves consistency between related `input` types.
 
 * `-webkit-appearance: button` : Corrects inability to style clickable 'input' types in iOS.
+
+* `*overflow: visible` : Corrects inner spacing displayed oddly in IE7. Doesn't effect IE6; there doesn't seem to be a way to apply it to IE6 (without using a class) and avoid triggering a serious bug in text `input`'s. This style, when applied to text inputs in IE6/7, causes them to expand as more content is written into them. This happens even if there is a fixed width applied. If you need to fix the excess inner-spacing bug on `button` and clickable inputs in IE6, then apply this style using a class that is used specifically to style those types of elements.
 
 ### input[type="checkbox"], input[type="radio"] {}
 
