@@ -1,5 +1,19 @@
 # Common Analytics Augments
 
+## More tracking settings
+
+The [optimized Google Analytics snippet](http://mathiasbynens.be/notes/async-analytics-snippet) included with H5BP includes something like this:
+
+```js
+var _gaq = [['_setAccount', 'UA-XXXXX-X'], ['_trackPageview']];
+```
+
+In case you need more settings, just extend the array literal instead of [`.push()`ing to the array](http://mathiasbynens.be/notes/async-analytics-snippet#dont-push-it) afterwards:
+
+```
+var _gaq = [['_setAccount', 'UA-XXXXX-X'], ['_trackPageview'], ['_setAllowAnchor', true]];
+```
+
 ## Track jQuery AJAX Requests in Google Analytics
 
 An article by @JangoSteve explains how to [track jQuery AJAX Requests in Google Analytics](http://www.alfajango.com/blog/track-jquery-ajax-requests-in-google-analytics/).
