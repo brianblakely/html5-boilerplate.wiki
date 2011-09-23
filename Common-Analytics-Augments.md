@@ -10,7 +10,7 @@ var _gaq = [['_setAccount', 'UA-XXXXX-X'], ['_trackPageview']];
 
 In case you need more settings, just extend the array literal instead of [`.push()`ing to the array](http://mathiasbynens.be/notes/async-analytics-snippet#dont-push-it) afterwards:
 
-```
+```js
 var _gaq = [['_setAccount', 'UA-XXXXX-X'], ['_trackPageview'], ['_setAllowAnchor', true]];
 ```
 
