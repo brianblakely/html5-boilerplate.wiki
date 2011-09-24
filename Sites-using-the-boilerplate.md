@@ -1,5 +1,5 @@
 ### sites using boilerplate in the wild
-* [[Entertainment Weekly|http://em.com/]]
+* [[Entertainment Weekly|http://ew.com/]]
 * [[Art of Flight Movie|http://artofflightmovie.com/]]
 * [[Georgia Web Development|http://gawebdev.com]]
 * [[intellisult.com|http://www.intellisult.com]] The best and most intelligent insult generator on the web!
