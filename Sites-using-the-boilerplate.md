@@ -73,5 +73,6 @@
 * [[The Showcase School of Photography|http://www.theshowcaseschool.com/]] - Adult Education Photography Classes in Atlanta, GA
 * [[playcobalt.com|http://playcobalt.com]]
 * [[Timeline Harvard Kennedy School: Celebrating 75 Years|http://special.hks.harvard.edu/75/history/timeline/]] -  the timeline iframe
+* [Ninite](https://ninite.com/)
 
 *This page may be edited from time to time by the project leads.*
