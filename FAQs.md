@@ -42,7 +42,7 @@ The use of conditional comments on the HTML tag seem to trigger IE9 Beta to only
 
 ## Why is the analytics code at the bottom? Google recommends we put it in the head
 * The advantage to placing it in the head is that you will track a users' pageview even if they leave the page before it has been fully loaded. Putting the code at the bottom keeps all the scripts together and reinforces that scripts at the bottom are the right move.
-* There could be some cases where very customized analytics is in place and you want that level of control and visibility. But that is not the 80% case. If you are an analytics power user than I'm sure you can adjust the script as necessary. 
+* There could be some cases where very customized analytics is in place and you want that level of control and visibility. But that is not the 80% case. If you are an analytics power user then I'm sure you can adjust the script as necessary. 
 
 ## How should script.js and plugins.js be used? What should go in these files?
 Script.js should hold your primary application script. It might make sense to store it in an [[object literal and execute it based on body classes| http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/]]. 
