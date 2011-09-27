@@ -75,5 +75,6 @@
 * [[Timeline Harvard Kennedy School: Celebrating 75 Years|http://special.hks.harvard.edu/75/history/timeline/]] -  the timeline iframe
 * [[Ninite|http://ninite.com]]
 * [[MOG|http://mog.com]]
+* [[RailsInstaller|http://railsinstaller.org/]]
 
 *This page may be edited from time to time by the project leads.*
