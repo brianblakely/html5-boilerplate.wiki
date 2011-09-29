@@ -84,7 +84,7 @@ jQuery.fn.styledSelect = function(settings) {
 ```
 ### Script.js
 
-Script.js is meant to hold your site or application code. Again, this isn’t always the best solution as larger teams and or larger, more feature rich projects can really benefit from breaking out application code into module or feature specific files. For smaller sites, simpler applications, and initial prototyping, however, dropping your work into scripts.js makes sense. A simplified example might look something like the following:
+Script.js is meant to hold your site or application code. Again, this isn’t always the best solution as larger teams and or larger, more feature rich projects can really benefit from breaking out application code into module or feature specific files. For smaller sites, simpler applications, and initial prototyping, however, dropping your work into script.js makes sense. A simplified example might look something like the following:
 
 ```javascript
 /* Name: Demo
