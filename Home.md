@@ -73,6 +73,8 @@ Add your site in there if you’re using boilerplate and it’s Awesome. (Don’
 * [[Zend Frameword + HTML 5 Boilerplate | http://chrisoconnell.github.com/HTML5Boilerplate-ZF-edition/]] : Bringing the awesome-ness of HTML5 Boilerplate and the Zend Framework together!
 * [[HTML5 Boilerplate Plus+ | https://github.com/jaimie-van-santen/html5-boilerplate-plus]] : Bulletproof HTML5 polyfilling addition for non-modern browsers
 * [[rails-boilerplate | https://github.com/khelben/rails-boilerplate]]: Rails (>= 3.1) gem that helps you at starting out with the html5 boilerplate very easy, it provides a generator for the layout, and provides the javascripts and stylesheets as assets.
+* [[LESS Boilerplate | https://github.com/m6tt/less-boilerplate]] A LESS version of the brilliant html5-boilerplate. Optimised for LESS CSS. Supports LESS compiling with build script
+
 
 ### HTML5 Boilerplate themes for Wordpress
  * [[WordPress Roots Starting Theme based on Blueprint CSS (or 960.gs) and Starkers | http://www.rootstheme.com/]]
