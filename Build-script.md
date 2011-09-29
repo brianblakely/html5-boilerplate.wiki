@@ -293,7 +293,7 @@ This allows you to serve a subfolder as if its the root of your site. So now to 
 
 ## Troubleshooting
 
-On occasion, your site may not render in browser exactly as it did using the original code.  In this case, you may have poorly constructed JavaScript or CSS in your original directory.  Oftentimes, plugins are to blame.
+Build Script users - On occasion, your site may not render in browser exactly as it did using the original code.  In this case, you may have poorly constructed JavaScript or CSS in your original directory.  Oftentimes, plugins are to blame.
 
 * Debug in your browser developer tool of choice.
 * Check your console tab within the dev tool.  This should tell you on which line you can find the error.
