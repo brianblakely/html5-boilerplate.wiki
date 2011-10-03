@@ -57,7 +57,7 @@
 * [[Ampersand|http://ampersandconf.com/]] - The web typography conference
 * [[Hacker News Radio|http://hackernewsradio.com/]] - Listen to Hacker News
 * [[Mark Boulton|http://www.markboulton.co.uk/]]
-* [[The Fontorie |http://fontorie.com/]] - Build Logos and Fonts quickly
+* [[The Logo Maker |http://fontorie.com/]] - Build Logos and Fonts quickly
 * [[Color Api|http://www.colorapi.com/]] - Get color swatches from Flickr searches.
 * [[5%|http://5porcento.org/]] - A brazilian blood donation's campaign
 * [[doe.vc|http://doe.vc/]] - An URL shortener for 5% blood donation's campaign
