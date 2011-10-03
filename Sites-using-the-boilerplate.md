@@ -1,4 +1,5 @@
 ### sites using boilerplate in the wild
+* [[Treehouse|http://teamtreehouse.com/]] Formerly Think Vitamin Membership.
 * [[Entertainment Weekly|http://ew.com/]]
 * [[Art of Flight Movie|http://artofflightmovie.com/]]
 * [[Georgia Web Development|http://gawebdev.com]]
