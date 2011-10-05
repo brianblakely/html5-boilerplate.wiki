@@ -79,5 +79,6 @@
 * [[Ninite|http://ninite.com]]
 * [[MOG|http://mog.com]]
 * [[RailsInstaller|http://railsinstaller.org/]]
+* [[HTML Email Boilerplate|http://htmlemailboilerplate.com/]]
 
 *This page may be edited from time to time by the project leads.*
