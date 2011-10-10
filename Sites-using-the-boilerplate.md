@@ -81,5 +81,6 @@
 * [[RailsInstaller|http://railsinstaller.org/]]
 * [[HTML Email Boilerplate|http://htmlemailboilerplate.com/]]
 * [[markdrop|http://markdrop.com/]]
+* [[Singapore Company Incorporation|http://www.servolve.com/]] - Servolve - Singapore Company Incorporation and Business Portal
 
 *This page may be edited from time to time by the project leads.*
