@@ -28,7 +28,7 @@ Here are some useful advices how you can make your project with HTML5 Boilerplat
 * If you're building a web app you may want [native style momentum scrolling in iOS5](http://johanbrook.com/browsers/native-momentum-scrolling-ios-5/) using `-webkit-overflow-scrolling: touch`.
 * Using `text-decoration: underline;` for anchors cause some issues specially for languages that have dots under some letters. Use `border-bottom: 1px solid currentcolor;` in such cases. Note: consider that `text-shadow` does not effect borders.
 * You can add `hyphen` to hyphenate your text, [read more here](http://drublic.de/blog/css3-auto-hyphenation-for-text-elements/)
-* Consider [not setting a :hover state for touch devices](https://gist.github.com/1275792)
+* Consider [not setting :hover states for touch devices](https://gist.github.com/1275792)
 
 
 ## HTML ##
