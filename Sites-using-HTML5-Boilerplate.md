@@ -61,6 +61,7 @@
 * [[Interactive Web Solutions |http://www.interactivewebsolutions.com/]] - Check out the "Server" http-header on this one!
 * [[Introduce Me|http://introd.uce.me]] - A web app for introducing people to each other
 * [[Isobar Code Standards|http://na.isobar.com/standards/]] - Front-end Code Standards & Best Practices
+* [[Is It Greenbin Week In Halifax?|http://isitgreenbinweekinhalifax.com]] - does exactly what it says
 
 ### J
 
