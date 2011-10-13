@@ -1,6 +1,5 @@
 ### sites using boilerplate in the wild
 * [[Pandora|http://pandora.com/]] Pandora Radio.
-* [[Treehouse|http://teamtreehouse.com/]] Formerly Think Vitamin Membership.
 * [[Entertainment Weekly|http://ew.com/]]
 * [[Art of Flight Movie|http://artofflightmovie.com/]]
 * [[Georgia Web Development|http://gawebdev.com]]
@@ -45,6 +44,7 @@
 * [[Twitter 2010: Year in Review|http://yearinreview.twitter.com/]]
 * [[BrowsingBetter |http://browsingbetter.com/]] Educate user to ditch IE
 * [[PicsCraft |http://picscraft.com/demo/]] Free Image Hosting Script
+* [[Treehouse|http://teamtreehouse.com/]] Formerly Think Vitamin Membership.
 * [[Rogie’s Lab|http://lab.komodomedia.com/]] Rogie’s Laboratory, a series of HTML5/CSS3/JavaScript explosions.
 * [[1.21 Jiggawatts|http://1.21jiggawatts.com/]] My trilogy kicks your trilogy’s ass!
 * [[Meraki |http://meraki.com/]] Cloud-managed Networking.
