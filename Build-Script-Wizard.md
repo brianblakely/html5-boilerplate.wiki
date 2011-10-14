@@ -16,19 +16,18 @@
 <p class="dwn"><span class="button"><a class="nav" href="#panel-3">Next Step</a></span></p>
 </section>
 <section id="panel-3">
-<h2>Which supported language is your project?</h2>
+<h2>Which added tool are you using?</h2>
 <ul>
-<li><a href="#html" class="nav">A) HTML</a></li>
-<li><a href="#php" class="nav">B) PHP</a></li>
-<li><a href="#python" class="nav">C) Python</a></li>
-<li><a href="#ruby" class="nav">D) Ruby</a></li>
-<li><a href="#net" class="nav">E) .NET</a></li>
+<li><a href="#default" class="nav">None. Just the build script.</a></li>
+<li><a href="#wordpress" class="nav">Wordpress (PHP)</a></li>
+<li><a href="#cake" class="nav">Cake (Coffeescript)</a></li>
+<li><a href="#rake" class="nav">Rake (Ruby)</a></li>
 </ul>
 <p class="dwn">
 <span class="button"><a class="nav" href="#panel-2">Go Back</a></span>
 </p>
 </section>
-<section id="html">
+<section id="default">
 <h3>Using the Build Script</h3>
 <ul>
 <li>1) Mac users, open the application "Terminal".  Windows users, open command line interface by doing Start Menu > Run > <code><span class="pln">cmd</span><span class="pun">.</span><span class="pln">exe</span></code>.  However, Windows users, we created a friendly <code><span class="pln">runbuildscript</span><span class="pun">.</span><span class="pln">bat</span></code> file for you if you'd like to avoid the command line and navigate to the build directory within your project. </li>
@@ -56,16 +55,6 @@
 <span class="button"><a class="nav" href="#panel-3">Go Back</a></span>
 </p>
 </section>
-<section id="php">
-<h3>Which supported PHP framework are you using?</h3>
-<ul>
-<li><a href="#wordpress" class="nav">A) Wordpress</a></li>
-<li><a href="#cake" class="nav">B) Cake</a></li>
-</ul>
-<p class="dwn">
-<span class="button"><a class="nav" href="#panel-3">Go Back</a></span>
-</p>
-</section>
 <section id="wordpress">
 <h3>Wordpress integration</h3>
 <p>Check out Jay George's wordpress screencast videos: <a href='http://www.jaygeorge.co.uk/1-html5-buildscript-wordpress-1/'>http://www.jaygeorge.co.uk/1-html5-buildscript-wordpress-1/</a></p>
@@ -74,41 +63,18 @@
 <pre><code><span class="tag">&lt;replaceregexp</span><span class="pln"> </span><span class="atn">match</span><span class="pun">=</span><span class="atv">"&amp;lt;!-- scripts concatenated [\d\w\s\W]*?!-- <br />end ((scripts)|(concatenated and minified scripts))--&amp;gt;"</span><span class="pln"> <br /></span><span class="atn">replace</span><span class="pun">=</span><span class="atv">"&amp;lt;script src='<br />&nbsp; &nbsp; &amp;lt;?php bloginfo('template_url'); ?&amp;gt;/<br />${dir.js}/scripts-${build.number}.min.js\'&amp;gt;&amp;lt;/script&amp;gt;"</span><span class="pln"> </span><span class="atn">flags</span><span class="pun">=</span><span class="atv">"m"</span><span class="tag">&gt;</span><span class="pln"><br /></span></code></pre>
 <p>That's all.</p>
 <p class="dwn">
-<span class="button"><a class="nav" href="#php">Go Back</a></span>
+<span class="button"><a class="nav" href="#panel-3">Go Back</a></span>
 </p>
 </section>
 <section id="cake">
 <h3>Cake</h3>
 <p>There's nothing here.</p>
 <p class="dwn">
-<span class="button"><a class="nav" href="#php">Go Back</a></span>
-</p>
-</section>
-<section id="python">
-<h3>Python</h3>
-<p>There's nothing here.</p>
-<p class="dwn">
-<span class="button"><a class="nav" href="#panel-3">Go Back</a></span>
-</p>
-</section>
-<section id="ruby">
-<h3>Which supported Ruby framework are you using?</h3>
-<ul>
-<li><a href="#rake" class="nav">A) Rake</a></li>
-</ul>
-<p class="dwn">
 <span class="button"><a class="nav" href="#panel-3">Go Back</a></span>
 </p>
 </section>
 <section id="rake">
 <h3>Rake</h3>
-<p>There's nothing here.</p>
-<p class="dwn">
-<span class="button"><a class="nav" href="#ruby">Go Back</a></span>
-</p>
-</section>
-<section id="net">
-<h3>.NET</h3>
 <p>There's nothing here.</p>
 <p class="dwn">
 <span class="button"><a class="nav" href="#panel-3">Go Back</a></span>
