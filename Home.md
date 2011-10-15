@@ -41,7 +41,7 @@ Boilerplate comes with an apache config. Others can be found in the [[server-con
 ### Translations
 * [[Most of the docs in Français |http://blog.mklog.fr/article/introduction-a-html5-boilerplate]]
 
-## [[Sites using the boilerplate]]
+## [[Sites using HTML5 Boilerplate]]
 Add your site in there if you’re using boilerplate and it’s Awesome. (Don’t if it’s not awesome.. :)
 
 
