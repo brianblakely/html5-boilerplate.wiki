@@ -214,6 +214,7 @@ Add the `.ir` class to any element you are applying image-replacement to. Be sur
 * `background-repeat: no-repeat` : Prevent tiling of the background image
 * `text-align: left` : Make sure the text is left aligned for the negative text-indent to work
 * `direction: ltr` : Avoid problems with the off-screen text in `rtl` settings
+* `*line-height: 0` : Hide text of submit inputs in IE6/7
 
 * `.ir br { display: none; }` : Hide line breaks within the element as these mess up the off-screen positioning of the text
 
