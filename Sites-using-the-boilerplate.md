@@ -84,6 +84,7 @@
 ### M
 
 * [[Machinae Supremacy|http://www.machinaesupremacy.com]] - SID Metal band from Sweden
+* [[Made By Many|http://madebymany.com/]]
 * [[Mark Boulton|http://www.markboulton.co.uk/]]
 * [[Markdrop|http://markdrop.com/]]
 * [[Masondesu|http://masondesu.com/]] - BETA as hell, but you'll have a good time anyway. 
