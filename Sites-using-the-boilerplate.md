@@ -128,6 +128,7 @@
 
 * [[Sally Hansen|http://www.sallyhansen.com/]] - Drupal based multi-lingual site for COTY
 * [[Satellite Voices|http://www.satellitevoices.com]]
+* [[Sidekick Studios|http://www.sidekickstudios.net/]]
 * [[Singapore Company Incorporation|http://www.servolve.com/]] - Servolve - Singapore Company Incorporation and Business Portal
 * [[Stafford & Rural Homes | http://www.sarh.co.uk/]] - Website for a UK-based Housing Association
 
