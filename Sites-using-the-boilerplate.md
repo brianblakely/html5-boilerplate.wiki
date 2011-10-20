@@ -130,6 +130,7 @@
 * [[Satellite Voices|http://www.satellitevoices.com]]
 * [[Sidekick Studios|http://www.sidekickstudios.net/]]
 * [[Singapore Company Incorporation|http://www.servolve.com/]] - Servolve - Singapore Company Incorporation and Business Portal
+* [[Solo|http://www.thrivesolo.com/]] - Project management for the modern freelancer
 * [[Stafford & Rural Homes | http://www.sarh.co.uk/]] - Website for a UK-based Housing Association
 
 ### T
