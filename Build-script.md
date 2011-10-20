@@ -29,6 +29,7 @@ Faster page load times and happy end users :)
 ### If you're on Mac or Linux...
 
 You've got all your dependencies pre-installed, likely. You _may_ need a `yum install ant-contrib` or what have you.
+On Mac , people using ports can run the following command `port install ant-contrib`
 
 ### If you're on Windows...
 
