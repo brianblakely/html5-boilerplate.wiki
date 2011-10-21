@@ -116,6 +116,7 @@
 * [[PennyAce.com|http://pennyace.com/]] - One Search. All Auctions.
 * [[PicsCraft |http://picscraft.com/demo/]] - Free Image Hosting Script
 * [[Playcobalt.com|http://playcobalt.com]]
+* [[Plink|http://labs.dinahmoe.com/plink/]] - Multiplayer music experience
 
 ### R
 
