@@ -35,7 +35,7 @@ This also means that if you access your file from your folders, the page will ta
 * As of Boilerplate 2.0 we already prompt IE6 users to install Chrome Frame for a better experience. 
 
 ## I get 404 errors and page not found errors, what is the cause?
-Most probably, this is caused by the redirect script in .htaccess, read more about it at the following wiki page: [[proper usage of trailing slash redirects]]
+Most probably, this is caused by the redirect script in .htaccess, read more about it at the following wiki page: [[Proper usage of trailing slash redirects]]
 
 ## I can't get EmulateIE8 mode to work in IE9 Beta
 The use of conditional comments on the HTML tag seem to trigger IE9 Beta to only render on IE9 Standards mode. If you want to use EmulateIE8 mode, use the conditional comments on the body tag. [[more in issue 125|https://github.com/paulirish/html5-boilerplate/issues/issue/125]]
