@@ -36,7 +36,7 @@ Boilerplate comes with an apache config. Others can be found in the [[server-con
 * If you think so, look into [[Tips For Customizing Boilerplate]]
 
 ### Mobile branch
-* [Reference Sheet for Mobile Platforms](https://github.com/shichuan/mobile-html5-boilerplate/wiki/Mobile-Matrices)
+* [Reference Sheet for Mobile Platforms](https://github.com/h5bp/mobile-boilerplate/wiki/Mobile-Matrices)
 
 ### Translations
 * [[Most of the docs in Français |http://blog.mklog.fr/article/introduction-a-html5-boilerplate]]
