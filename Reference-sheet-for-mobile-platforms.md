@@ -1,1 +1,1 @@
-## Moved here [[https://github.com/shichuan/mobile-html5-boilerplate/wiki/Mobile-Matrices]]
+## Moved here [[https://github.com/h5bp/mobile-boilerplate/wiki/Mobile-Matrices]]
