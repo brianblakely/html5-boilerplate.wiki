@@ -64,11 +64,11 @@ If you are serving your site on a non-standard port, you will need to set this h
 
 ### Mobile Viewport – Creating a mobile version
 
-The next key line that’s worth looking at is the Viewport meta tag:
+The next key line that’s worth looking at is the Viewport meta tag ([explanation](https://docs.google.com/present/view?id=dkx3qtm_22dxsrgcf4)):
 
     <meta name="viewport" content="width=device-width,initial-scale=1">
 
-As the comments above it (see the commented and online versions of the boilerplate) explain, there are a few different options that you can use with this meta tag. You can find out more in [the Apple developer docs](http://j.mp/mobileviewport).
+There are a few different options that you can use with this meta tag. You can find out more in [the Apple developer docs](http://j.mp/mobileviewport).
 
 ### Favicons and Touch Icons
 
