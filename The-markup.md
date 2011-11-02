@@ -141,7 +141,7 @@ without Modernizr's custom build, look up <http://mathiasbynens.be/notes/async-a
 
 ### Google Chrome Frame
 
-We finally have a Chrome Frame that [you do not need administrative rights to install](http://blog.chromium.org/2011/06/introducing-non-admin-chrome-frame.html). Because of this, we have included the prompt to install Chrome Frame by default for IE6 users. If you intend to support IE6, you should remove [this snippet](https://github.com/paulirish/html5-boilerplate/blob/93f0e38c510fdba16cbb68abe4dcfefa1f7034eb/index.html#L72-77). 
+We finally have a Chrome Frame that [you do not need administrative rights to install](http://blog.chromium.org/2011/06/introducing-non-admin-chrome-frame.html). Because of this, we have included the prompt to install Chrome Frame by default for IE6 users. If you intend to support IE6, you should remove [this snippet](https://github.com/h5bp/html5-boilerplate/blob/93f0e38c510fdba16cbb68abe4dcfefa1f7034eb/index.html#L72-77). 
 
 ### Thanks!
 
