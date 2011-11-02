@@ -1,5 +1,5 @@
 ## wtf is this thing?
-* boilerplate ships with a default configuration for the apache **web server**. It's documented in [[.htaccess]]. Configuration files for  [[web.config]], [[nginx.conf]], node.js, and lighthttpd are available in our [server-configs](https://github.com/paulirish/html5-boilerplate-server-configs/) repo.
+* boilerplate ships with a default configuration for the apache **web server**. It's documented in [[htaccess]]. Configuration files for  [[web.config]], [[nginx.conf]], node.js, and lighthttpd are available in our [server-configs](https://github.com/h5bp/server-configs/) repo.
 * A custom build of **Modernizr** which includes: 
  * Modernizr itself which detects HTML5 and CSS3 features and adds classes to the html tag to let you style accordingly. [[http://modernizr.com/docs/]]
  * Respond.js which is a polyfill that allows you to use media queries with browsers that do not support media queries such as IE6, 7, & 8 [[https://github.com/scottjehl/Respond]].
@@ -19,26 +19,26 @@ This also means that if you access your file from your folders, the page will ta
 * Write a mail to the mailing list explaining what you expect to happen, and what actually happens. Do not forget the link to your fiddle from the previous step! Voilá!
 
 ## No Seriously, it's Boilerplate's fault!
-* If that's the case, [submit an issue](https://github.com/paulirish/html5-boilerplate/issues) ASAP! Even better if you know the solution, as that would make it faster to fix (everyone wins!) 
+* If that's the case, [submit an issue](https://github.com/h5bp/html5-boilerplate/issues) ASAP! Even better if you know the solution, as that would make it faster to fix (everyone wins!) 
 
 ## Why is the URL for jQuery without "http"?
 - Read more about [protocol-relative URLs](http://paulirish.com/2010/the-protocol-relative-url/)
 
 ## Can I integrate [[960.gs|http://960.gs/]] with HTML5 Boilerplate?
-* But of course! [[Here are some details on integrating 960.gs with HTML5 Boilerplate.|http://github.com/paulirish/html5-boilerplate/wiki/960.gs]]
+* But of course! [[Here are some details on integrating 960.gs with HTML5 Boilerplate.|http://github.com/h5bp/html5-boilerplate/wiki/960.gs]]
 
 ## If I don't want to support IE6 and I don't want my sites to be IE6 compatible so I can make them lighter, what parts should I remove?
 * The conditional comments around  the html tag and the conditional include of support for transparent pngs at the bottom should be sufficient in the HTML.  
 * In the CSS, just remove all selectors that start with .ie6.
 * There are a few style properties that start with `_` for the ie6 hack. You can kill those too, if you're feeling daring.
-* a `list-style-image:none` style that only is necessary for IE6 and IE7 is in the `nav ul` styles. ([issue #263](https://github.com/paulirish/html5-boilerplate/issues/closed#issue/263))
+* a `list-style-image:none` style that only is necessary for IE6 and IE7 is in the `nav ul` styles. ([issue #263](https://github.com/h5bp/html5-boilerplate/issues/263))
 * As of Boilerplate 2.0 we already prompt IE6 users to install Chrome Frame for a better experience. 
 
 ## I get 404 errors and page not found errors, what is the cause?
 Most probably, this is caused by the redirect script in .htaccess, read more about it at the following wiki page: [[Proper usage of trailing slash redirects]]
 
 ## I can't get EmulateIE8 mode to work in IE9 Beta
-The use of conditional comments on the HTML tag seem to trigger IE9 Beta to only render on IE9 Standards mode. If you want to use EmulateIE8 mode, use the conditional comments on the body tag. [[more in issue 125|https://github.com/paulirish/html5-boilerplate/issues/issue/125]]
+The use of conditional comments on the HTML tag seem to trigger IE9 Beta to only render on IE9 Standards mode. If you want to use EmulateIE8 mode, use the conditional comments on the body tag. [[more in issue 125|https://github.com/h5bp/html5-boilerplate/issues/125]]
 
 ## Why is the analytics code at the bottom? Google recommends we put it in the head
 * The advantage to placing it in the head is that you will track a users' pageview even if they leave the page before it has been fully loaded. Putting the code at the bottom keeps all the scripts together and reinforces that scripts at the bottom are the right move.
@@ -56,7 +56,7 @@ Remove the two lines of jQuery stuff from the `index.html` and the little bit in
 These styles are used when the page is printed. In fact all browsers (IE6+) can support the `@media print {` syntax within a file. Boilerplate ships with a set of styles that reduce complexity and make the printed page more obvious.
 
 ## The phone numbers are looking twice as large and have a Skype highlight!
-Some of your users might have installed the Skype browser extension, which detects phone numbers and lets them automatically dial them with a click. Disabling change of style is documented [here](https://github.com/paulirish/html5-boilerplate/issues#issue/237). 
+Some of your users might have installed the Skype browser extension, which detects phone numbers and lets them automatically dial them with a click. Disabling change of style is documented [here](https://github.com/h5bp/html5-boilerplate/issues#issue/237). 
 
 ## Help! IE does not seem to apply styles to :focus?!
 It is a [known issue](http://www.quirksmode.org/css/contents.html#t19) for IE8 and below. Try using either `:active` or [pseudo-focus script](http://james.padolsey.com/javascript/fixing-focus-in-internet-explorer/) to fix it.
@@ -93,7 +93,7 @@ Less.js is a superset of css, meaning there is no need for a special version. He
 * link the less.js *after* the style-files.
 
 ## Is anything in the .htaccess conflicting with a wordpress theme, or can I just update my .htaccess with boiler plate goodness?
-Theoretically none, but we have not investigated this. There are [Wordpress themes already available that work with H5BP](https://github.com/paulirish/html5-boilerplate/wiki/) extensively, you can use them as a reference when you create yours. 
+Theoretically none, but we have not investigated this. There are [Wordpress themes already available that work with H5BP](https://github.com/h5bp/html5-boilerplate/wiki/) extensively, you can use them as a reference when you create yours. 
 
 ## Is there a way to integrate this with Zend Framework and still use the build script?
 Not sure. We do recommend you try and report back any issues! We can take it from there on. 
