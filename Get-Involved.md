@@ -25,7 +25,7 @@ Our docs are used by nearly all of our users, getting to know the rationale behi
 
 
 ## Build Tool
-We are planning to have a Rake version of the Build Script, for the latest info, visit issue: https://github.com/paulirish/html5-boilerplate/issues/516
+We are planning to have a Rake version of the Build Script, for the latest info, visit issue: https://github.com/h5bp/html5-boilerplate/issues/516
 
 ## Translation
 To help with translation, visit <a href="https://github.com/nimbupani/html5boilerplate-site" target="_blank">html5boilerplate-site</a>, it's now in 11 languages and counting!
