@@ -74,7 +74,7 @@ There are a few different options that you can use with this meta tag. You can f
 
 The shortcut icons should be put in the root directory of your site. The H5BP comes with a default set of icons that you can use as a baseline to create yours. 
 
-If your site is in a sub-directory, make sure you add the `link` tags too so that the favicons can render as we noted in an [earlier version of this document](https://github.com/paulirish/html5-boilerplate/wiki/The-markup/5ab89f343a95483b068b22d8bbabaaffa3ad30fd). 
+If your site is in a sub-directory, make sure you add the `link` tags too so that the favicons can render as we noted in an [earlier version of this document](https://github.com/h5bp/html5-boilerplate/wiki/The-markup/5ab89f343a95483b068b22d8bbabaaffa3ad30fd). 
 
 ### CSS Media and Caching
 
