@@ -1,5 +1,5 @@
 ## Using another JavaScript Framework
-HTML5Boilerplate is pretty framework agnostic, but includes jQuery because it is a popular library that fits the needs of most people. If you intend to use another library, [look in the FAQs](https://github.com/paulirish/html5-boilerplate/wiki/FAQs). If you would like to use frameworks in addition to jQuery, consider including them in plugins.js. 
+HTML5Boilerplate is pretty framework agnostic, but includes jQuery because it is a popular library that fits the needs of most people. If you intend to use another library, [look in the FAQs](https://github.com/h5bp/html5-boilerplate/wiki/FAQs). If you would like to use frameworks in addition to jQuery, consider including them in plugins.js. 
 
 ## We like to split our CSS
 * Just note that every extra resource you add to style your page, it takes longer to load it.
