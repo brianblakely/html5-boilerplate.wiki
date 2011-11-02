@@ -4,7 +4,7 @@ Here are some useful advices how you can make your project with HTML5 Boilerplat
 ## JS ##
 * Use a script loader like [yepnope.js](http://github.com/SlexAxton/yepnope.js) in combo with your [HTML5 polyfills](http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills) to bring the future to all browsers.
  - yepnope.js is already part of Modernizr. So you can use it right away.
-* [Tell your users to Enable JavaScript](http://github.com/paulirish/html5-boilerplate/issues/closed#issue/115/comment/439219) (maybe with a link to [enable-javascript.com](http://enable-javascript.com/))
+* [Tell your users to Enable JavaScript](https://github.com/h5bp/html5-boilerplate/issues/115/#issuecomment-439219) (maybe with a link to [enable-javascript.com](http://enable-javascript.com/))
 * [Simulate link printing in IE with JS](http://beckelman.net/post/2009/02/16/Use-jQuery-to-Show-a-Linke28099s-Address-After-its-Text-When-Printing-In-IE6-and-IE7.aspx)
 * Kick off your page-specific javascript [based on your markup](http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/).
 
@@ -18,12 +18,12 @@ Here are some useful advices how you can make your project with HTML5 Boilerplat
 * Write [efficient CSS](http://css-tricks.com/efficiently-rendering-css/) for optimum browser performance.
 * Know your available [browser CSS hacks](http://paulirish.com/2009/browser-specific-css-hacks).
 
-* Gecko-based browsers (Firefox, Flock) have a [outline bug on buttons](https://github.com/paulirish/html5-boilerplate/issues/issue/94)([demo](http://jsfiddle.net/4U3yw/show/)). The solution is to add:
+* Gecko-based browsers (Firefox, Flock) have a [outline bug on buttons](https://github.com/h5bp/html5-boilerplate/issues/94)([demo](http://jsfiddle.net/4U3yw/show/)). The solution is to add:
   `button:focus { outline-width:1px; outline-style:dotted; } button::-moz-focus-inner { padding:0; border:0; }` 
 (Thanks [Ivannikolic](http://github.com/ivannikolic))
 * [Fieldset nested in a list item bug in Firefox](http://snook.ca/archives/html_and_css/fieldset-nested-list-item-bug) - description, test case and fix.
 * Style input placeholders with [vendor-prefixed extensions](http://stackoverflow.com/questions/2610497/change-an-inputs-html5-placeholder-color-with-css)
-* If `hr` has a width, make sure you have `text-align: left` also set for consistent rendering across all browsers. IE8 renders the `hr` in the center while others align it to the left. (see [#297](https://github.com/paulirish/html5-boilerplate/issues#issue/297))
+* If `hr` has a width, make sure you have `text-align: left` also set for consistent rendering across all browsers. IE8 renders the `hr` in the center while others align it to the left. (see [#297](https://github.com/h5bp/html5-boilerplate/issues/297))
 * Consider less visually intese colors for text selection when the [window is inactive](http://css-tricks.com/window-inactive-styling/).
 * If you're building a web app you may want [native style momentum scrolling in iOS5](http://johanbrook.com/browsers/native-momentum-scrolling-ios-5/) using `-webkit-overflow-scrolling: touch`.
 * Using `text-decoration: underline;` for anchors cause some issues specially for languages that have dots under some letters. Use `border-bottom: 1px solid currentcolor;` in such cases. Note: consider that `text-shadow` does not effect borders.
@@ -49,13 +49,13 @@ Here are some useful advices how you can make your project with HTML5 Boilerplat
 * To remove gloss from iPhone home screen rel value should be "apple-touch-icon-precomposed"
 * [How to make Android recognize Apple Touch Icons](http://www.ravelrumba.com/blog/android-apple-touch-icon/)
 * Use the [favicon PSD template](http://drublic.de/blog/html5-boilerplate-favicons-psd-template/) to generate all of the touch icons
-* Read more on [DNS-Prefetching](https://github.com/paulirish/html5-boilerplate/wiki/DNS-Prefetching)
+* Read more on [[DNS-Prefetching]]
 * Use `table-layout: fixed` to make [large tables render faster](http://eriwen.com/css/use-the-table-layout-css-property-to-speed-up-table-rendering/)
 
 
 ## .htaccess ##
 * If you can, implement raw DEFLATE compression instead of GZIP; DEFLATE is faster and always results in a smaller output. [Deflate compression browser compatibility and advantages over GZIP](http://stackoverflow.com/questions/1574168/deflate-compression-browser-compatibility-and-advantages-over-gzip). (Note: Apache's `mod_deflate` outputs GZIP)
-* Using trailing-slash-redirects [Proper usage of trailing slash redirects](https://github.com/paulirish/html5-boilerplate/wiki/Proper-usage-of-trailing-slash-redirects)
+* Using trailing-slash-redirects [[Proper usage of trailing slash redirects]]
 
 
 ## Misc ##
@@ -65,8 +65,8 @@ Here are some useful advices how you can make your project with HTML5 Boilerplat
 * Consider some opinionated [web do's and web dont's](http://webdosanddonts.com/)
 * Get your team hooked using the same [front-end coding standards and best practices](http://molecularvoices.molecular.com/standards/).
 * What should a developer know before building a public web site? [Stackoverflow](http://stackoverflow.com/questions/72394/what-should-a-developer-know-before-building-a-public-web-site) great summaries.
-* Read more on [Common-Analytics-Augments](https://github.com/paulirish/html5-boilerplate/wiki/Common-Analytics-Augments)
+* Read more on [[Common-Analytics-Augments]]
 * Screen readers currently have less-than-stellar support for HTML5 but the JS script [accessifyhtml5.js](https://github.com/yatil/accessifyhtml5.js) can help increase accessibility by adding ARIA roles to HTML5 elements
 
 ### Using a mobile-first approach
-Consider setting your base styles and mobile-friendly less-image-heavy styles first, and [use media queries to set the more intensive desktop friendly styles](https://github.com/paulirish/html5-boilerplate/issues#issue/166). Our 2.0 release includes [respond.js](https://github.com/scottjehl/Respond) within the modernizr.js and enables all media-queries to work in IE6, 7 and 8.
+Consider setting your base styles and mobile-friendly less-image-heavy styles first, and [use media queries to set the more intensive desktop friendly styles](https://github.com/h5bp/html5-boilerplate/issues/166). Our 2.0 release includes [respond.js](https://github.com/scottjehl/Respond) within the modernizr.js and enables all media-queries to work in IE6, 7 and 8.
