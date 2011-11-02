@@ -1,16 +1,16 @@
 This page is for collaborating, documenting current state of porting build script to rake.
-For details see https://github.com/paulirish/html5-boilerplate/issues/516
+For details see https://github.com/h5bp/html5-boilerplate/issues/516
 
 ##Current development branch
 
- - https://github.com/paulirish/html5-boilerplate/tree/rake (led by KushalP and joshuaclayton)
+ - https://github.com/h5bp/html5-boilerplate/tree/rake (led by KushalP and joshuaclayton)
 
 ##Documentation for current build script
 
- - https://github.com/paulirish/html5-boilerplate/wiki/Build-script
- - [the build.xml file](https://github.com/paulirish/html5-boilerplate/blob/master/build/build.xml)
+ - https://github.com/h5bp/html5-boilerplate/wiki/Build-script
+ - [the build.xml file](https://github.com/h5bp/html5-boilerplate/blob/master/build/build.xml)
  - [build script docs.. what it does in English](http://html5boilerplate.com/docs/#build-script)
- - [existing open buildscript tickets](https://github.com/paulirish/html5-boilerplate/issues?labels=build&sort=created&direction=desc&state=open&page=1)
+ - [existing open buildscript tickets](https://github.com/h5bp/html5-boilerplate/issues?labels=build&sort=created&direction=desc&state=open&page=1)
 
 ##Ideas
 
