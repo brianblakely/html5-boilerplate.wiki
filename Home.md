@@ -19,7 +19,7 @@
 * [[createproject.sh]] bash script for creating a new project from the git clone easily.
 
 ### Web server configuration
-Boilerplate comes with an apache config. Others can be found in the [[server-configs repo|https://github.com/paulirish/html5-boilerplate-server-configs]]. They offer settings which aid in site performance. Below are guides on how to use them and what’s inside each.
+Boilerplate comes with an apache config. Others can be found in the [[server-configs repo|https://github.com/h5bp/server-configs]]. They offer settings which aid in site performance. Below are guides on how to use them and what’s inside each.
 
 <img src="http://html5boilerplate.com/img/server-logos.png">
 
@@ -41,7 +41,7 @@ Boilerplate comes with an apache config. Others can be found in the [[server-con
 ### Translations
 * [[Most of the docs in Français |http://blog.mklog.fr/article/introduction-a-html5-boilerplate]]
 
-## [Sites using HTML5 Boilerplate](https://github.com/paulirish/html5-boilerplate/wiki/Sites-using-the-boilerplate)
+## [Sites using HTML5 Boilerplate](https://github.com/h5bp/html5-boilerplate/wiki/Sites-using-the-boilerplate)
 Add your site in there if you’re using boilerplate and it’s Awesome. (Don’t if it’s not awesome.. :)
 
 
