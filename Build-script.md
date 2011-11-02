@@ -244,7 +244,7 @@ Now whenever the build script is creating a publish directory for you it will at
  * so all of mylibs min files go into /libs-xxx.min.js
  * all scripts/*.min.js go into scripts-xxx.min.js
  * and then those get smushed together into scripts-xxx.min.js again.
- * Check out issue [[#165 |https://github.com/paulirish/html5-boilerplate/issues#issue/165]] for everything that's planned for next version
+ * Check out issue [[#165 |https://github.com/h5bp/html5-boilerplate/issues/165]] for everything that's planned for next version
  * Although not officially supported, it is possible to set the publish directory to a relative path outside the project folder. This is useful for generating a snapshot onto a staging server, for instance. In order to do so, set the publish directory to a path relative to the project: `dir.publish = ../mysite/`. Then tell the htmlcompressor script to put the files back where it found them, instead of defining a specific directory. In build.xml, this line `<mapper type="glob" from="*" to="../${dir.publish}/*"/>` becomes this line `<mapper type="glob" from="*" to="*"/>`.
  * Intermediate stages are stored in a new intermediate folder, and only files that should be published are copied into the publish folder.
  * Files are not deleted at the beginning of every build, and files that have already been processed will not be reprocessed unless the source has changed.
