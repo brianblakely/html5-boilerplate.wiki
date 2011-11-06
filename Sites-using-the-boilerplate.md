@@ -67,6 +67,7 @@
 ### J
 
 * [[Jerry Seinfeld|http://www.jerryseinfeld.com/]] Jerry Seinfeld Personal Archives
+* [[Jogabo|http://jogabo.com/]] Soccer platform that allows you to organize games and discover opportunities to play in your area.
 * [[John Ritter Research Program|http://www.johnritterresearchprogram.org/]]
 * [[Join Me @ Deloitte|http://joindeloitte.com.au]] - Deloitte Australia's social media recruitment app
 
