@@ -56,6 +56,7 @@ Here are some useful advices how you can make your project with HTML5 Boilerplat
 ## .htaccess ##
 * If you can, implement raw DEFLATE compression instead of GZIP; DEFLATE is faster and always results in a smaller output. [Deflate compression browser compatibility and advantages over GZIP](http://stackoverflow.com/questions/1574168/deflate-compression-browser-compatibility-and-advantages-over-gzip). (Note: Apache's `mod_deflate` outputs GZIP)
 * Using trailing-slash-redirects [[Proper usage of trailing slash redirects]]
+* Avoid development/stage websites "leaking" into SERPs (search engine results page) by [implementing X-Robots-tag headers](https://github.com/h5bp/html5-boilerplate/issues/804)
 
 
 ## Misc ##
