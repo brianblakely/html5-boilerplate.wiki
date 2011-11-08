@@ -47,6 +47,7 @@
 
 ### G
 
+* [[Georgia vs Verdana (from WebType)|http://georgiaverdana.com/]]
 * [[Georgia Web Development|http://gawebdev.com]]
 * [[Grocery Manufacturers Association|http://www.gmaonline.org/]]
 
