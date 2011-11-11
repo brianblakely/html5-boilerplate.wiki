@@ -53,9 +53,11 @@
 
 ### H
 
+* [[h5ai|http://larsjung.de/h5ai/]] - A beautified Apache index
 * [[Hacker News Radio|http://hackernewsradio.com/]] - Listen to Hacker News
 * [[Heritage of Scotland |http://www.heritageofscotland.com/]] - Ecommerce
 * [[HTML Email Boilerplate|http://htmlemailboilerplate.com/]]
+* [[Holden Outerwear |http://holdenouterwear.com/]] - Marketing / Ecommerce
 * [[Hyperpublic|http://hyperpublic.com]]
 
 ### I
@@ -134,6 +136,7 @@
 * [[Singapore Company Incorporation|http://www.servolve.com/]] - Servolve - Singapore Company Incorporation and Business Portal
 * [[Solo|http://www.thrivesolo.com/]] - Project management for the modern freelancer
 * [[Stafford & Rural Homes | http://www.sarh.co.uk/]] - Website for a UK-based Housing Association
+* [[SUNY Adirondack|http://www.sunyacc.edu]] - Drupal based website for community college
 
 ### T
 
