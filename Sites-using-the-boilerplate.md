@@ -56,6 +56,7 @@
 * [[h5ai|http://larsjung.de/h5ai/]] - A beautified Apache index
 * [[Hacker News Radio|http://hackernewsradio.com/]] - Listen to Hacker News
 * [[Heritage of Scotland |http://www.heritageofscotland.com/]] - Ecommerce
+* [[Holden Outerwear |http://holdenouterwear.com/]] - Marketing / Ecommerce
 * [[HTML Email Boilerplate|http://htmlemailboilerplate.com/]]
 * [[Hyperpublic|http://hyperpublic.com]]
 
