@@ -126,6 +126,7 @@
 * [[Radio Sarajevo | http://radiosarajevo.ba/]] - News portal for a Sarajevo radio station.
 * [[Radisson Blu|http://design.radissonblu.com]] - Find the hotel that speaks to your sense of style
 * [[RailsInstaller|http://railsinstaller.org/]]
+* [[Redline Smalltalk|http://www.redline.st/]] - Smalltalk for the JVM
 * [[Rogie’s Lab|http://lab.komodomedia.com/]] - Rogie’s Laboratory, a series of HTML5/CSS3/JavaScript explosions.
 
 ### S
