@@ -44,6 +44,7 @@
 
 * [[edenspiekermann|http://edenspiekermann.com/]]
 * [[Entertainment Weekly|http://ew.com/]]
+* [[Exploring the world at Port Macquarie|http://nma.gov.au/av/portmacquarie/]]
 
 ### G
 
