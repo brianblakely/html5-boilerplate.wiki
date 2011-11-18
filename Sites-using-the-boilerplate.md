@@ -6,7 +6,7 @@
 
 * [[10, The TV Series|http://www.10-la-serie.ch/]]
 * [[1.21 Jiggawatts|http://1.21jiggawatts.com/]] - My trilogy kicks your trilogy’s ass!
-* [[5%|http://5porcento.org/]] - A brazilian blood donation's campaign
+* [[5%|http://5porcento.org/]] - A brazilian blood donation&#39;s campaign
 * [[99designs.com |http://www.99designs.com/]] - Crowdsourced Graphic Design
 
 ### A
@@ -38,7 +38,7 @@
 ### D
 
 * [[DarkWingsGuild|http://darkwingsguild.com/]]
-* [[doe.vc|http://doe.vc/]] - An URL shortener for 5% blood donation's campaign
+* [[doe.vc|http://doe.vc/]] - An URL shortener for 5% blood donation&#39;s campaign
 
 ### E
 
@@ -50,8 +50,8 @@
 
 * [[Georgia vs Verdana (from WebType)|http://georgiaverdana.com/]]
 * [[Georgia Web Development|http://gawebdev.com]]
+* [[Google Music Tour|http://music.googlevendorcontent.com/about/tour/]]
 * [[Grocery Manufacturers Association|http://www.gmaonline.org/]]
-* [[ Google Music Tour|http://music.googlevendorcontent.com/about/tour/]]
 
 ### H
 
@@ -67,7 +67,7 @@
 
 * [[intellisult.com|http://www.intellisult.com]] - The best and most intelligent insult generator on the web!
 * [[Introduce Me|http://introd.uce.me]] - A web app for introducing people to each other
-* [[Isobar Code Standards|http://na.isobar.com/standards/]] - Front-end Code Standards & Best Practices
+* [[Isobar Code Standards|http://na.isobar.com/standards/]] - Front-end Code Standards &amp; Best Practices
 * [[Is It Greenbin Week In Halifax?|http://isitgreenbinweekinhalifax.com]] - does exactly what it says
 
 ### J
@@ -75,7 +75,7 @@
 * [[Jerry Seinfeld|http://www.jerryseinfeld.com/]] Jerry Seinfeld Personal Archives
 * [[Jogabo|http://jogabo.com/]] Soccer platform that allows you to organize games and discover opportunities to play in your area.
 * [[John Ritter Research Program|http://www.johnritterresearchprogram.org/]]
-* [[Join Me @ Deloitte|http://joindeloitte.com.au]] - Deloitte Australia's social media recruitment app
+* [[Join Me @ Deloitte|http://joindeloitte.com.au]] - Deloitte Australia&#39;s social media recruitment app
 
 ### K
 
@@ -93,7 +93,7 @@
 * [[Made By Many|http://madebymany.com/]]
 * [[Mark Boulton|http://www.markboulton.co.uk/]]
 * [[Markdrop|http://markdrop.com/]]
-* [[Masondesu|http://masondesu.com/]] - BETA as hell, but you'll have a good time anyway. 
+* [[Masondesu|http://masondesu.com/]] - BETA as hell, but you&#39;ll have a good time anyway. 
 * [[Meraki |http://meraki.com/]] - Cloud-managed Networking.
 * [[Mike Dignam | http://www.mikedignam.com/]] - Mike Dignam is an acoustic guitarist/vocalist from the UK
 * [[MOG|http://mog.com]]
@@ -112,7 +112,7 @@
 ### O
 
 * [[Ogilvy South Africa|http://www.oi.co.za/]]
-* [[Ooyala | http://www.ooyala.com/]] - Ooyala is a video publishing & analytics platform.
+* [[Ooyala | http://www.ooyala.com/]] - Ooyala is a video publishing &amp; analytics platform.
 
 ### P
 
@@ -139,7 +139,7 @@
 * [[Sidekick Studios|http://www.sidekickstudios.net/]]
 * [[Singapore Company Incorporation|http://www.servolve.com/]] - Servolve - Singapore Company Incorporation and Business Portal
 * [[Solo|http://www.thrivesolo.com/]] - Project management for the modern freelancer
-* [[Stafford & Rural Homes | http://www.sarh.co.uk/]] - Website for a UK-based Housing Association
+* [[Stafford &amp; Rural Homes | http://www.sarh.co.uk/]] - Website for a UK-based Housing Association
 * [[SUNY Adirondack|http://www.sunyacc.edu]] - Drupal based website for community college
 
 ### T
