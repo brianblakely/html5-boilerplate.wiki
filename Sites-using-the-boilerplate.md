@@ -50,6 +50,7 @@
 
 * [[Georgia vs Verdana (from WebType)|http://georgiaverdana.com/]]
 * [[Georgia Web Development|http://gawebdev.com]]
+* [[GoldCoast Oceanfest 2012|http://goldcoastoceanfest.co.uk/]] - A UK Surf &amp; Music Festival
 * [[Google Music Tour|http://music.googlevendorcontent.com/about/tour/]]
 * [[Grocery Manufacturers Association|http://www.gmaonline.org/]]
 
