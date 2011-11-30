@@ -6,6 +6,7 @@
 
 * [[10, The TV Series|http://www.10-la-serie.ch/]]
 * [[1.21 Jiggawatts|http://1.21jiggawatts.com/]] - My trilogy kicks your trilogy’s ass!
+* [[46elks|http://www.46elks.com/]] - Empowering your apps with Voice, SMS & MMS
 * [[5%|http://5porcento.org/]] - A brazilian blood donation&#39;s campaign
 * [[99designs.com |http://www.99designs.com/]] - Crowdsourced Graphic Design
 
@@ -45,6 +46,10 @@
 * [[edenspiekermann|http://edenspiekermann.com/]]
 * [[Entertainment Weekly|http://ew.com/]]
 * [[Exploring the world at Port Macquarie|http://nma.gov.au/av/portmacquarie/]]
+
+### F
+
+* [[Freespee|http://www.freespee.com]] - The European leader in call monetization technologies for the performance advertising industry.
 
 ### G
 
