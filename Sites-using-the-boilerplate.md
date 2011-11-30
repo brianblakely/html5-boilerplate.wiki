@@ -147,6 +147,7 @@
 * [[Solo|http://www.thrivesolo.com/]] - Project management for the modern freelancer
 * [[Stafford &amp; Rural Homes | http://www.sarh.co.uk/]] - Website for a UK-based Housing Association
 * [[SUNY Adirondack|http://www.sunyacc.edu]] - Drupal based website for community college
+* [[Sutra.ba|http://www.sutra.ba/]] - Bosnian news portal
 
 ### T
 
