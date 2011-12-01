@@ -32,8 +32,9 @@
 
 * [[Chukar Cherries |http://www.chukar.com/]] - Ecommerce
 * [[Coleman Entrepreneurship Center at DePaul University|http://coleman.depaul.edu/]]
-* [[Color Api|http://www.colorapi.com/]] - Get color swatches from Flickr searches.
+* [[Color Api|http://www.colorapi.com/]] - Get color swatches from Flickr searches
 * [[ConceptSpace|http://conceptspace.at/]] - Austrian event venue
+* [[CSS-Tricks|http://css-tricks.com]] - A web design community
 
 
 ### D
