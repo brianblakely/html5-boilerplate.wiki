@@ -166,6 +166,10 @@
 * [[Unilever|http://unilever.com/]]
 * [[USA Financial Crisis Inquiry Commission|http://www.fcic.gov/]]
 
+### V
+
+* [[VideoJS|http://videojs.com]] - A Free & Open Source HTML5 Video Player
+
 ### W
 
 * [[W3Fools|http://w3fools.com]]
