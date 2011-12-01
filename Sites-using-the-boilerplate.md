@@ -72,6 +72,7 @@
 
 ### I
 
+* [[Initializr|http://www.initializr.com]] - Initializr is an HTML5 templates generator to help you getting started with a new web project based on HTML5 Boilerplate
 * [[intellisult.com|http://www.intellisult.com]] - The best and most intelligent insult generator on the web!
 * [[Introduce Me|http://introd.uce.me]] - A web app for introducing people to each other
 * [[Isobar Code Standards|http://na.isobar.com/standards/]] - Front-end Code Standards &amp; Best Practices
@@ -104,6 +105,7 @@
 * [[Masondesu|http://masondesu.com/]] - BETA as hell, but you&#39;ll have a good time anyway. 
 * [[Meraki |http://meraki.com/]] - Cloud-managed Networking.
 * [[Mike Dignam | http://www.mikedignam.com/]] - Mike Dignam is an acoustic guitarist/vocalist from the UK
+* [[Modernizr|http://www.modernizr.com]] - Modernizr is an open-source JavaScript library that helps you build the next generation of HTML5 and CSS3-powered websites
 * [[MOG|http://mog.com]]
 * [[Mother Effing text-shadow|http://mothereffingtextshadow.com/]]
 * [[Museum of Contemporary Craft|http://mocc.pnca.edu]]
