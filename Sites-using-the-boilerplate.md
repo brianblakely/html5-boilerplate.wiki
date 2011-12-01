@@ -78,15 +78,16 @@
 
 ### J
 
-* [[Jerry Seinfeld|http://www.jerryseinfeld.com/]] Jerry Seinfeld Personal Archives
-* [[Jogabo|http://jogabo.com/]] Soccer platform that allows you to organize games and discover opportunities to play in your area.
+* [[Jerry Seinfeld|http://www.jerryseinfeld.com/]] - Jerry Seinfeld Personal Archives
+* [[Jogabo|http://jogabo.com/]] - Soccer platform that allows you to organize games and discover opportunities to play in your area.
 * [[John Ritter Research Program|http://www.johnritterresearchprogram.org/]]
 * [[Join Me @ Deloitte|http://joindeloitte.com.au]] - Deloitte Australia&#39;s social media recruitment app
 
 ### K
 
 * [[Keep a Child Alive|http://buylife.org]]
-* [[Keynote UX |http://keynoteux.com/]] wireframing product
+* [[Keynote UX |http://keynoteux.com/]] - Wireframing product
+* [[Killersupport.me|http://killersupport.me]] - Just another awesome helpdesk
 
 ### L
 
@@ -144,6 +145,7 @@
 * [[Satellite Voices|http://www.satellitevoices.com]]
 * [[Sidekick Studios|http://www.sidekickstudios.net/]]
 * [[Singapore Company Incorporation|http://www.servolve.com/]] - Servolve - Singapore Company Incorporation and Business Portal
+* [[Spotalike|http://www.spotalike.com]] - Name a track and get a Spotify playlist with similar songs, according to Last.fm
 * [[Solo|http://www.thrivesolo.com/]] - Project management for the modern freelancer
 * [[Stafford &amp; Rural Homes | http://www.sarh.co.uk/]] - Website for a UK-based Housing Association
 * [[SUNY Adirondack|http://www.sunyacc.edu]] - Drupal based website for community college
@@ -167,7 +169,8 @@
 
 * [[W3Fools|http://w3fools.com]]
 * [[Waiter On The Way |http://www.waiterontheway.biz]] - Meal delivery service
-* [[WebKit Clock|http://onotakehiko.com/webkitclock/]] - World clock made entirely using modern web technologies.
+* [[Web Designer Wall|http://webdesignerwall.com]] - Design Trends and Tutorials
+* [[WebKit Clock|http://onotakehiko.com/webkitclock/]] - World clock made entirely using modern web technologies
 * [[Who Dribbled? |http://www.whodribbled.com/]]
 
 ### Y
