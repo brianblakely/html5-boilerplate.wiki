@@ -33,7 +33,7 @@ Here are some useful advices how you can make your project with HTML5 Boilerplat
 
 ## HTML ##
 * Use [HTML5 polyfills](http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills)
-* Learn HTML5 elements better: [HTML5 Doctor Glossary](http://html5doctor.com/element-index/) and [Dive Into HTML5 : semantic elements](http://diveintohtml5.org/semantics.html#new-elements)
+* Learn HTML5 elements better: [HTML5 Doctor Glossary](http://html5doctor.com/element-index/) and [Dive Into HTML5 : semantic elements](http://diveintohtml5.info/semantics.html#new-elements)
 * You can use the [body element as a wrapper](http://camendesign.com/code/developpeurs_sans_frontieres), so you don't need to use a div#container.
 
 * Use `rel="prefetch"` for [documents to pre-fetch](http://www.stevesouders.com/blog/2010/02/15/browser-performance-wishlist/#link_prefetch).
