@@ -77,6 +77,8 @@
 
 * [[Django-CMS HTML5 1140px Boilerplate | https://github.com/bitmazk/django-cms-html5-1140px-boilerplate]]: A django-cms project template
 
+* [[Expressling | https://github.com/niftylettuce/expressling]]: Open source node.js + express application framework.
+
 * [[Flask Boilerplate | http://github.com/swaroopch/flask-boilerplate]]. Flask skeleton for Apache/mod_wsgi deployment
 
 * [[Flask Engine | https://github.com/zachwill/flask-engine]]. Flask skeleton for Google App Engine with HTML5 Boilerplate templating.
