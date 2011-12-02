@@ -126,6 +126,7 @@
 
 ### P
 
+* [[P2PU|http://p2pu.org/]] - Learn anything with your peers
 * [[Pacific Northwest College of Art calendar |http://cal.pnca.edu]]
 * [[Pandora|http://pandora.com/]] - Pandora Radio.
 * [[ParkatmyHouse |http://www.parkatmyhouse.com/]] - Online parking space marketplace
