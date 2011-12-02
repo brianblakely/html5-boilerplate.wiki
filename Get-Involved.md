@@ -28,9 +28,9 @@ Our docs are used by nearly all of our users, getting to know the rationale behi
 We are planning to have a Rake version of the Build Script, for the latest info, visit issue: https://github.com/h5bp/html5-boilerplate/issues/516
 
 ## Translation
-To help with translation, visit <a href="https://github.com/nimbupani/html5boilerplate-site" target="_blank">html5boilerplate-site</a>, it's now in 11 languages and counting!
+To help with translation, visit <a href="https://github.com/h5bp/html5boilerplate.com" target="_blank">html5boilerplate.com</a>, it's now in 11 languages and counting!
 
-<a href="https://github.com/nimbupani/html5boilerplate-site/wiki/Translation" target="_blank">The wiki section</a> has the current translation status, tips and tricks on how to translate.
+<a href="https://github.com/h5bp/html5boilerplate.com/wiki/Translation" target="_blank">The wiki section</a> has the current translation status, tips and tricks on how to translate.
 
 ## Discussion
 Where to find people of H5BP if you have something to discuss? Most of us can be found in freenode IRC channel #HTML5 and we also have a [Google Group](http://h5bp.com/group). We love your help answering other people's questions on the google group. There is also regular threads about H5BP on [StackOverflow](http://stackoverflow.com/search?tab=newest&q=%22html5%20boilerplate%22) that you can jump in on.
