@@ -90,6 +90,7 @@
 * [[Keep a Child Alive|http://buylife.org]]
 * [[Keynote UX |http://keynoteux.com/]] - Wireframing product
 * [[Killersupport.me|http://killersupport.me]] - Just another awesome helpdesk
+* [[Klomps & Boor|http://www.kbrbeheer.nl]] - insurances for professional Dutch photographers
 
 ### L
 
