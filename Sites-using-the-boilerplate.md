@@ -13,7 +13,7 @@
 ### A
 
 * [[about.com|http://www.about.com]]
-* [[ala [illustration screendesign code]|http://ala.ch/]]
+* [[ala - illustration screendesign code|http://ala.ch/]]
 * [[Ampersand|http://ampersandconf.com/]] - The web typography conference
 * [[Art of Flight Movie|http://artofflightmovie.com/]]
 * [[astonmartin|http://astonmartin.com/]]
