@@ -78,8 +78,7 @@ Microsoft Ajax Content Delivery Network:
 ## Browser Support
 
  - Firefox: 3.5+
- - Chrome: (It is in the stable release but I could not find information
-   on what version first implements)
+ - Chrome: Supported
  - Safari 5+
  - Opera: Unknown
  - IE: 9 (called "Pre-resolution" on blogs.msdn.com)
