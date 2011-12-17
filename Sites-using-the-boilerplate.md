@@ -42,6 +42,7 @@
 
 * [[DarkWingsGuild|http://darkwingsguild.com/]]
 * [[doe.vc|http://doe.vc/]] - An URL shortener for 5% blood donation&#39;s campaign
+* [[Donald Jenkins|http://donaldjenkins.com/]]
 
 ### E
 
