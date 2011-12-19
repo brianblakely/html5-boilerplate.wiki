@@ -65,7 +65,7 @@
 
 * [[AppBase | https://github.com/mhamrah/Html5OpenIdTemplate]]. ASP.NET MVC 3 starting point with HTML5 Boilerplate, OpenID, and OAuth.
 
-* [[CakePHP BakingPlate | http://github.com/proloser/bakingplate]].: Boost your CakePHP baking with a collection of community best-practices and built with HTML5 Boilerplate.
+* [[CakePHP BakingPlate | http://github.com/proloser/bakingplate]]. Boost your CakePHP baking with a collection of community best-practices and built with HTML5 Boilerplate.
 
 * [[Codeigniter Boilerplate | http://ariok.github.com/codeigniter-boilerplate]]. Codeigniter Boilerplate helps Codeigniter developers to start a new project in just a few minutes thanks to a simple template based on HTML5 Boilerplate.
 
