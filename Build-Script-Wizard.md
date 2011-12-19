@@ -22,6 +22,8 @@
 <li><a href="#wordpress" class="nav">Wordpress (PHP)</a></li>
 <li><a href="#cake" class="nav">Cake (Coffeescript)</a></li>
 <li><a href="#rake" class="nav">Rake (Ruby)</a></li>
+<li><a href="#rake" class="nav">Django (Python)</a></li>
+
 </ul>
 <p class="dwn">
 <span class="button"><a class="nav" href="#panel-2">Go Back</a></span>
