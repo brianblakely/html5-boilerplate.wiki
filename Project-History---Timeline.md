@@ -57,4 +57,4 @@ Since the launch, the growth has been linear.
 As soon as it shipped people were contributing and reporting bugs here and there. GitHub FTW. The project climbed to #4 most watched on GitHub. Since the release, of Twitter Bootstrap, HTML5BP has settled at #5.
 
 ###Y U SO BIG BRO...
-People are concerned with the size of the project. A huge justification for the length is the knowledge you get when reading through it all. Level up and from that point, you can choose what to include and what to delete.
+People are concerned with the size of the project. A huge justification for the length is the knowledge you get when reading through it all. Level up and from that point, you can choose what to include and what to delete. Out of the box the Ant Build Script is included to optimize load times, so the size of the downloaded content doesn't carry over to live implementations.
