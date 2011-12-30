@@ -57,4 +57,4 @@ Since the launch, the growth has been linear.
 As soon as it shipped people began contributing and reporting bugs here and there. GitHub FTW. Steadily The project climbed to the #4 most watched on GitHub. Since the release of Twitter Bootstrap, HTML5BP has settled at #5.
 
 ###Y U SO BIG BRO...
-People are concerned with the size of the project. A huge justification for the file size is the knowledge you gain from reading through all of the content. Level up bro, and from that point you can use the "Customize Boilerplate" download option to pick and choose your desired content.
+People are concerned with the size of the project. A huge justification for the file size is the knowledge you gain from reading through all of the content. Level up bro, and from that point you can use the "Customize Boilerplate" (100% Hipster) download option to pick and choose your desired content.
