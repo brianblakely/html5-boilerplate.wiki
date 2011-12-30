@@ -91,7 +91,9 @@
 
 * [[HTML5 Boilerplate Plus+ | https://github.com/jaimie-van-santen/html5-boilerplate-plus]]. Bulletproof HTML5 polyfilling addition for non-modern browsers.
 
-* [[HTML5 Boilerplate Visual Studio 2010 Template | http://www.jondavis.net/techblog/post/2011/04/24/HTML5-Boilerplate-Visual-Studio-2010-Template.aspx]]
+* [[HTML5 Boilerplate ASP.NET MVC3 Visual Studio 2010 Template | http://www.jondavis.net/techblog/post/2011/04/24/HTML5-Boilerplate-Visual-Studio-2010-Template.aspx]]
+
+* [[HTML5 Boilerplate ASP.NET Web Forms (Web Application) Visual Studio 2010 Template | http://h5bpwebapptemplate.codeplex.com/]]
 
 * [[LESS Boilerplate | https://github.com/m6tt/less-boilerplate]]. A LESS version of HTML5 Boilerplate. Optimised for LESS CSS. Supports LESS compiling with build script.
 
