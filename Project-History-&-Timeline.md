@@ -32,7 +32,7 @@ Paul came up with the name HTML5BP in the car on the way to his parents house. T
 
 **June 2010** Paul leaves IsoBar and heads to a little startup called Google.
 
-**July 6, 2010** the project name is officially changed to HTML5 Boilerplate ( https://github.com/h5bp/html5-boilerplate/commit/5ac7c670f99d50c51ce2ac97819d6af0ff0e6e07 )
+**July 6, 2010** the project name is officially changed to <a href="https://github.com/h5bp/html5-boilerplate/commit/5ac7c670f99d50c51ce2ac97819d6af0ff0e6e07">HTML5 Boilerplate</a>
 
 ###HTML5 Reset-er-um-plate-ish...
 The day before H5BP launched, HTML5 Reset went live. Both projects were very similar. Divya had been pushing to launch earlier, but the desire for a build script was holding it back. The build script was such an important part of the project, perf, etc.. but the work was underestimated. The launch of HTML5 Reset made the team say eff it and launch the project without the build script... for now.
