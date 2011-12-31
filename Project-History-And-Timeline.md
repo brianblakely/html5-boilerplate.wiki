@@ -4,6 +4,12 @@
 The boilerplate was started with the above quote in mind. While at IsoBar / Molecular, Paul Irish began combining frequently copied and pasted chunks of code into a single document. The document would consist of basic, low level snippets to be used on upcoming projects. It began building on top of itself throughout each new project. This document was being created around the same time as the IsoBar Best Practices.
 
 ###But first...
+
+<a href="http://www.flickr.com/photos/paul_irish/6607270967/sizes/l/in/photostream/">
+![the first written evidence of h5bp. see "starting template" at the bottom](http://farm8.staticflickr.com/7029/6607270967_3f77e7e698.jpg)
+</a>
+
+
 The IsoBar / Molecular Standards Doc started in summer of 2009. Work continued throughout the year. On **April 30th, 2010**, it drops to the public, <a href="http://na.isobar.com/2010/our-front-end-development-best-practices/">original post</a>. Feedback was ridic and a lot of people started adopting / following the guidelines laid out in this doc.
 
 “Ongoing feedback was great (filling in a little bit since Paul left right after it launched) It was the #1 page on the isobar site forever and would make the rounds once every couple of months with a huge traffic spike as new people discovered it. It was actually very cool to have people come in for interviews and want to work with us because they'd seen the standards doc.” - Rob Larsen
@@ -16,19 +22,22 @@ On **Mar 20, 2010**, Divya made the <a href="https://gist.github.com/a5acef7fc2d
 ###Things are getting hawt in huurrr... so hawt...
 **April 5, 2010**, <a href="https://github.com/h5bp/html5-boilerplate/commit/e580422990d22676fd1acfd4429421b2980c1a38">hawttt pink makes an appearance</a>. Hawttt pink was first seen at Dan Cedarholm’s dribbble.com. The clear choice when choosing something that’s hawttt and sexy and catches your eye, is #FF5E99. 
 
-“Some sort of whimsy needs to be a part of every project. It’s a bit tricky on a project that will be used by everyone. Text selection is a perfect spot for this...” - Paul (please make rainbow highlight soon?)
+> “*Some sort of whimsy needs to be a part of every project.* But, it’s a bit tricky on a project that will be used by everyone, so the text selection color is a perfect spot for this” - Paul
 
 ###It’s Never Too Early...
-**May 14th, 2010**, the team starts to experiment with Sass ( http://paulirish.com/i/ba2700.png )). Divya was the catalyst behind this because, “Paul does not believe in being an early adopter :P”- Divya.
+![wassup sass](http://paulirish.com/i/ba2700.png)
+
+**May 14th, 2010**, the team starts to experiment with Sass. Divya was the catalyst behind this because as she claims.. “Paul does not believe in being an early adopter :P”
 Divya was all about the Sass. Paul was skerred. But now we’re living in the future, and there will be a move towards SCSS as a default soon.
 
 ###Did You Know...
 Some of the names for the project that didn’t make the cut:
-Pro Frontend Template
-Starting HTML5 Template
-Markup Zygote
 
-Paul came up with the name HTML5BP in the car on the way to his parents house. The project isn’t truly a “boilerplate”. A boilerplate is the bare minimum amount of code needed for a project. HTML5BP isn’t the bare minimum. Oh wells. If your reading this you aint mad bro.
+* Pro Frontend Template
+* Starting HTML5 Template
+* Markup Zygote
+
+Paul came up with the name HTML5 Boilerplate in the car on the way to his parents house. The project isn’t truly a “boilerplate”. A boilerplate is the bare minimum amount of code needed for a project. HTML5BP isn’t the bare minimum. Oh wells. If you're reading this, you aint mad bro.
 
 **June 2010** Paul leaves IsoBar and heads to a little startup called Google.
 
@@ -37,24 +46,22 @@ Paul came up with the name HTML5BP in the car on the way to his parents house. T
 ###HTML5 Reset-er-um-plate-ish...
 The day before H5BP launched, HTML5 Reset went live. Both projects were very similar. Divya had been pushing to launch earlier, but the desire for a build script was holding it back. The build script was such an important part of the project, perf, etc.. but the work was underestimated. The launch of HTML5 Reset made the team say eff it and launch the project without the build script... for now.
 
-“If we wait a week, we lost and all this work was wasted” - Paul.
+> “If we wait a week, we lost and all this work was wasted” - Paul.
 
 ###HTML5 Boilerplate Releases...
 In **Aug 2010**, the HTML5 Boilerplate ships. Contributors included: Jonathan Neal, Garowetz, Jdbartlett, Rob Larsen, Mathias and Nicolas. About 120 watchers initially but not many commits, yet.
 
 ###Moar Meanwhile...
-**Aug. 13th, 2010**, Rob kicked off the Ant build script. Even though it’s difficult to introduce Ant, Java and XML to front-end developers, the build script was extremely important. The build script was created with the ySlow and PageSpeed guidelines in mind. Ant was/is the proper solution.
+**Aug. 13th, 2010**, Rob kicked off the Ant build script. Even though it’s difficult to introduce Ant, Java and XML to front-end developers, the build script was extremely important. The build script was created with the ySlow and PageSpeed guidelines in mind. Ant was the proper solution.
 
 Shi Chuan starts to <a href="https://github.com/h5bp/html5-boilerplate/commit/e10e662a48f51486ca10e56180e21be832aa47d9">contribute</a>.
 
 ###A Mobile Home...
-**Dec 16, 2010** Mobile Boilerplate launched - shichuan/mobile-html5boilerplate
+**Dec 16, 2010** [Mobile Boilerplate](http://h5bp.com/mobile) launched 
 
-###To infinty and Beyond...
+###To infinity and Beyond...
 Since the launch, the growth has been linear.
-<a href="http://www.unilever.com/">Unilever</a> was a major early adopter (where’s the pink bro?), and Twitter’s use in 2010 was huge as well. Because the BP is a starting point, the project didn’t start showing up in the wild for a few months after the initial release. Many sites, which were currently in production, couldn't start over and implement the BP after it launched. But soon, <a href="https://github.com/h5bp/html5-boilerplate/wiki/Sites-using-the-boilerplate">oodles of sites</a> jumped on board.
+<a href="http://www.unilever.com/">Unilever</a> was a major early adopter (where’s the pink bro?), and Twitter’s use in 2010 was huge as well. Because the BP is a starting point, the project didn’t start showing up in the wild for a few months after the initial release. Many sites, which were currently in production, couldn't start over and implement the BP after it launched. But soon, <a href="http://html5boilerplate.tumblr.com/">oodles of sites</a> jumped on board.
 
 As soon as it shipped people began contributing and reporting bugs here and there. GitHub FTW. Steadily The project climbed to the #4 most watched on GitHub. Since the release of Twitter Bootstrap, HTML5BP has settled at #5.
 
-###Y U SO BIG BRO...
-People are concerned with the size of the project. A huge justification for the file size is the knowledge you gain from reading through all of the content. Level up bro, and from that point you can use the "Customize Boilerplate" (100% Hipster) download option to pick and choose your desired content.
