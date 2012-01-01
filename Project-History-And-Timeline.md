@@ -71,4 +71,4 @@ As soon as it shipped people began contributing and reporting bugs here and ther
 
 <hr>
 
-_This doc was primarily written by Tony J Camp based on [issue 844](https://github.com/h5bp/html5-boilerplate/issues/844). Original notes here](http://piratepad.net/qS4UQzl2zD)._
+_This doc was primarily written by Tony J Camp based on [issue 844](https://github.com/h5bp/html5-boilerplate/issues/844). [Original notes here](http://piratepad.net/qS4UQzl2zD)._
