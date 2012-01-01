@@ -66,3 +66,9 @@ Since the launch, the growth has been linear.
 <a href="http://www.unilever.com/">Unilever</a> was a major early adopter (where’s the pink bro?), and Twitter’s use in 2010 was huge as well. Because the BP is a starting point, the project didn’t start showing up in the wild for a few months after the initial release. Many sites, which were currently in production, couldn't start over and implement the BP after it launched. But soon, <a href="http://html5boilerplate.tumblr.com/">oodles of sites</a> jumped on board.
 
 As soon as it shipped people began contributing and reporting bugs here and there. GitHub FTW. Steadily The project climbed to the #4 most watched on GitHub. Since the release of Twitter Bootstrap, HTML5BP has settled at #5.
+
+
+
+<hr>
+
+_This doc was primarily written by Tony J Camp based on [issue 844](https://github.com/h5bp/html5-boilerplate/issues/844). Original notes here](http://piratepad.net/qS4UQzl2zD)._
