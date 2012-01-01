@@ -24,6 +24,8 @@ On **Mar 20, 2010**, Divya made the <a href="https://gist.github.com/a5acef7fc2d
 
 > “*Some sort of whimsy needs to be a part of every project.* But, it’s a bit tricky on a project that will be used by everyone, so the text selection color is a perfect spot for this” - Paul
 
+Paul also gave an early tease about the project to Rey Bango [in an interview](http://blog.reybango.com/2010/05/14/video-interviews-the-yayquery-crew-and-paul-irish-of-the-jquery-team/) (skip to 3:15 of the Paul video). Intrigue! 
+
 ###It’s Never Too Early...
 ![wassup sass](http://paulirish.com/i/ba2700.png)
 
@@ -64,4 +66,3 @@ Since the launch, the growth has been linear.
 <a href="http://www.unilever.com/">Unilever</a> was a major early adopter (where’s the pink bro?), and Twitter’s use in 2010 was huge as well. Because the BP is a starting point, the project didn’t start showing up in the wild for a few months after the initial release. Many sites, which were currently in production, couldn't start over and implement the BP after it launched. But soon, <a href="http://html5boilerplate.tumblr.com/">oodles of sites</a> jumped on board.
 
 As soon as it shipped people began contributing and reporting bugs here and there. GitHub FTW. Steadily The project climbed to the #4 most watched on GitHub. Since the release of Twitter Bootstrap, HTML5BP has settled at #5.
-
