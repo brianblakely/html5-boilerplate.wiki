@@ -12,7 +12,7 @@ The boilerplate was started with the above quote in mind. While at IsoBar / Mole
 
 The IsoBar / Molecular Standards Doc started in summer of 2009. Work continued throughout the year. On **April 30th, 2010**, it drops to the public, <a href="http://na.isobar.com/2010/our-front-end-development-best-practices/">original post</a>. Feedback was ridic and a lot of people started adopting / following the guidelines laid out in this doc.
 
-“Ongoing feedback was great (filling in a little bit since Paul left right after it launched) It was the #1 page on the isobar site forever and would make the rounds once every couple of months with a huge traffic spike as new people discovered it. It was actually very cool to have people come in for interviews and want to work with us because they'd seen the standards doc.” - Rob Larsen
+> “Ongoing feedback was great (filling in a little bit since Paul left right after it launched) It was the #1 page on the isobar site forever and would make the rounds once every couple of months with a huge traffic spike as new people discovered it. It was actually very cool to have people come in for interviews and want to work with us because they'd seen the standards doc.” - Rob Larsen
 
 ###Meanwhile... 
 The HTML5BP was started in **Jan 2010** under the name "<a href="http://paulirish.com/i/d96e60.png">frontend-pro-template</a>". Divya Manian and Paul meet during SXSW at Halcyon (the coffee shop with s'mores). This was the first time they met in person to discuss the project, brainstorming was continued back and forth over IM.
