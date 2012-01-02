@@ -23,7 +23,7 @@ When the response is received, it's injected into the page by setting the text o
 The script is loaded via an iframe. The external script's code is put inside an HTML document, and that HTML document is loaded as an iframe. This succeeds in loading the scripts in parallel, but, similar to the XHR techniques, execution order is not preserved. Therefore, the inlined code is executed before the external script finishes downloading. <a href="http://stevesouders.com/cuzillion/?ex=10012&title=Script+in+Iframe">Demo</a>
 
 ###Script DOM Element
-This technique succeeds in loading the scripts in parallel across all major browsers, but the execution order is preserved only in Firefox and Opera. In other browsers, an undefined symbol error occurs because the inlined code references EFWS, which isn't yet defined. <a href="http://stevesouders.com/cuzillion/?ex=10010&title=Script+Dom+Element">Demo</a>
+This technique succeeds in loading the scripts in parallel across all major browsers, but the execution order is preserved only in Firefox and Opera. In other browsers, an undefined symbol error cocurs because the inlined code references EFWS, which isn't yet defined. <a href="http://stevesouders.com/cuzillion/?ex=10010&title=Script+Dom+Element">Demo</a>
 
 ###Script Defer
 The DEFER attribute is part of the HTML 4 specification, but it is only supported in IE, and even there execution order is not preserved, resulting in undefined symbol errors. In other browsers, it will have no effect and the external script will still block downloads and rendering in the page. <a href="http://stevesouders.com/cuzillion/?ex=10013&title=Script+Defer">Demo</a>
