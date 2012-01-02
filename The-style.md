@@ -194,7 +194,7 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 
 * `vertical-align: top` : Improves readability and alignment in all browsers when accompanied by `label` text.
 
-* `resize: vertical` : Allow only vertical resizing to prevent instances when trying to resize a textarea accidently results in it being resized horizontally over adjacent content.
+* `resize: vertical` : Allow only vertical resizing to prevent instances when trying to resize a textarea accidentally results in it being resized horizontally over adjacent content.
 
 ## Tables
 
