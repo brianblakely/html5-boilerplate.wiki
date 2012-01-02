@@ -57,10 +57,9 @@ Here are some useful advices how you can make your project with HTML5 Boilerplat
 * If you can, implement raw DEFLATE compression instead of GZIP; DEFLATE is faster and always results in a smaller output. [Deflate compression browser compatibility and advantages over GZIP](http://stackoverflow.com/questions/1574168/deflate-compression-browser-compatibility-and-advantages-over-gzip). (Note: Apache's `mod_deflate` outputs GZIP)
 * Using trailing-slash-redirects [[Proper usage of trailing slash redirects]]
 * Avoid development/stage websites "leaking" into SERPs (search engine results page) by [implementing X-Robots-tag headers](https://github.com/h5bp/html5-boilerplate/issues/804)
-* If you aren't using a CMS/Blogging System (i.e. Drupal, Wordpress etc.) then create a custom rewrite rule to strip your directory files of their extensions. This allows users to be directed by name rather then having to add the file extension withing the URL address in complete SUPER SEXY HTML5 Boilerplate fashion. 
-( NEW DEFAULT => www.mysite.com/thefile OLD DEFAULT => www.mysite.com/thefile.html) 
-Apache Server Rewrite Tutorial => http://blog.grayghostvisuals.com/apache-server/file-extension-rewrite-apach
-Apache Project Documentation = >http://httpd.apache.org/docs/2.2/rewrite
+* If you aren't using a <em>CMS/Blogging System</em>(i.e. Drupal, Wordpress etc.) then why not create a <strong>custom rewrite rule</strong> to strip your directory files of their extensions. This allows users to be directed by name rather then having to add the file extension within the URL address in complete SUPER SEXY HTML5 Boilerplate fashion.<br /> 
+<a rel="external" href="http://httpd.apache.org/docs/2.2/rewrite">Apache Project URL Rewrite Documentation</a><br />
+<a rel="external" href="http://blog.grayghostvisuals.com/apache-server/file-extension-rewrite-apache">Apache Server URL Rewrite Tutorial</a>
 
 
 ## Misc ##
