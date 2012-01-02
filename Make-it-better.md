@@ -24,7 +24,7 @@ Here are some useful advices how you can make your project with HTML5 Boilerplat
 * [Fieldset nested in a list item bug in Firefox](http://snook.ca/archives/html_and_css/fieldset-nested-list-item-bug) - description, test case and fix.
 * Style input placeholders with [vendor-prefixed extensions](http://stackoverflow.com/questions/2610497/change-an-inputs-html5-placeholder-color-with-css)
 * If `hr` has a width, make sure you have `text-align: left` also set for consistent rendering across all browsers. IE8 renders the `hr` in the center while others align it to the left. (see [#297](https://github.com/h5bp/html5-boilerplate/issues/297))
-* Consider less visually intese colors for text selection when the [window is inactive](http://css-tricks.com/window-inactive-styling/).
+* Consider less visually intense colors for text selection when the [window is inactive](http://css-tricks.com/window-inactive-styling/).
 * If you're building a web app you may want [native style momentum scrolling in iOS5](http://johanbrook.com/browsers/native-momentum-scrolling-ios-5/) using `-webkit-overflow-scrolling: touch`.
 * Using `text-decoration: underline;` for anchors cause some issues specially for languages that have dots under some letters. Use `border-bottom: 1px solid currentcolor;` in such cases. Note: consider that `text-shadow` does not effect borders.
 * You can add `hyphen` to hyphenate your text, [read more here](http://drublic.de/blog/css3-auto-hyphenation-for-text-elements/)
