@@ -1,7 +1,7 @@
 ## Sometime in 2009
 ##"Wouldn't it be great if we created a document that would be the starting point for developers?"
 
-The boilerplate was started with the above quote in mind. While at IsoBar / Molecular, Paul Irish began combining frequently copied and pasted chunks of code into a single document. The document would consist of basic, low level snippets to be used on upcoming projects. It began building on top of itself throughout each new project. This document was being created around the same time as the IsoBar Best Practices.
+The boilerplate was started with the above quote in mind. While at Isobar / Molecular, Paul Irish began combining frequently copied and pasted chunks of code into a single document. The document would consist of basic, low level snippets to be used on upcoming projects. It began building on top of itself throughout each new project. This document was being created around the same time as the Isobar Best Practices.
 
 ###But first...
 
@@ -10,7 +10,7 @@ The boilerplate was started with the above quote in mind. While at IsoBar / Mole
 </a>
 
 
-The IsoBar / Molecular Standards Doc started in summer of 2009. Work continued throughout the year. On **April 30th, 2010**, it drops to the public, <a href="http://na.isobar.com/2010/our-front-end-development-best-practices/">original post</a>. Feedback was ridic and a lot of people started adopting / following the guidelines laid out in this doc.
+The Isobar / Molecular Standards Doc started in summer of 2009. Work continued throughout the year. On **April 30th, 2010**, it drops to the public, <a href="http://na.isobar.com/2010/our-front-end-development-best-practices/">original post</a>. Feedback was ridic and a lot of people started adopting / following the guidelines laid out in this doc.
 
 > “Ongoing feedback was great (filling in a little bit since Paul left right after it launched) It was the #1 page on the isobar site forever and would make the rounds once every couple of months with a huge traffic spike as new people discovered it. It was actually very cool to have people come in for interviews and want to work with us because they'd seen the standards doc.” - Rob Larsen
 
@@ -41,7 +41,7 @@ Some of the names for the project that didn’t make the cut:
 
 Paul came up with the name HTML5 Boilerplate in the car on the way to his parents house. The project isn’t truly a “boilerplate”. A boilerplate is the bare minimum amount of code needed for a project. HTML5BP isn’t the bare minimum. Oh wells. If you're reading this, you aint mad bro.
 
-**June 2010** Paul leaves IsoBar and heads to a little startup called Google.
+**June 2010** Paul leaves Isobar and heads to a little startup called Google.
 
 **July 6, 2010** the project name is officially changed to <a href="https://github.com/h5bp/html5-boilerplate/commit/5ac7c670f99d50c51ce2ac97819d6af0ff0e6e07">HTML5 Boilerplate</a>
 
