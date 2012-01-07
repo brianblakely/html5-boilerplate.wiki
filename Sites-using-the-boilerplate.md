@@ -27,7 +27,7 @@
 * [[Ben the Bodyguard |http://benthebodyguard.com/]] 
 * [[Betterfly|http://betterfly.com]]
 * [[BrowsingBetter |http://browsingbetter.com/]] - Educating users to ditch IE
-* [[Bent Bracke|http://www.bracke.dk/]]
+* [[Bent Bracke|http://bracke.dk/]]
 
 ### C
 
