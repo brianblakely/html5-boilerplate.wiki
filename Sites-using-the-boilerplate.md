@@ -21,6 +21,7 @@
 
 ### B
 
+* [[BitSHOK - Web Design | http://www.bitshok.net]] - Web Design & Web Development services.
 * [[BAE Systems - Astute Class Submarines | http://www.astuteclass.com/]] - A BAE Systems information microsite for the Astute Class Nuclear Submarine
 * [[Banksimple|http://banksimple.com]]
 * [[Barack Obama|http://www.barackobama.com/]] - Official website of Barack Obama
