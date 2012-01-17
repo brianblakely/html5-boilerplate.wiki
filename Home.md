@@ -120,7 +120,7 @@
 * [[Zend Frameword + HTML 5 Boilerplate | http://chrisoconnell.github.com/HTML5Boilerplate-ZF-edition/]] : Bringing the awesome-ness of HTML5 Boilerplate and the Zend Framework together!
 
 
-### HTML5 Boilerplate themes for Wordpress
+### HTML5 Boilerplate themes for WordPress
 
 * [[Annex Theme | https://github.com/asuh/Annex]]. Wordpress annexed HTML5 Boilerplate theme, featuring Twenty Eleven and Boilerplate themes.
 
@@ -136,7 +136,7 @@
 
 * [[HTML5 Boilerplate Wordpress Theme | https://github.com/jayroh/html5_boilerplate_wordpress]]. Theme built with Compass and the Susy Grid Framework.
 
-* [[Roots Theme | http://www.rootstheme.com/]]. Based on HTML5 Boilerplate, Blueprint CSS (or 960.gs) and Starkers.
+* [[Roots Theme | http://rootstheme.com/]]. Starting theme based on HTML5 Boilerplate and CSS frameworks, [regularly updated](https://github.com/retlehs/roots/) with H5BP changes.
 
 * [[Thematic HTML5Boilerplate Theme | http://github.com/sams/Thematic-html5boilerplate]]. A Thematic theme for Wordpress using the goodness of HTML5 Boilerplate.
 
