@@ -5,7 +5,7 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 * Use a script loader like [yepnope.js](http://github.com/SlexAxton/yepnope.js) in combo with your [HTML5 polyfills](http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills) to bring the future to all browsers.
  - yepnope.js is already part of Modernizr. So you can use it right away.
 * [Tell your users to Enable JavaScript](https://github.com/h5bp/html5-boilerplate/issues/115/#issuecomment-439219) (maybe with a link to [enable-javascript.com](http://enable-javascript.com/))
-* [Simulate link printing in IE with JS](http://beckelman.net/post/2009/02/16/Use-jQuery-to-Show-a-Linke28099s-Address-After-its-Text-When-Printing-In-IE6-and-IE7.aspx)
+* [Simulate link printing in IE with JS](http://beckelman.net/2009/02/16/use-jquery-to-show-a-links-address-after-its-text-when-printing-in-ie6-and-ie7/)
 * Kick off your page-specific javascript [based on your markup](http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/).
 
 
