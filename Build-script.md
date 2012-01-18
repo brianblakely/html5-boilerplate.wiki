@@ -155,6 +155,21 @@ To solve this issue, you could use the syntax below:
 file.exclude = **/*.scss
 ```
 
+#### Support for Modules
+The build script by default will concatenate and compress all the Javascript not in the libs folder and mangle the name for cache-busting purposes.  This is a really great thing.  But what if you are using a lot of Javascript, such as with a client-side framework like Backbone or Knockout, for example?  These frameworks can cause you to write a LOT of Javascript, much of it page or module-specific.  In this case it is less desirable to concatenate and compress all that code into the mother-of-all-Javascirpt files.  It would be great if there was something slightly more granular between all-in-on and individual files.  This is where modules come in.
+
+To be clear, "modules" in this context are just a packaging term--not a true module in the sense that a tool like require.js would define them. 
+
+If you create a /js/modules directory in your project you can put any modular Javascript in there you wish.  Then the build script will minify all the Javascript in the modules directory and name-mangle the directory (but not the files inside) for cache busting, so you can have any substructure in the modules directory you wish.
+
+To reference script in the modules directory in your HTML you'll need to include lines like this:
+
+<script defer src="js/modules/sample_module.js"></script>
+
+Just like the build script modifies references to script.js and style.css, build will also modify these module references to something like this:
+
+<script defer src="js/69db2Qrt/sample_module.js"></script>
+
 #### Running JSHint and JSLint
 Optionally, you can have the build script run your JavaScript files through JSHint or JSLint to help detect errors or potential problems. This is not necessary for any of the other build options, and build failure when running these targets only means that errors were found during the quality check. To run, simply specify one of the following:
 
