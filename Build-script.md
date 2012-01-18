@@ -163,12 +163,13 @@ To be clear, "modules" in this context are just a packaging term--not a true mod
 If you create a /js/modules directory in your project you can put any modular Javascript in there you wish.  Then the build script will minify all the Javascript in the modules directory and name-mangle the directory (but not the files inside) for cache busting, so you can have any substructure in the modules directory you wish.
 
 To reference script in the modules directory in your HTML you'll need to include lines like this:
-
+```
 <script defer src="js/modules/sample_module.js"></script>
-
+```
 Just like the build script modifies references to script.js and style.css, build will also modify these module references to something like this:
-
+```
 <script defer src="js/69db2Qrt/sample_module.js"></script>
+```
 
 #### Running JSHint and JSLint
 Optionally, you can have the build script run your JavaScript files through JSHint or JSLint to help detect errors or potential problems. This is not necessary for any of the other build options, and build failure when running these targets only means that errors were found during the quality check. To run, simply specify one of the following:
