@@ -12,7 +12,7 @@ Read on for a detailed look at each part of the CSS.
 
 * Set `display: inline-block` for HTML5 inline-block elements in browsers that treat them as inline elements. Include the IE6/7 inline-block hack: `*display: inline; *zoom: 1`.
 
-* `audio:not([controls]) { display: none }` : Ensures that `audio` elements without controls remain hidden in modern browsers than have native support for `audio`. Chrome and IE9 do not seem to need this re-hiding of control-less `audio` as they seem to always hide them, irrespective of what you do in the CSS.
+* `audio:not([controls]) { display: none }` : Ensures that `audio` elements without controls remain hidden in modern browsers that have native support for `audio`. Chrome and IE9 do not seem to need this re-hiding of control-less `audio` as they seem to always hide them, regardless of what you do in the CSS.
 
 * `[hidden] { display: none }` : Adds support for the `[hidden]` attribute in legacy browsers (with attribute selector support) that do not include it in their UA stylesheet.
 
@@ -23,7 +23,7 @@ Read on for a detailed look at each part of the CSS.
 
 * `font-size: 100%` : Corrects an IE6/7 bug where text is resized to much greater sizes than normal when the body font-size is set using `em` units. [[More info|http://clagnut.com/blog/348/#c790]]
 
-* `overflow-y: scroll` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar irrespective of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages.
+* `overflow-y: scroll` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar regardless of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages.
 
 * `-webkit-text-size-adjust: 100%` : Prevents iOS text size adjust after orientation change, without disabling user zoom...unlike `none`. [[Source|http://www.456bereastreet.com/archive/201012/controlling_text_size_in_safari_for_ios_without_disabling_user_zoom/]]
 
