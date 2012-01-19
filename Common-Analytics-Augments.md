@@ -61,3 +61,26 @@ or minified version (255 bytes):
 (function(a){var b,c=function(b){var c=a.document.createElement("a");return c.href=b,c};a.onerror=function(d,e,f){var g=c(e).hostname;_gaq.push(["_trackEvent",(g==a.location.hostname||g==b||g==""?"":"external ")+"error",d,e+" LINE: "+f,b,b,!0])}})(window)
 ```
 
+## Track page scrool 
+
+All you need is to add where `_gaq` defined:
+
+```javascript
+$(function(){
+  var isDuplicateScrollEvent,
+    scrollTimeStart = new Date,
+    $window = $(window),
+    $document = $(document),
+    scrollPercent;
+  $window.scroll(function(){
+    scrollPercent = Math.round(100*($window.height() + $window.scrollTop())/$document.height());
+      if (scrollPercent > 90 && !isDuplicateScrollEvent) { //page scrooled to 90%
+        isDuplicateScrollEvent = 1;
+        _gaq.push(['_trackEvent', 'scrool', 
+          'Window: ' + $window.height() + 'px; Document: ' + $window.height() + 'px; Time: ' + Math.round((new Date - scrollTimeStart )/1000,1) + 's',
+          undefined, undefined, true
+        ]);
+      }
+    }); 
+});
+```
