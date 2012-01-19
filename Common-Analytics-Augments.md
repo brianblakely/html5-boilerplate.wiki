@@ -77,7 +77,7 @@ $(function(){
       if (scrollPercent > 90 && !isDuplicateScrollEvent) { //page scrooled to 90%
         isDuplicateScrollEvent = 1;
         _gaq.push(['_trackEvent', 'scrool', 
-          'Window: ' + $window.height() + 'px; Document: ' + $window.height() + 'px; Time: ' + Math.round((new Date - scrollTimeStart )/1000,1) + 's',
+          'Window: ' + $window.height() + 'px; Document: ' + $document.height() + 'px; Time: ' + Math.round((new Date - scrollTimeStart )/1000,1) + 's',
           undefined, undefined, true
         ]);
       }
