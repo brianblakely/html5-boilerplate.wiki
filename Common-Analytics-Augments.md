@@ -31,3 +31,33 @@ if (typeof _gaq !== "undefined" && _gaq !== null) {
   });
 }
 ```
+
+## Track javascript errors in Google Analytics
+
+All you need is to add where `_gaq` defined:
+
+```javascript
+(function(window){
+  var undefined, 
+    link = function (href) {
+      var a = window.document.createElement('a');
+      a.href = href;
+      return a;
+    };
+  window.onerror = function (message, file, row) {
+    var host = link(file).hostname;
+    _gaq.push([
+      '_trackEvent',
+      (host == window.location.hostname || host == undefined || host == '' ? '' : 'external ') + 'error',
+      message, file + ' LINE: ' + row, undefined, undefined, true
+    ]);
+  };
+}(window));
+```
+
+or minified version (255 bytes):
+
+```javascript
+(function(a){var b,c=function(b){var c=a.document.createElement("a");return c.href=b,c};a.onerror=function(d,e,f){var g=c(e).hostname;_gaq.push(["_trackEvent",(g==a.location.hostname||g==b||g==""?"":"external ")+"error",d,e+" LINE: "+f,b,b,!0])}})(window)
+```
+
