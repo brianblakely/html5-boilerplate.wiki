@@ -162,7 +162,7 @@ So by default, the build script puts most of your code in this single, huge Java
 
 For example a travel web site written with Backbone.js might have a page to show hotel listings, and have some Javascript like this for the page:
 
-```
+```shell
 SrchResultsModel.js  -- data model for search results
 SrchResultsRouter.js -- a router-dispatcher for navigation or hash events
 SrchResultsView.js   -- render and manage some HTML display
@@ -170,7 +170,7 @@ SrchResultsView.js   -- render and manage some HTML display
 
 This code in turn might represent one panel (the search results) of a larger page, which might include other components such as a panel showing weekly specials, a small survey form, and the overall page "frame".  Each of these elements could very well each have multiple Javascript files.
 
-```
+```shell
 SpecialsModel.js        SurveyModel.js          FrameModel.js
 SpecialsRouter.js       SurveyRouter.js         FrameRouter.js
 SpecialsView.js         SurveyView.js           FrameView.js
@@ -178,7 +178,7 @@ SpecialsView.js         SurveyView.js           FrameView.js
 
 Maybe for your project it makes sense to tie each of these components' files into one-per-component, leaving you with:
 
-```
+```shell
 SrchResults.js     Specials.js     Survey.js    Frame.js
 ```
 
@@ -186,7 +186,7 @@ That's not bad, but let's say for the sake of argument that these 4 files are on
 
 Enter the /js/modules directory.  (To be clear, "modules" in this context is just a packaging term--not a true module in the sense that a tool like require.js would define them.)  The intent of the /js/modules directory is to hold files that will be minified by the build script, but not concatenated together, allowing you some additional granularity.  So for our example above I might create a directory structure like this:
 
-```
+```shell
 /js/modules/components/Survey.js
 /js/modules/components/Specials.js
 /js/modules/components/SrchResults.js
@@ -195,19 +195,19 @@ Enter the /js/modules directory.  (To be clear, "modules" in this context is jus
 
 The organization under /js/modules is purely arbitrary.  When the build script runs, everything works as usual _except_ that files in the new /js/modules directory will be minified but otherwise be left alone.  The /js/modules directory name will be name-mangled for cache-busting purposes for the reasons described above.  By default script.js and style.css get the same treatment by the build script, so this is merely extending the idea to the /js/modules directory.  After running the build script you might see something like this in your publish directory:
 
-```
+```shell
 /js/69db2Qrt
 ```
 
 Ok so now that you have put your module Javascript code in /js/modules, you'll use it as any other Javascript file in your HTML pages:
  
-```
+```html
 <script defer src="js/modules/sample_module.js"></script>
 ```
 
 The build script modifies references to the /js/modules directory just like it does for script.js and style.css.  It might look something like this after running build:
 
-```
+```html
 <script defer src="js/69db2Qrt/sample_module.js"></script>
 ```
 
