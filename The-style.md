@@ -164,6 +164,8 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 
 * `padding: 0` : Corrects excess space around these inputs in IE8/9 and matches Firefox's UA style sheet setting of padding: 0 !important. However, this does not effect the excess space in IE6/7.
 
+* `*width: 13px; *height: 13px;` : Corrects excess space around these inputs in IE7.
+
 ### input[type="search"] {}
 
 * `-webkit-appearance: textfield` : Addresses appearance set to `searchfield` in Safari 5 and Chrome, without removing the benefits of search inputs (e.g. showing past searches).
