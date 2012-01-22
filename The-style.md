@@ -23,10 +23,11 @@ Read on for a detailed look at each part of the CSS.
 
 * `font-size: 100%` : Corrects an IE6/7 bug where text is resized to much greater sizes than normal when the body font-size is set using `em` units. [[More info|http://clagnut.com/blog/348/#c790]]
 
-* `overflow-y: scroll` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar regardless of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages.
-
 * `-webkit-text-size-adjust: 100%` : Prevents iOS text size adjust after orientation change, without disabling user zoom...unlike `none`. [[Source|http://www.456bereastreet.com/archive/201012/controlling_text_size_in_safari_for_ios_without_disabling_user_zoom/]]
 
+**N.B.** *The following style is no longer included by default due to problems that can arise in Firefox when combined with JS plugins (like modals or drag-and-drop UIs) that rely on viewport dimension calculations.*
+
+* [optional] `overflow-y: scroll` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar regardless of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages. 
 
 ### body 
 
@@ -135,6 +136,8 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 * `*margin-left: -7px` : Corrects alignment displayed oddly in IE6/7.
 
 * `padding: 0` : Since we've removed the `fieldset` border, margin, and padding, we remove the default padding on `legend` to avoid unwanted horizontal whitespace.
+
+* `white-space: normal` : Allow text to wrap in Firefox 3.6
 
 ### button, input, select, textarea
 
