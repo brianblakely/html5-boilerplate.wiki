@@ -185,9 +185,9 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 
 * `box-sizing: content-box` : Future-proofing.
 
-### input[type="search"]::-webkit-search-decoration {}
+### input[type="search"]::-webkit-search-decoration, input[type="search"]::-webkit-search-cancel-button {}
 
-* `-webkit-appearance: none` : Remove excess inner padding that appears in Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`.
+* `-webkit-appearance: none` : Remove excess inner padding that appears in Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`. Remove the cancel button.
 
 ### button::-moz-focus-inner, input::-moz-focus-inner {}
 
