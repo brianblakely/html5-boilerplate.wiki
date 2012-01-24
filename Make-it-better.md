@@ -1,7 +1,8 @@
-# Make your H5BP-project better #
+# Make your H5BP-project better
+
 Here is some useful advice for how you can make your project with HTML5 Boilerplate even better. We don't want to include it as it does not fit for everyone and is more like an addition.
 
-## JS ##
+## JS
 * Use a script loader like [yepnope.js](http://github.com/SlexAxton/yepnope.js) in combo with your [HTML5 polyfills](http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills) to bring the future to all browsers.
  - yepnope.js is already part of Modernizr. So you can use it right away.
 * [Tell your users to Enable JavaScript](https://github.com/h5bp/html5-boilerplate/issues/115/#issuecomment-439219) (maybe with a link to [enable-javascript.com](http://enable-javascript.com/))
@@ -9,7 +10,7 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 * Kick off your page-specific javascript [based on your markup](http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/).
 
 
-## CSS ##
+## CSS
 * Consider [CSS3please.com](http://css3please.com) to assist in writing CSS3
 * Use [css3pie.com](http://css3pie.com/) as a CSS3 polyfill
 * Read some [CSS Spriting tips](http://blog.mozilla.com/webdev/2009/03/27/css-spriting-tips) or use [Lemonade](http://www.hagenburger.net/BLOG/Lemonade-CSS-Sprites-for-Sass-Compass.html) if you are using [Sass](http://sass-lang.com)
@@ -31,7 +32,7 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 * Consider [not setting :hover states for touch devices](https://gist.github.com/1275792)
 
 
-## HTML ##
+## HTML
 * Use [HTML5 polyfills](http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills)
 * Learn HTML5 elements better: [HTML5 Doctor Glossary](http://html5doctor.com/element-index/) and [Dive Into HTML5 : semantic elements](http://diveintohtml5.info/semantics.html#new-elements)
 * You can use the [body element as a wrapper](http://camendesign.com/code/developpeurs_sans_frontieres), so you don't need to use a div#container.
@@ -40,7 +41,7 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 *  Use [Microformats](http://microformats.org/wiki/Main_Page) (via [microdata](http://microformats.org/wiki/microdata)) for optimum search results [visibility](http://googlewebmastercentral.blogspot.com/2009/05/introducing-rich-snippets.html)
 
 
-### Head ###
+### Head
 * [More `meta` tag tracks for your `<head>`](http://gist.github.com/581868)
 * if you're a photo gallery site you might want this for ie6 to not show that stupid thing on &lt;img> tags:
 
@@ -53,14 +54,14 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 * Use `table-layout: fixed` to make [large tables render faster](http://eriwen.com/css/use-the-table-layout-css-property-to-speed-up-table-rendering/)
 
 
-## .htaccess ##
+## .htaccess
 * If you can, implement raw DEFLATE compression instead of GZIP; DEFLATE is faster and always results in a smaller output. [Deflate compression browser compatibility and advantages over GZIP](http://stackoverflow.com/questions/1574168/deflate-compression-browser-compatibility-and-advantages-over-gzip). (Note: Apache's `mod_deflate` outputs GZIP)
 * Using trailing-slash-redirects [[Proper usage of trailing slash redirects]]
 * Avoid development/stage websites "leaking" into SERPs (search engine results page) by [implementing X-Robots-tag headers](https://github.com/h5bp/html5-boilerplate/issues/804)
 * If you aren't using a <em>CMS/Blogging System</em>(i.e. Drupal, Wordpress etc.) then why not create a <strong>custom rewrite rule</strong> to strip your directory files of their extensions. This allows users to be directed by name rather then having to add the file extension within the URL address in complete SUPER SEXY HTML5 Boilerplate fashion. <a rel="external" href="http://httpd.apache.org/docs/2.2/rewrite">Apache Project URL Rewrite Documentation</a>, <a rel="external" href="http://blog.grayghostvisuals.com/apache-server/file-extension-rewrite-apache">Apache Server URL Rewrite Tutorial</a>
 
 
-## Misc ##
+## Misc
 * Use Google's recommendations for SEO: [the Google SEO Starter Guide](http://googlewebmastercentral.blogspot.com/2008/11/googles-seo-starter-guide.html)
 * Dig into the new [link relations](http://blog.whatwg.org/the-road-to-html-5-link-relations)
 
