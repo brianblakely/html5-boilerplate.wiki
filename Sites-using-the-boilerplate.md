@@ -187,6 +187,7 @@
 * [[Waiter On The Way |http://www.waiterontheway.biz]] - Meal delivery service
 * [[Web Designer Wall|http://webdesignerwall.com]] - Design Trends and Tutorials
 * [[WebKit Clock|http://onotakehiko.com/webkitclock/]] - World clock made entirely using modern web technologies
+* [[Well Crafted |http://www.wellcrafted.is]] - A simple, customizable portfolio.
 * [[Who Dribbled? |http://www.whodribbled.com/]]
 
 ### Y
