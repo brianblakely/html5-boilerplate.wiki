@@ -22,6 +22,8 @@ This wiki guides you through all the features included in the HTML5 Boilerplate 
 
 * [[crossdomain.xml]] - What it's used for and why.
 
+* [[createproject.sh]] - Automate the creation of new H5BP-based projects.
+
 * .[[htaccess]] - The Apache web server config.
 
 
