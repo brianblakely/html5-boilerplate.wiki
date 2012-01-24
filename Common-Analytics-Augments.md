@@ -61,7 +61,7 @@ or minified version (255 bytes):
 (function(a){var b,c=function(b){var c=a.document.createElement("a");return c.href=b,c};a.onerror=function(d,e,f){var g=c(e).hostname;_gaq.push(["_trackEvent",(g==a.location.hostname||g==b||g==""?"":"external ")+"error",d,e+" LINE: "+f,b,b,!0])}})(window)
 ```
 
-## Track page scrool 
+## Track page scroll 
 
 All you need is to add where `_gaq` defined:
 
