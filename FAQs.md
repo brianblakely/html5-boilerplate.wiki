@@ -129,3 +129,5 @@ Yes of course. We see no reason for conflict.
 
 ## If I have Joomla, how do I integrate boilerplate with it?
 Have a look at this article about [starting with Joomla and HTML5 Boilerplate](http://beautyindesign.com/blog/joomla-1-5-html5-template-starting-point/).
+
+## Why limit "www" suppression to only http (and exclude https)?
