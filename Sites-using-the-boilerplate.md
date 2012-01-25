@@ -155,6 +155,7 @@
 
 * [[Sally Hansen|http://www.sallyhansen.com/]] - Drupal based multi-lingual site for COTY
 * [[Satellite Voices|http://www.satellitevoices.com]]
+* [[Select Interactive|http://www.select-interactive.com]] - Web Development Company
 * [[Sidekick Studios|http://www.sidekickstudios.net/]]
 * [[Singapore Company Incorporation|http://www.servolve.com/]] - Servolve - Singapore Company Incorporation and Business Portal
 * [[Spotalike|http://www.spotalike.com]] - Name a track and get a Spotify playlist with similar songs, according to Last.fm
