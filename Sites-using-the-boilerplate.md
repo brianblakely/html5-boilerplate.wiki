@@ -144,6 +144,7 @@
 
 ### R
 
+* [[Racing Green|http://www.racinggreen.co.uk]] - Contemporary British men's designer clothing
 * [[Radio Sarajevo | http://radiosarajevo.ba/]] - News portal for a Sarajevo radio station.
 * [[Radisson Blu|http://design.radissonblu.com]] - Find the hotel that speaks to your sense of style
 * [[RailsInstaller|http://railsinstaller.org/]]
@@ -159,6 +160,7 @@
 * [[Spotalike|http://www.spotalike.com]] - Name a track and get a Spotify playlist with similar songs, according to Last.fm
 * [[Solo|http://www.thrivesolo.com/]] - Project management for the modern freelancer
 * [[Stafford &amp; Rural Homes | http://www.sarh.co.uk/]] - Website for a UK-based Housing Association
+* [[Suit Direct|http://www.suitdirect.co.uk]] - Men's designer suits
 * [[SUNY Adirondack|http://www.sunyacc.edu]] - Drupal based website for community college
 * [[Sutra.ba|http://www.sutra.ba/]] - Bosnian news portal
 
@@ -192,4 +194,5 @@
 
 ### Y
 
+* [[Yours Clothing|http://www.yoursclothing.co.uk/]] - Leading retailer of plus size women's clothingk
 * [[Yves Larock|http://www.yveslarock.com/]] - website of international superstar DJ Yves Larock
