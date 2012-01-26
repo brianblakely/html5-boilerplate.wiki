@@ -2,7 +2,7 @@
 
 * [[&lt;head&gt; Tips|head-Tips]] - Helpful things to keep in your `<head>`.
 
-* [[Experimental features|Experimental]] - Experimental boilerplate stuff you can try out.
+* [[Experimental features|experimental]] - Experimental boilerplate stuff you can try out.
 
 * [[Make it better]] - Tips and techniques to make it better.
 

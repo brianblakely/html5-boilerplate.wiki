@@ -2,9 +2,9 @@
 
 * [[List of commonly installed fonts in different devices]]
 
-* [[Internationalization tips]] - Things to watch out for when using languages other than English.
+* [[Internationalization tips|internationalization]] - Things to watch out for when using languages other than English.
 
-* [[Security]] - Always try to nail down your installation 
+* [[Security|security]] - Always try to nail down your installation 
 
 * [Reference Sheet for Mobile Platforms](https://github.com/h5bp/mobile-boilerplate/wiki/Mobile-Matrices)
 
