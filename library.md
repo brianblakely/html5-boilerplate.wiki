@@ -1,14 +1,42 @@
 # Better web development
 
+## HTML
+
+* Learn HTML5 elements better: [HTML5 Doctor Glossary](http://html5doctor.com/element-index/) and [Dive Into HTML5 : semantic elements](http://diveintohtml5.info/semantics.html#new-elements)
+
+
+## CSS
+
+* [Color considerations for printing](http://www.merttol.com/articles/css/too-light-for-print.html)
+
+* Using border-radius with a border in Webkit? Try [-webkit-background-clip](http://tumble.sneak.co.nz/post/928998513/fixing-the-background-bleed) to fix the bleed.
+
+* Write [efficient CSS](http://css-tricks.com/efficiently-rendering-css/) for optimum browser performance.
+
+* Know your available [browser CSS hacks](http://paulirish.com/2009/browser-specific-css-hacks).
+
+* Style input placeholders with [vendor-prefixed extensions](http://stackoverflow.com/questions/2610497/change-an-inputs-html5-placeholder-color-with-css)
+
+* If `hr` has a width, make sure you have `text-align: left` also set for consistent rendering across all browsers. IE8 renders the `hr` in the center while others align it to the left. (see [#297](https://github.com/h5bp/html5-boilerplate/issues/297))
+
+* Consider less visually intense colors for text selection when the [window is inactive](http://css-tricks.com/window-inactive-styling/).
+
+* Using `text-decoration: underline;` for anchors cause some issues specially for languages that have dots under some letters. Use `border-bottom: 1px solid currentcolor;` in such cases. Note: consider that `text-shadow` does not effect borders.
+
+* Consider [not setting :hover states for touch devices](https://gist.github.com/1275792)
+
+
 ## JavaScript
 
 * [[Patterns for writing better JavaScript]]
 
 * [[Script Loading Techniques]]
 
+
 ## Embedded media
 
 * [[Notes on using png]] - Things to consider while using PNG images.
+
 
 ## Mobile
 
@@ -30,6 +58,7 @@
 <a href="http://davidbcalhoun.com/" target="_blank">David B. Calhoun - Developer Blog</a> - David Calhoun, frontend engineer working for Yahoo! Mobile team.<br />
 <a href="http://waynepan.com/" target="_blank">Wayne Pan</a> - Wayne Pan, engineer working for Google AdMob
 
+
 ## Misc
 
 * [[List of commonly installed fonts in different devices]]
@@ -37,3 +66,9 @@
 * [[Internationalization tips|internationalization]] - Things to watch out for when using languages other than English.
 
 * [[Security|security]] - Always try to nail down your installation
+
+* Consider some opinionated [web do's and web dont's](http://webdosanddonts.com/)
+
+* Get your team hooked using the same [front-end coding standards and best practices](http://molecularvoices.molecular.com/standards/).
+
+* What should a developer know before building a public web site? [Stackoverflow](http://stackoverflow.com/questions/72394/what-should-a-developer-know-before-building-a-public-web-site) great summaries.

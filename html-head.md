@@ -54,9 +54,6 @@ Sites with in-site search functionality should be strongly considered for a brow
 <link rel="search" title="" type="application/opensearchdescription+xml" href="">
 ```
 
-
-
-
 ## Suppress IE6 image toolbar
 
 Kill IE6's pop-up-on-mouseover toolbar for images that can interfere with certain designs and be pretty distracting in general.
