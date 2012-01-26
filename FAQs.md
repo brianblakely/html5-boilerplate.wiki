@@ -51,10 +51,10 @@ Read more about [protocol-relative URLs](http://paulirish.com/2010/the-protocol-
 **N.B.** Using a protocol-relative URL for files that exist on a CDN is problematic when you try to view your local files directly in the browser. The browser will attempt to fetch the file from your local file system. We recommend that you use a local server to test your pages (or Dropbox). This can be done using Python by running `python -m SimpleHTTPServer` from your local directory, using Ruby by installing and runing [asdf](https://rubygems.org/gems/asdf), and by installing any one of XAMPP, MAMP, or WAMP.
 
 
-## Why don't you use `ajax.googleapis.com/ajax/libs/jquery/1/jquery.js` so that the newest version is automatically loaded?
+## Why don't you use `ajax.googleapis.com/ajax/libs/jquery/1/jquery.js` to automatically load the latest version of jQuery from the Google CDN?
 
-1. The latest version of jQuery may not be compatible with the existing plugins/code on the site, version update should be a conscious decision<br />
-2. The latest version has a very short max-age=3600 compares to the specific version of max-age=31536000
+1. The latest version of jQuery may not be compatible with the existing plugins/code on the site, version update should be a conscious decision
+2. The latest version has a very short `max-age=3600` compares to the specific version of `max-age=31536000`, which means you won't get the benefits of long-term caching.
 
 
 ## What if I want a different JavaScript Library to jQuery?
@@ -108,26 +108,4 @@ Nope. So far there have been no critical bugs within our code that we've fixed f
 However, the `.htaccess` and Build Script you probably didn't edit and therefore can be dropped into your existing sites without much trouble. So feel free to update those, and also update your Modernizr and jQuery versions to the latest versions they have. But remember to thoroughly test following any changes you make.
 
 
-# Your questions
-
-**Edit this page and ask your own questions below and they will be answered.**
-
-## Is it HTML4 / XHTML compatible?
-Why sure it is. The markup is a bit more friendly to validation in HTML4, but with enough tweaks you can make it validate fine in either. An important thing to point out is that the browser doesn't really care which doctype you have (just as long as you have one). It won't render a page differently just because you switch it from the html5 doctype to XHTML. So it's only for declaring your relationship with the validator.
-
-## Is anything in the .htaccess conflicting with a wordpress theme, or can I just update my .htaccess with boiler plate goodness?
-Theoretically none, but we have not investigated this. There are [Wordpress themes already available that work with H5BP](https://github.com/h5bp/html5-boilerplate/wiki/) extensively, you can use them as a reference when you create yours. 
-
-## Is there a way to integrate this with Zend Framework and still use the build script?
-Not sure. We do recommend you try and report back any issues! We can take it from there on. 
-
-## Why is the DOCTYPE lowercase rather than uppercase?
-Because you can also use [DoCTypE or DocTYPE or DOCtype or DOctYPe](http://diveintohtml5.org/semantics.html). We also like code that does not yell at you. 
-
-## Can I integrate [[jQuery Mobile|http://jquerymobile.com/]] with HTML5 Boilerplate?
-Yes of course. We see no reason for conflict. 
-
-## If I have Joomla, how do I integrate boilerplate with it?
-Have a look at this article about [starting with Joomla and HTML5 Boilerplate](http://beautyindesign.com/blog/joomla-1-5-html5-template-starting-point/).
-
-## Why limit "www" suppression to only http (and exclude https)?
+**Has your question not been answered here? Please ask it in the [H5BP Google Group](http://h5bp.com/group)**
