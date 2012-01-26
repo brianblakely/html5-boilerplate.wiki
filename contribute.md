@@ -1,38 +1,63 @@
 # Contribute to HTML5 Boilerplate
 
-♥ H5BP and want to get involved? There are plenty of ways you can help!
+♥ H5BP and want to get involved? Thanks! There are plenty of ways you can help!
+
 
 ## Reporting issues
 
-Use the GitHub issue tracker. Where possible, please include a [reduced test case](http://css-tricks.com/6263-reduced-test-cases/) because it really helps [make troubleshooting easier](http://css-tricks.com/13414-seriously-just-make-a-jsfiddle/).
+If you come across an issue with the HTML5 Boilerplate code, we'd really appreciate you taking the time to report it. Please read these guidelines before you submit an issue to the [H5BP issue tracker](http://github.com/h5bp/html5-boilerplate/issues).
 
-Please try to be as detailed as possible in your report too. What is your environment? What steps will reproduce the issue? What browser(s) and OS experience the problem?
+* **Check that the issue has not already been reported.** Please use the GitHub issue search to check if someone has already reported the issue. If the issue already exists and you have something to add, please reply to the existing issue.
+
+* **Check that the issue has not been fixed in the latest master code.** If the issue doesn't seem to have been reported before, and you've been using the latest _stable_ release, please consider taking a moment to [[clone or download|install]] the latest code from the `master` branch (which is under continuous development). This way you can be sure that the issue has not already been fixed on the `master` branch.
+
+* **Include a [reduced test case](http://css-tricks.com/6263-reduced-test-cases/) using [jsFiddle](http://jsfiddle.net)**. If you can distill the issue into a simple HTML/CSS/JS testcase that others can view, then it [makes troubleshooting easier](http://css-tricks.com/13414-seriously-just-make-a-jsfiddle/).
+
+Please try to be as detailed as possible in your report too. What is your environment? What steps will reproduce the issue? What browser(s) and OS experience the problem? All these details will help us and other contributors detect and fix any potential bugs.
+
 
 ## Contributing code
 
-[Submit a pull request](http://help.github.com/send-pull-requests/)
+Taking the time to create bug reports is great; submitting patches or new features for review is even better!
 
-Please thoroughly test any code before submitting a pull request, and it would be great if you could also try and follow the existing conventions used in the boilerplate (2 space indentation, consistent use of single and double quotes, etc).
+The best way to get your work merged into the project:
+
+1. Fork the project
+2. Clone down your fork ( `git clone git://github.com/<username>/html5-boilerplate.git` )
+3. Create a topic branch to contain your change ( `git checkout -b my_feature` )
+4. Create your changes, runs tests, and make sure everything works.
+5. Commit your changes in logical chunks. Please write [good commit messages](https://github.com/torvalds/subsurface/blob/master/README#L161).
+6. Push the branch up ( `git push origin my_feature` )
+7. [Open a Pull Request](http://help.github.com/send-pull-requests/) with a clear title and description.
+
+
+### HTML coding conventions
+
+* Two spaces for indentation.
+* Double quotes only.
+* Include closing tags
+
+### CSS coding conventions
+
+* Single-line approach (for now)
+* Always include a space after a property's colon
+* End all lines with a semi-colon
+
+### JS coding conventions
+
+* Single quotes only.
+
 
 ## Documentation
 
-Our docs are used by nearly all of our users, getting to know the rationale behind certain decisions and also learning how to use the parts of the boilerplate effectively. We'd love help adding detail to the docs; we're looking for writers and also caretakers to watch incoming contributions to them.
+Our docs are used by nearly all of our users. They help people to get started with the code, to understand the rationale behind certain decisions, and to explore ways to become better developers. Therefore, quality contributions to our docs - the knowledge that other people have access to - are some of the most important that can be made. If you spot any documentation that you think is a bit thin, out of date, or could benefit from your knowledge and expertise...please edit it!
 
-### These pages could do with some love
-* [[Home]] - better organization and links to orphan pages
-* [[Build Script]] - better organization, culling old information, and making sure all project customizable properties are documented, and all the different build options are documented.
-* [[Offline]] - needs more detail on creating a manifest
-
-
-## Build Tool
-We are planning to have a Rake version of the Build Script, for the latest info, visit issue: https://github.com/h5bp/html5-boilerplate/issues/516
 
 ## Translation
-To help with translation, visit <a href="https://github.com/h5bp/html5boilerplate.com" target="_blank">html5boilerplate.com</a>, it's now in 11 languages and counting!
 
-<a href="https://github.com/h5bp/html5boilerplate.com/wiki/Translation" target="_blank">The wiki section</a> has the current translation status, tips and tricks on how to translate.
+To help with translation, please submit translations to the <a href="https://github.com/h5bp/html5boilerplate.com" target="_blank">html5boilerplate.com repo</a>. It has been translated into 11 languages so far! The htmlboilerplate.com [translation wiki](https://github.com/h5bp/html5boilerplate.com/wiki/Translation) has the current translation status and tips on how to contribute.
+
 
 ## Discussion
-Where to find people of H5BP if you have something to discuss? Most of us can be found in freenode IRC channel #HTML5 and we also have a [Google Group](http://h5bp.com/group). We love your help answering other people's questions on the google group. There is also regular threads about H5BP on [StackOverflow](http://stackoverflow.com/search?tab=newest&q=%22html5%20boilerplate%22) that you can jump in on.
 
-
+Most of us can be found in freenode IRC channel #HTML5 and we also have a [Google Group](http://h5bp.com/group). We'd love your help answering other people's questions on the Google Group. There are also regular threads about H5BP on [StackOverflow](http://stackoverflow.com/search?tab=newest&q=%22html5%20boilerplate%22) that you can jump in on.
