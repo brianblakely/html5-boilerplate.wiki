@@ -1,4 +1,5 @@
-## Using script.js and plugins.js.
+# The JavaScript
+
 There’s been some confusion around these two script files. This document will outline their expected usage.
 
 ### Plugins.js

@@ -1,4 +1,7 @@
+# The History of HTML5 Boilerplate
+
 ## Sometime in 2009
+
 ##"Wouldn't it be great if we created a document that would be the starting point for developers?"
 
 The boilerplate was started with the above quote in mind. While at Isobar / Molecular, Paul Irish began combining frequently copied and pasted chunks of code into a single document. The document would consist of basic, low level snippets to be used on upcoming projects. It began building on top of itself throughout each new project. This document was being created around the same time as the Isobar Best Practices.

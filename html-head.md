@@ -1,6 +1,6 @@
-# HTML &lt;head> options
+# HTML `head` options
 
-Granularly adjust the way your application interacts with search engines, browsers, and other applications with easy-to-include elements within the <code>&lt;head&gt;</code> of your HTML documents.
+Granularly adjust the way your application interacts with search engines, browsers, and other applications with easy-to-include elements within the `head` of your HTML documents.
   
 ## [[DNS prefetching|DNS-prefetching]] 
    
@@ -13,7 +13,7 @@ Make a DNS handshake with a foreign domain, so the connection goes faster when t
 <link rel="dns-prefetch" href="//ajax.googleapis.com">
 ```
 
-You can use as many of these as you need, but it's best if they are all immediately after the [[Meta Charset|https://developer.mozilla.org/en/HTML/Element/meta#attr-charset]] element (which should go right at the top of the &lt;head&gt;), so the browser can act on them ASAP.
+You can use as many of these as you need, but it's best if they are all immediately after the [[Meta Charset|https://developer.mozilla.org/en/HTML/Element/meta#attr-charset]] element (which should go right at the top of the `head`), so the browser can act on them ASAP.
 
 ### Disable automatic DNS prefetching.
 

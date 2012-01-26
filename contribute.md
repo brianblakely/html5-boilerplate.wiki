@@ -1,4 +1,4 @@
-# Get Involved
+# Contribute to HTML5 Boilerplate
 
 ♥ H5BP and want to get involved? There are plenty of ways you can help!
 
