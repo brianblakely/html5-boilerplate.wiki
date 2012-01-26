@@ -1,7 +1,9 @@
-## What is the Build Script?
-In short, a tool that optimizes your code for the Web.
+# The build script
+
+The build script is a tool that optimizes your code for production use on the web.
 
 ## Why use it?
+
 Faster page load times and happy end users :)
 
 ## What it does
@@ -74,7 +76,6 @@ You can override what folders and files you want to operate on in `project.prope
 
 You might also need to dig into the `build.xml` to make stuff happen. It might look a little scary, but, trust us, it used to be much scarier! ;)
 
-
 You can now add multiple stylesheets to the project (defined in the `project.properties` file) and they will be concatenated into 1 file, with any default stylesheets defined in the `default.properties` file being added at the end.
 
 Adding new 'pages' (html, php, etc) is handled in the same way and the script should iterate through any files listed here and update the css / javascript references as per the original script
@@ -84,8 +85,8 @@ All script files that are added within these two lines: `<!-- scripts concatenat
 We have also added the ability to define 'environments' for the build process. The original targets still exist, and run the same functions, however each target now has a prod, test and dev environment too. 
 
 
+### Here is how the environments work:
 
-#### Here is how the environments work:
 * `dev` - Increases build number, cleans and copies the build and optimises any images if the target originally did
 * `test` - Runs everything that the original target did, however it does not strip the console.log or profiling parts
 * `prod` (default) - Runs everything the original target did
@@ -146,16 +147,19 @@ Some folks like to park static assets in a separate folder to segregate them out
 There is a special syntax one could use to include or exclude deep nested files in config.
 
 For example, if you put compass source files inside css/src/ folder. but if you are using a setting like the one below, the build script still includes scss files in the build result.
+
 ```
 file.exclude = *.scss
 ```
 
 To solve this issue, you could use the syntax below:
+
 ```
 file.exclude = **/*.scss
 ```
 
 #### Support for Modules
+
 The build script by default will concatenate and compress all the Javascript code not in the /js/libs folder and create a mangled file name for the now-combined Javascript file.  This is for cache-busting purposes, i.e. you can configure your web server to cache this file on the clients for efficiency.  This is a really great thing because users won't have to ever download that file again.  But what if you change your code?  If you do, the build script will generate a different mangled file name so users will pick up your latest-greatest work.
 
 So by default, the build script puts most of your code in this single, huge Javascript file.  But what if you are using a lot of Javascript, such as with a client-side framework like Backbone or Knockout?  These frameworks can cause you to write a LOT of Javascript, much of it page or module-specific. 
@@ -214,6 +218,7 @@ The build script modifies references to the /js/modules directory just like it d
 How (or if) you use the modules feature is up to you.  If you need it, this feature will allow you to have more control over which Javascript code gets bundled into the global script.js file and which code is minified but otherwise left alone.
 
 #### Running JSHint and JSLint
+
 Optionally, you can have the build script run your JavaScript files through JSHint or JSLint to help detect errors or potential problems. This is not necessary for any of the other build options, and build failure when running these targets only means that errors were found during the quality check. To run, simply specify one of the following:
 
     ant build jshint
@@ -224,16 +229,19 @@ JSHint and JSLint can both be configured with a variety of options. The defaults
 Note that these targets are set to exclude any JavaScript files ending in ".min.js", as well as files located within the js/libs directory.
 
 #### Running CSSLint
+
 You can check if your CSS files have any issues by running your files through CSSLint and detecting potential problems (note that CSSLint parser is not perfect and has [bugs](https://github.com/nzakas/parser-lib/issues)). Build failure when running these targets only means that errors were found during the quality check of your stylesheet. To run, use:
 
     ant build csslint
 
 
 ### Advanced Tasks 
+
 The following require a bit more work, often touching on editing or creating tasks in the build.xml itself
 
 
 ### Controlling the order of JavaScript
+
 If you want to concatenate several JavaScript files and the order is important then you can replace the wildcard based concat with specific file names. It's more work, but hopefully you won't have to tweak  this too often. 
 
 For example, the JavaScript task (around line 445) will go from: 
@@ -382,7 +390,6 @@ You will need to either upgrade to a later version of Ant or remove all of the o
 ## Ports
 
 There is an effort underway to port things to [[rake]]. Woo!
-
 
 
 <img src="http://html5boilerplate.com/img/optim.png">
