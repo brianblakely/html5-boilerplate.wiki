@@ -43,3 +43,5 @@ This wiki guides you through all the features included in the HTML5 Boilerplate 
 * Find out ways to [[Extend and customise HTML5 Boilerplate|extend]].
 
 * Browse information and articles on [[Better Web Development|library]]
+
+**Read the project [[changelog|changelog]] and [[history|history]]**
