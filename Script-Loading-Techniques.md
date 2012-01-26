@@ -1,3 +1,5 @@
+# Script loading techniques
+
 Few years back when JavaScript was only used as functions, the best practice was to just combine all your JavaScript and load from an external source. These few years, JavaScript is often used as framework that create sites with heavy front-end scripting. To simply load everything once isn't a one fit for all solution anymore. This article talks about some basic script loading techniques and coupling technique.
 
 *Attribution

@@ -261,6 +261,7 @@ Adding `.clearfix` to an element will ensure that it always fully contains its f
 * `.clearfix { zoom: 1; }` : Create new block formatting context in IE6/7 by triggering `hasLayout`
 
 ## Print Styles
+
 * Print styles are inlined to [[reduce the number of page requests|http://www.phpied.com/delay-loading-your-print-css/ ]]. 
 * We strip all background colors and change the font color to dark gray and remove text-shadow. This saves your printer's ass. 
 * Anchors do not need colors to indicate they are linked. They are underlined to indicate so.
@@ -268,6 +269,7 @@ Adding `.clearfix` to an element will ensure that it always fully contains its f
 * But we do not want to show link text for image replaced elements (given that they are primarily images). 
 
 ### Paged Media Styles
+
 * Paged media is supported only in a [[few browsers|http://en.wikipedia.org/wiki/Comparison_of_layout_engines_%28Cascading_Style_Sheets%29#Grammar_and_rules]].
 * Paged media support means browsers would know how to interpret instructions on breaking content into pages and on orphans/widows.
 * We use `page-break-inside: avoid;` to prevent an image and table row from being split into two different pages, so use the same `page-break-inside: avoid;` for that as well.
@@ -276,6 +278,7 @@ Adding `.clearfix` to an element will ensure that it always fully contains its f
 * We do not want [[orphans and widows|http://en.wikipedia.org/wiki/Widows_and_orphans]] to appear on pages you print. So, by defining `orphans: 3` and `widows: 3` you define the minimal number of words that every line should contain. 
 
 ## Media Queries
+
 * The boilerplate makes it easy to get started with a "Mobile First" and [[Responsive Web Design|http://www.alistapart.com/articles/responsive-web-design/]] approach to development. But it's worth remembering that there are [[no silver bullets|http://www.cloudfour.com/css-media-query-for-mobile-is-fools-gold/]].
 * We include a couple of placeholder Media Queries to build up your mobile styles for wider viewports. It is recommended that you adapt these Media Queries based on the content of your site rather than mirroring the fixed dimensions of specific devices.
 * If you do not want to take a "Mobile First" approach, you can simply edit or remove these placeholder Media Queries. One possibility would be to work from wide viewports down and use `max-width` MQs instead, e.g., `@media only screen and (max-width: 480px)`.

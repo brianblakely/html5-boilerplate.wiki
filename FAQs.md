@@ -29,12 +29,12 @@ If that's the case, please [submit an issue](https://github.com/h5bp/html5-boile
 
 ## Can I integrate [[Twitter Bootstrap|http://twitter.github.com/bootstrap/]] with HTML5 Boilerplate?
 
-Yes. [[Read about how to integrate Twitter Bootstrap with HTML5 Boilerplate|http://www.quora.com/Is-Bootstrap-a-complement-OR-an-alternative-to-HTML5-Boilerplate-or-viceversa/answer/Nicolas-Gallagher]].
+Yes. Read about [[how to integrate Twitter Bootstrap with HTML5 Boilerplate|http://www.quora.com/Is-Bootstrap-a-complement-OR-an-alternative-to-HTML5-Boilerplate-or-viceversa/answer/Nicolas-Gallagher]].
 
 
 ## Can I integrate [[960.gs|http://960.gs/]] with HTML5 Boilerplate?
 
-Of course! [[Read about how to integrate 960.gs with HTML5 Boilerplate|http://github.com/h5bp/html5-boilerplate/wiki/960.gs]].
+Of course! Read about [[how to integrate 960.gs with HTML5 Boilerplate|http://github.com/h5bp/html5-boilerplate/wiki/960.gs]].
 
 
 ## How should script.js and plugins.js be used? What should go in these files?
@@ -76,7 +76,7 @@ These styles are used when the page is printed. In fact all browsers (IE6+) can 
 
 ## I get 404 errors and page not found errors, what is the cause?
 
-Most probably, this is caused by the redirect script in `.htaccess`, read more about it at the following wiki page: [[Proper usage of trailing slash redirects]]
+Most probably, this is caused by the redirect script in `.htaccess`. Read more about proper usage of [[trailing slash redirects|trailing-slash-redirects]].
 
 
 ## I want to drop support for IE6 so that my site can be more lightweight, what parts should I remove?

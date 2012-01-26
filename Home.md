@@ -9,11 +9,11 @@ This wiki guides you through all the features included in the HTML5 Boilerplate 
 
 * Find out about its [[Usage|usage]] and [[Configuration|configuration]].
 
-* Look at some of the [[Sites|sites]] and [[Forks, Frameworks, and Themes|forks]] that make use of HTML5 Boilerplate.
+* Look at some of the [[Sites|sites]] and [[Forks, Frameworks, and Themes|forks]] using HTML5 Boilerplate.
 
 * Read the [[License|license]] information.
 
-* Have questions? Take a look at the [[FAQs|faqs]] or post them to the [Google Group].
+* Have questions? Check the [[FAQs|faqs]] or post them to the [[H5BP Google Group|http://h5bp.com/group]].
 
 
 ## The core of HTML5 Boilerplate
@@ -40,6 +40,6 @@ This wiki guides you through all the features included in the HTML5 Boilerplate 
 
 * Fork and [[Contribute to HTML5 Boilerplate|contribute]].
 
-* Find out ways to [[extend and customise HTML5 Boilerplate|extend]].
+* Find out ways to [[Extend and customise HTML5 Boilerplate|extend]].
 
-* Browse information and article on [[Better Web Development|library]]
+* Browse information and articles on [[Better Web Development|library]]

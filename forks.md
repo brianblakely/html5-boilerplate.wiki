@@ -1,5 +1,7 @@
 # Projects using HTML5 Boilerplate
 
+There are thousands of forks, frameworks, and themes that make use of HTML5 Boilerplate. Here are some that can help you kickstart development, whatever your development environment.
+
 ## Integration with other frameworks
 
 * [[AppBase | https://github.com/mhamrah/Html5OpenIdTemplate]]. ASP.NET MVC 3 starting point with HTML5 Boilerplate, OpenID, and OAuth.
