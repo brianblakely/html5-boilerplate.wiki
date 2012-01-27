@@ -1,3 +1,7 @@
+# Security
+
+_Under construction. Feel free to contribute_
+
 Initial list to write out later ...
 
 * .htaccess files cannot be assumed to work

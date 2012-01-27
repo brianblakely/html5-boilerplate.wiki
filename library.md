@@ -36,6 +36,14 @@
 
 * [[Script Loading Techniques|script-loading-techniques]]
 
+* [[The Essentials of Writing High Quality JavaScript|http://net.tutsplus.com/tutorials/javascript-ajax/the-essentials-of-writing-high-quality-javascript/]]
+
+* [[JavaScript: The Good Parts|http://www.yuiblog.com/blog/2007/06/08/video-crockford-goodstuff/]]i
+
+* [[JavaScript: The Good Parts (Book)|http://oreilly.com/catalog/9780596517748]]
+
+* [[JavaScript Patterns (Book)|http://oreilly.com/catalog/9780596806767]]
+
 
 ## Embedded media
 
@@ -45,6 +53,8 @@
 ## Mobile
 
 * [Reference Sheet for Mobile Platforms](https://github.com/h5bp/mobile-boilerplate/wiki/Mobile-Matrices)
+
+* [45 most useful guidelines for mobile web design & development](http://www.mobilexweb.com/blog/guidelines-mobile-web-design)
 
 **Gmail for Mobile HTML5 Series:**
 

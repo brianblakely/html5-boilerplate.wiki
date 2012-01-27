@@ -1,4 +1,4 @@
-# Offline
+# Offline support
 
 There are a couple of interesting techniques that can be used to create web sites and applications that continue to work even if your internet connection goes offline. Making use of these techniques may also result in performance improvements. H5BP is in a great position to help you out with these..
 
@@ -32,4 +32,5 @@ To enable appcache on a web page, all you need to do is reference a manifest fil
 However, H5BP's [[Build script]] can automate this for you. :)
 
 ## Automated Offline Support via the Build Script
+
 To enable the appcache, just uncomment the `file.manifest` line in the `project.properties` file. It'll create a manifest.appcache file and wire it all up.

@@ -1,4 +1,4 @@
-# Common Analytics Augments
+# Google Analytics augments
 
 ## More tracking settings
 
@@ -14,11 +14,12 @@ In case you need more settings, just extend the array literal instead of [`.push
 var _gaq = [['_setAccount', 'UA-XXXXX-X'], ['_trackPageview'], ['_setAllowAnchor', true]];
 ```
 
+
 ## Track jQuery AJAX Requests in Google Analytics
 
 An article by @JangoSteve explains how to [track jQuery AJAX Requests in Google Analytics](http://www.alfajango.com/blog/track-jquery-ajax-requests-in-google-analytics/).
 
-All you need is to add to the js/plugins.js :
+All you need is to add to the `js/plugins.js`:
 
 ```javascript
 /*
@@ -31,6 +32,7 @@ if (typeof _gaq !== "undefined" && _gaq !== null) {
   });
 }
 ```
+
 
 ## Track javascript errors in Google Analytics
 
@@ -60,6 +62,7 @@ or minified version (255 bytes):
 ```javascript
 (function(a){var b,c=function(b){var c=a.document.createElement("a");return c.href=b,c};a.onerror=function(d,e,f){var g=c(e).hostname;_gaq.push(["_trackEvent",(g==a.location.hostname||g==b||g==""?"":"external ")+"error",d,e+" LINE: "+f,b,b,!0])}})(window)
 ```
+
 
 ## Track page scroll 
 

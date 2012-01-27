@@ -19,6 +19,9 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 
 * Read more on [[DNS-Prefetching|DNS-prefetching]]
 
+* Add [[offline support|offline]] with new HTML5 features.
+
+
 ## CSS
 
 * Use `table-layout: fixed` to make [large tables render faster](http://eriwen.com/css/use-the-table-layout-css-property-to-speed-up-table-rendering/)
@@ -45,7 +48,9 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 
 * Kick off your page-specific javascript [based on your markup](http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/).
 
+* [Google Analytics augments|ga-augments]
 
+ 
 ## .htaccess
 
 * If you can, implement raw DEFLATE compression instead of GZIP; DEFLATE is faster and always results in a smaller output. [Deflate compression browser compatibility and advantages over GZIP](http://stackoverflow.com/questions/1574168/deflate-compression-browser-compatibility-and-advantages-over-gzip). (Note: Apache's `mod_deflate` outputs GZIP)
