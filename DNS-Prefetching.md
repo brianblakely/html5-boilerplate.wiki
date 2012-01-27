@@ -63,25 +63,29 @@ any explicit prefetch links immediately after the "meta charset" tag:
 
 ### Common Prefetch Links
 
-```html
 Amazon S3:
+```html
 <link rel="dns-prefetch" href="//s3.amazonaws.com">
+```
 
 Google APIs:
+```html
 <link rel="dns-prefetch" href="//ajax.googleapis.com">
+```
 
 Microsoft Ajax Content Delivery Network:
+```html
 <link rel="dns-prefetch" href="//ajax.microsoft.com">
 <link rel="dns-prefetch" href="//ajax.aspnetcdn.com">
 ```
 
 ## Browser Support
 
- - Firefox: 3.5+
- - Chrome: Supported
+ - Firefox 3.5+
+ - Chrome
  - Safari 5+
- - Opera: Unknown
- - IE: 9 (called "Pre-resolution" on blogs.msdn.com)
+ - Opera (Unknown)
+ - IE 9 (called "Pre-resolution" on blogs.msdn.com)
 
 ## References
 

@@ -34,12 +34,12 @@
 
 * [[Patterns for writing better JavaScript]]
 
-* [[Script Loading Techniques]]
+* [[Script Loading Techniques|script-loading-techniques]]
 
 
 ## Embedded media
 
-* [[Notes on using png]] - Things to consider while using PNG images.
+* Things to consider while [[using PNG images|using-PNG]]
 
 
 ## Mobile
@@ -65,7 +65,11 @@
 
 ## Misc
 
-* [[List of commonly installed fonts in different devices]]
+* [iOS fonts](http://www.iosfonts.com/)
+
+* [Common fonts on desktop devices](http://www.codestyle.org/css/font-family/sampler-CombinedResults.shtml)
+
+* [Building Better Font Stacks](http://www.codestyle.org/css/font-family/BuildBetterCSSFontStacks.shtml)
 
 * [[Internationalization tips|internationalization]] - Things to watch out for when using languages other than English.
 
