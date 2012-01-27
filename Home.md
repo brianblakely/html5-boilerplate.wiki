@@ -26,7 +26,7 @@ This wiki guides you through all the features included in the HTML5 Boilerplate 
 
 * [[crossdomain.xml|crossdomain]] - What it's used for and why.
 
-* .[[htaccess|htaccess]] - The Apache web server config ([[other server config files|https://github.com/h5bp/server-configs]]).
+* [[.htaccess|htaccess]] - The Apache web server config ([[other server config files|https://github.com/h5bp/server-configs]]).
 
 
 ## The build tools 

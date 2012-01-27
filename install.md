@@ -23,7 +23,7 @@ This is the way to go if you want to experiment with the latest code and contrib
 Clone the repository from GitHub using git:
 
 ```
-git clone https://github.com/h5bp/html5-boilerplate.git
+git clone git://github.com/h5bp/html5-boilerplate.git
 ```
 
 or download a [[zipball|https://github.com/h5bp/html5-boilerplate/zipball/master]] of the master branch.
