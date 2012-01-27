@@ -1,26 +1,32 @@
-In Apache HTTP server, .htaccess (hypertext access) is the configuration file that allows for web server configuration. HTML5 Boilerplate team has identified a number of best practice server rules for making web pages fast and secure, these rules can be applied by configuring .htaccess file.
+# .htaccess
 
-##### You'll want to have these modules enabled for optimum performance:
-* mod_setenvif.c (**setenvif_module**)
-* mod_headers.c (**headers_module**)
-* mod_deflate.c (**deflate_module**)
-* mod_filter.c (**filter_module**)
-* mod_expires.c (**expires_module**)
-* mod_rewrite.c (**rewrite_module**)
+In Apache HTTP server, `.htaccess` (hypertext access) is the configuration file that allows for web server configuration. HTML5 Boilerplate team has identified a number of best practice server rules for making web pages fast and secure, these rules can be applied by configuring `.htaccess` file.
 
-### On Windows
+**You'll want to have these modules enabled for optimum performance:**
+
+* `mod_setenvif.c` (setenvif_module)
+* `mod_headers.c` (headers_module)
+* `mod_deflate.c` (deflate_module)
+* `mod_filter.c` (filter_module)
+* `mod_expires.c` (expires_module)
+* `mod_rewrite.c` (rewrite_module)
+
+
+## On Windows
+
 You've got a couple of options that depend on how you installed Apache.
 
-1. Wampserver - This is by far the simplest option.  If you have installed Wampserver just click on the icon in the task bar, hover over the Apache section in the menu that comes up and then hover over the modules section.  You will be presented with a list of modules.  Simply click on a module name to enable it (or disable it if it is already enabled).  A check mark next to a module indicates that it is enabled.  Wampserver will automatically restart the Apache service after you enable a module.  
-1. Manually editing _httpd.conf_ - This assumes that you have manually installed Apache.  You will need to locate the httpd.conf file which is normally in the _conf_ folder in the folder where you installed Apache (for example C:\apache\conf\httpd.conf).  Open up this file in a text editor.  Near the top (after a bunch of comments) you will see a long list of modules.  Check to make sure that the modules listed above are not commented out.  If they are, go ahead and uncomment them and restart Apache.
+1. Wampserver - This is by far the simplest option. If you have installed Wampserver just click on the icon in the task bar, hover over the Apache section in the menu that comes up and then hover over the modules section. You will be presented with a list of modules. Simply click on a module name to enable it (or disable it if it is already enabled). A check mark next to a module indicates that it is enabled. Wampserver will automatically restart the Apache service after you enable a module.  
+2. Manually editing `httpd.conf` - This assumes that you have manually installed Apache. You will need to locate the `httpd.conf` file which is normally in the `conf` folder in the folder where you installed Apache (for example `C:\apache\conf\httpd.conf`). Open up this file in a text editor. Near the top (after a bunch of comments) you will see a long list of modules. Check to make sure that the modules listed above are not commented out. If they are, go ahead and uncomment them and restart Apache.
 
 That's it, you're done!
 
 
-### On Linux
-These instructions should work on any distribution where apt-get has been used to install apache.
+## On Linux
 
-1. Open up a terminal and type the following command.   Enter your password when prompted.  
+These instructions should work on any distribution where `apt-get` has been used to install Apache.
+
+1. Open up a terminal and type the following command. Enter your password when prompted.  
 
     `sudo a2enmod setenvif headers deflate filter expires rewrite`  
 
@@ -31,38 +37,37 @@ These instructions should work on any distribution where apt-get has been used t
 That's it, you're done!
 
 
-### On Mac
+## On Mac
+
 Coming soon...
 
 
+## Security
 
-#Security
+Do not turn off your ServerSignature (i.e., the `Server:` HTTP header). Serious attackers can use other kinds of fingerprinting methods to figure out the actual server and components running behind a port. Instead, as a site owner, you should keep track of what's listening on ports on hosts that you control. Run a periodic scanner to make sure nothing suspicious is running on a host you control, and use the ServerSignature to determine if this is the web server and version that you expect.
 
-Do not turn off your ServerSignature (i.e., the `Server:` HTTP header).  Serious attackers can use other kinds of fingerprinting methods to figure out the actual server and components running behind a port.  Instead, as a site owner, you should keep track of what's listening on ports on hosts that you control.  Run a periodic scanner to make sure nothing suspicious is running on a host you control, and use the ServerSignature to determine if this is the web server and version that you expect.
+## Performance
 
-#Performance
+### Configure ETags
 
-
-###Configure ETags
 ```apache
 FileETag None
 ```
-Entity tags (ETags) are a mechanism that web servers and browsers use to determine whether the component in the browser's cache matches the one on the origin server. (An "entity" is another word a "component": images, scripts, stylesheets, etc.) ETags were added to provide a mechanism for validating entities that is more flexible than the last-modified date. An ETag is a string that uniquely identifies a specific version of a component. The only format constraints are that the string be quoted. The origin server specifies the component's ETag using the ETag response header.
+
+Entity tags (ETags) are a mechanism that web servers and browsers use to determine whether the component in the browser's cache matches the one on the origin server. (An "entity" is another word a "component": images, scripts, stylesheets, etc.) ETags were added to provide a mechanism for validating entities that is more flexible than the last-modified date. An `ETag` is a string that uniquely identifies a specific version of a component. The only format constraints are that the string be quoted. The origin server specifies the component's `ETag` using the `ETag` response header.
 
       HTTP/1.1 200 OK
       Last-Modified: Tue, 12 Dec 2006 03:03:59 GMT
       ETag: "10c24bc-4ab-457e1c1f"
       Content-Length: 12195
 
-
-Later, if the browser has to validate a component, it uses the If-None-Match header to pass the ETag back to the origin server. If the ETags match, a 304 status code is returned reducing the response by 12195 bytes for this example.
+Later, if the browser has to validate a component, it uses the `If-None-Match` header to pass the `ETag` back to the origin server. If the ETags match, a 304 status code is returned reducing the response by 12195 bytes for this example.
 
       GET /i/yahoo.gif HTTP/1.1
       Host: us.yimg.com
       If-Modified-Since: Tue, 12 Dec 2006 03:03:59 GMT
       If-None-Match: "10c24bc-4ab-457e1c1f"
       HTTP/1.1 304 Not Modified
-
 
 The problem with ETags is that they typically are constructed using attributes that make them unique to a specific server hosting a site. ETags won't match when a browser gets the original component from one server and later tries to validate that component on a different server, a situation that is all too common on Web sites that use a cluster of servers to handle requests. By default, both Apache and IIS embed data in the ETag that dramatically reduces the odds of the validity test succeeding on web sites with multiple servers.
 
@@ -74,7 +79,7 @@ The end result is ETags generated by Apache and IIS for the exact same component
 
 If you're not taking advantage of the flexible validation model that ETags provide, it's better to just remove the ETag altogether. The Last-Modified header validates based on the component's timestamp. And removing the ETag reduces the size of the HTTP headers in both the response and subsequent requests. This Microsoft Support article describes how to remove ETags. In Apache, this is done by simply adding the above line to your Apache configuration file.
 
-###Gzip Components
+### Gzip Components
 
 ```apache
 <IfModule mod_deflate.c>
@@ -93,11 +98,9 @@ Starting with HTTP/1.1, web clients indicate support for compression with the Ac
 
       Accept-Encoding: gzip, deflate
 
-
 If the web server sees this header in the request, it may compress the response using one of the methods listed by the client. The web server notifies the web client of this via the Content-Encoding header in the response.
 
       Content-Encoding: gzip
-
 
 Gzip is the most popular and effective compression method at this time. It was developed by the GNU project and standardized by RFC 1952. The only other compression format you're likely to see is deflate, but it's less effective and less popular.
 
@@ -108,6 +111,3 @@ There are known issues with browsers and proxies that may cause a mismatch in wh
 Servers choose what to gzip based on file type, but are typically too limited in what they decide to compress. Most web sites gzip their HTML documents. It's also worthwhile to gzip your scripts and stylesheets, but many web sites miss this opportunity. In fact, it's worthwhile to compress any text response including XML and JSON. Image and PDF files should not be gzipped because they are already compressed. Trying to gzip them not only wastes CPU but can potentially increase file sizes.
 
 Gzipping as many file types as possible is an easy way to reduce page weight and accelerate the user experience.
-
-
-
