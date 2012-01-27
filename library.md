@@ -4,6 +4,10 @@
 
 * Learn HTML5 elements better: [HTML5 Doctor Glossary](http://html5doctor.com/element-index/) and [Dive Into HTML5 : semantic elements](http://diveintohtml5.info/semantics.html#new-elements)
 
+* [HTML5 Layout with ARIA roles](http://pastie.org/877825) by Jonathan Neal
+
+* [ARIA & HTML5](http://www.accessibleculture.org/research/html5-aria/)
+
 
 ## CSS
 

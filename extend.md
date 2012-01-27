@@ -19,7 +19,6 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 
 * Read more on [[DNS-Prefetching|DNS-prefetching]]
 
-
 ## CSS
 
 * Use `table-layout: fixed` to make [large tables render faster](http://eriwen.com/css/use-the-table-layout-css-property-to-speed-up-table-rendering/)

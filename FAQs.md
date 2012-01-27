@@ -34,7 +34,13 @@ Yes. Read about [[how to integrate Twitter Bootstrap with HTML5 Boilerplate|http
 
 ## Can I integrate [[960.gs|http://960.gs/]] with HTML5 Boilerplate?
 
-Of course! Read about [[how to integrate 960.gs with HTML5 Boilerplate|http://github.com/h5bp/html5-boilerplate/wiki/960.gs]].
+Yes.
+
+* Include `960.css` after the `style.css` of HTML5 Boilerplate.
+
+* Ignore 960's reset and text.
+
+* You'll have to tweak some headline and paragraph styles (like margins and padding), but you'll be better for it.
 
 
 ## How should script.js and plugins.js be used? What should go in these files?
