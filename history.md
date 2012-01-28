@@ -64,11 +64,11 @@ In **Aug 2010**, the HTML5 Boilerplate ships. Contributors included: Jonathan Ne
 
 Shi Chuan starts to [contribute](https://github.com/h5bp/html5-boilerplate/commit/e10e662a48f51486ca10e56180e21be832aa47d9).
 
-### A Mobile home...
+### A mobile home...
 
 **Dec 16, 2010** [Mobile Boilerplate](http://h5bp.com/mobile) launched 
 
-### To infinity and Beyond...
+### To infinity and beyond...
 
 Since the launch, the growth has been linear.
 
