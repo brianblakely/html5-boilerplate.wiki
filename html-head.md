@@ -117,7 +117,7 @@ Add Jump List Tasks that will appear when the Pinned Site's icon gets a right-cl
 
 ## Facebook Open Graph data
 
-You can control the information that Facebook displays when users share your site. Below are just the most basic data points you might need. Find many more by reading the [[Facebook Open Graph documentation|http://developers.facebook.com/docs/share]].
+You can control the information that Facebook displays when users share your site. Below are just the most basic data points you might need. Take full advantage of Facebook's support for complex data and activity by following the [[OpenGraph tutorial|https://developers.facebook.com/docs/opengraph/tutorial/]].
 
 ```
 <meta property="og:title" content="">
