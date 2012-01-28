@@ -32,13 +32,11 @@
 
 ## JavaScript
 
-* [[Patterns for writing better JavaScript]]
-
 * [[Script Loading Techniques|script-loading-techniques]]
 
 * [[The Essentials of Writing High Quality JavaScript|http://net.tutsplus.com/tutorials/javascript-ajax/the-essentials-of-writing-high-quality-javascript/]]
 
-* [[JavaScript: The Good Parts|http://www.yuiblog.com/blog/2007/06/08/video-crockford-goodstuff/]]i
+* [[JavaScript: The Good Parts|http://www.yuiblog.com/blog/2007/06/08/video-crockford-goodstuff/]]
 
 * [[JavaScript: The Good Parts (Book)|http://oreilly.com/catalog/9780596517748]]
 

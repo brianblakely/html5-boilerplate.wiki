@@ -21,6 +21,8 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 
 * Add [[offline support|offline]] with new HTML5 features.
 
+* [[Internationalization tips|internationalization]]
+
 
 ## CSS
 
@@ -35,6 +37,8 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 * You can add `hyphen` to hyphenate your text, [read more here](http://drublic.de/blog/css3-auto-hyphenation-for-text-elements/)
 
 ### CSS pre-processors
+
+_insert articles on getting started with pre-processors_
 
 
 ## JS
