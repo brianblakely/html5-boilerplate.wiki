@@ -74,7 +74,7 @@ $(function(){
     scrollPercent;
   $window.scroll(function(){
     scrollPercent = Math.round(100*($window.height() + $window.scrollTop())/$document.height());
-      if (scrollPercent > 90 && !isDuplicateScrollEvent) { //page scrooled to 90%
+      if (scrollPercent > 90 && !isDuplicateScrollEvent) { //page scrolled to 90%
         isDuplicateScrollEvent = 1;
         _gaq.push(['_trackEvent', 'scrool', 
           'Window: ' + $window.height() + 'px; Document: ' + $document.height() + 'px; Time: ' + Math.round((new Date - scrollTimeStart )/1000,1) + 's',
