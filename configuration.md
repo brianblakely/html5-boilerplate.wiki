@@ -10,7 +10,7 @@ If you're looking to automatically configure H5BP to suit your preferences, Jona
 Host your site on a server other than Apache? You're likely to find the corresponding configuration file in our [[server configs repo|http://github.com/h5bp/server-configs]]. If you cannot find a configuration file for your setup, please consider contributing one so that others can benefit too.
 
 
-## Bootstrap integration
+## Twitter Bootstrap integration
 
 _coming soon_
 
