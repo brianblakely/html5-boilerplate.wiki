@@ -8,9 +8,10 @@ The boilerplate was started with the above quote in mind. While at Isobar / Mole
 
 ### But first...
 
+
 <a href="http://www.flickr.com/photos/paul_irish/6607270967/sizes/l/in/photostream/">
-![the first written evidence of h5bp. see "starting template" at the bottom](http://farm8.staticflickr.com/7029/6607270967_3f77e7e698.jpg)
-</a>
+![](http://farm8.staticflickr.com/7029/6607270967_3f77e7e698.jpg)
+</a> the first written evidence of h5bp. see "starting template" at the bottom
 
 The Isobar / Molecular Standards Doc started in the summer of 2009. Work continued throughout the year. On **April 30th, 2010**, it went public ([original post](http://na.isobar.com/2010/our-front-end-development-best-practices/)). Feedback was fantastic and a lot of people started adopting / following the guidelines laid out in this doc.
 
