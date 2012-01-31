@@ -19,7 +19,7 @@ Read on for a detailed look at each part of the CSS.
 
 ## Base Styles
 
-### html
+### html {}
 
 * `font-size: 100%` : Corrects an IE6/7 bug where text is resized to much greater sizes than normal when the body font-size is set using `em` units. [[More info|http://clagnut.com/blog/348/#c790]]
 
@@ -29,17 +29,17 @@ Read on for a detailed look at each part of the CSS.
 
 * [optional] `overflow-y: scroll` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar regardless of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages. 
 
-### body 
-
-* `margin: 0` : Removes margin in all browsers.
-
-* `font-size: 13px; line-height: 1.231` : Set base font size to 13px and line height to 16px. A known limitation is the prevention of text resizing in IE6/7. Changing the `font-size` to use `em` or `%` units will allow resizing in those legacy browsers.
-
-### body, button, input, select, textarea {}
+### html, button, input, select, textarea {}
 
 * `font-family: sans-serif` : Setting the font-family on `body` and various form elements ensures font-family consistency between body copy, `textarea`, and other form elements. Using the `sans-serif` value will most likely mean Helvetica as the default font for Mac and Arial for Windows.
 
 * `color: #222` : Set the default text color to be slightly lighter than pure black to avoid excessive contrast.
+
+### body {}
+
+* `margin: 0` : Removes margin in all browsers.
+
+* `font-size: 13px; line-height: 1.231` : Set base font size to 13px and line height to 16px. A known limitation is the prevention of text resizing in IE6/7. Changing the `font-size` to use `em` or `%` units will allow resizing in those legacy browsers.
 
 ### ::-moz-selection and ::selection 
 
@@ -129,7 +129,7 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 
 `label { cursor: pointer; }` : indicate that 'label' will shift focus to the associated form element.
 
-### legend
+### legend {}
 
 * `border: 0` : Corrects `color` not being inherited in IE6/7/8/9. Without this, `legend` text will always be blue in IE.
 
@@ -139,7 +139,7 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 
 * `white-space: normal` : Allow text to wrap in Firefox 3.6
 
-### button, input, select, textarea
+### button, input, select, textarea {}
 
 * `font-size: 100%` : Corrects font size not being inherited in all browsers.
 
@@ -160,6 +160,10 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 * `-webkit-appearance: button` : Corrects inability to style clickable 'input' types in iOS.
 
 * `*overflow: visible` : Corrects inner spacing displayed oddly in IE7. Doesn't effect IE6; there doesn't seem to be a way to apply it to IE6 (without using a class) and avoid triggering a serious bug in text `input`'s. This style, when applied to text inputs in IE6/7, causes them to expand as more content is written into them. This happens even if there is a fixed width applied. If you need to fix the excess inner-spacing bug on `button` and clickable inputs in IE6, then apply this style using a class that is used specifically to style those types of elements.
+
+### button[disabled], input[disabled] {}
+
+* `cursor: default` : Re-set default cursor for disabled elements.
 
 ### input[type="checkbox"], input[type="radio"] {}
 
@@ -207,7 +211,7 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 
 ## Non-semantic helper classes
 
-### .ir
+### .ir {}
 
 Add the `.ir` class to any element you are applying image-replacement to. Be sure to include `background-image: url(pathtoimage.png);` for that specific element so that image replacement can occur.
 
@@ -223,7 +227,7 @@ Add the `.ir` class to any element you are applying image-replacement to. Be sur
 
 * `.ir br { display: none; }` : Hide line breaks within the element as these mess up the off-screen positioning of the text
 
-### .hidden
+### .hidden {}
 
 Add the `.hidden` class to any elements that you want to hide from all presentations, including screen readers. It could be an element that will be populated later with JavaScript or an element you will hide with JavaScript. Do not use this for SEO keyword stuffing. That is just not cool.
 
@@ -231,7 +235,7 @@ Add the `.hidden` class to any elements that you want to hide from all presentat
 
 * `visibility: hidden` : Only included to avoid possible edge-cases in Window-Eyes screenreader where text is read out even when `display: none` is used. [[Source|http://h5bp.com/x]]
 
-### .visuallyhidden
+### .visuallyhidden {}
 
 Add the `.visuallyhidden` class to hide text from browsers but make it available for screen readers. You can use this to hide text that is specific to screen readers but that other users should not see. [[About invisible content|http://www.webaim.org/techniques/css/invisiblecontent/]], [[Hiding content for accessibility|http://snook.ca/archives/html_and_css/hiding-content-for-accessibility]], [[H5BP issue/research|https://github.com/h5bp/html5-boilerplate/issues/194/]]
 
@@ -244,7 +248,7 @@ Add the `.visuallyhidden` class to hide text from browsers but make it available
 * `position: absolute` : Remove from the flow of the document
 * `width: 1px` :
 
-### .invisible
+### .invisible {}
 
 Add the `.invisible` class to any element you want to hide without affecting layout. When you use `display: none` the element would effectively be removed from the layout (width = 0, height = 0), in some cases, you want the element to simply remain invisible while occupying the width and height that it has. 
 
@@ -252,7 +256,7 @@ Examples would be, having a form element that is hidden until another choice is 
 
 If you need the layout to not shift when you show/hide an element, this would be a class you would add/remove.   
 
-### clearfix
+### clearfix {}
 
 Adding `.clearfix` to an element will ensure that it always fully contains its floated children. There have been many variants of the clearfix hack over the years, and there are other hacks that can also help you to contain floated children, but the H5BP currently provides this [[micro clearfix|http://nicolasgallagher.com/micro-clearfix-hack/]] helper class.
 
@@ -280,6 +284,6 @@ Adding `.clearfix` to an element will ensure that it always fully contains its f
 ## Media Queries
 
 * The boilerplate makes it easy to get started with a "Mobile First" and [[Responsive Web Design|http://www.alistapart.com/articles/responsive-web-design/]] approach to development. But it's worth remembering that there are [[no silver bullets|http://www.cloudfour.com/css-media-query-for-mobile-is-fools-gold/]].
-* We include a couple of placeholder Media Queries to build up your mobile styles for wider viewports. It is recommended that you adapt these Media Queries based on the content of your site rather than mirroring the fixed dimensions of specific devices.
+* We include a placeholder Media Query to build up your mobile styles for wider viewports. It is recommended that you adapt these Media Queries based on the content of your site rather than mirroring the fixed dimensions of specific devices.
 * If you do not want to take a "Mobile First" approach, you can simply edit or remove these placeholder Media Queries. One possibility would be to work from wide viewports down and use `max-width` MQs instead, e.g., `@media only screen and (max-width: 480px)`.
 * Take a look into the [[Mobile Boilerplate|http://html5boilerplate.com/mobile/]] for additional features that are useful when developing mobile websites.
