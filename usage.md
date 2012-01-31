@@ -47,7 +47,7 @@ A helpful custom 404 to get you started.
 
 ### css
 
-The directory should contain all your project's CSS files. By default, the project includes some [[starting CSS|css]] to help you get started. You can either add your project styles to `style.css` where it is marked, or use additional CSS files. If you decide to use extra CSS files, please read the [[build script|build-script]] documentation to find out how you can have these files concatenated into a single file for production use.
+The directory should contain all your project's CSS files. By default, the project includes some [[starting CSS|css]] to help you get started. You can either add your project styles to `style.css` where it is marked, or use additional CSS files. If you decide to use extra CSS files, please read the [[Build script|build-script]] documentation to find out how you can have these files concatenated into a single file for production use.
 
 ### js
 
@@ -55,7 +55,7 @@ This directory should contain all your project's JS files. Libraries, plugins, a
 
 ### build
 
-By default, the project includes a powerful [[build script|build-script]] to automate various tasks and improve the performance of your website in a production environment.
+By default, the project includes a powerful [[Build script|build-script]] to automate various tasks and improve the performance of your website in a production environment.
 
 ### publish
 
