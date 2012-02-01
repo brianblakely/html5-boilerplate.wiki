@@ -13,7 +13,7 @@ This wiki guides you through all the features included in the HTML5 Boilerplate 
 
 * Read the [[License|license]] information.
 
-* Have questions? Check the [[FAQs|faqs]] or post them to the [[H5BP Google Group|http://h5bp.com/group]].
+* Have questions? Check the [[FAQs|faqs]] or post them to [Stack Overflow](http://stackoverflow.com/questions/tagged/html5boilerplate) or the [Github Issue Tracker](https://github.com/h5bp/html5-boilerplate/issues)
 
 
 ## The core of HTML5 Boilerplate
