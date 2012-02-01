@@ -15,16 +15,13 @@ The boilerplate ships with a number of features:
 
 ## Help! My code with Boilerplate is not working!
 
-* Breathe in and out.
-* Join our [mailing list](http://groups.google.com/group/html5boilerplate/).
-* Upload your code to [JsFiddle](http://jsfiddle.net/).
-* Write a mail to the mailing list explaining what you expect to happen, and what actually happens. Do not forget the link to your fiddle from the previous step! Voilá!
-* There is also a great community of people ready to help on [StackOverflow](http://stackoverflow.com)
+* Distill the core issue into a simple example hosted on [JsFiddle](http://jsfiddle.net/).
+* Ask the community of experienced developers on [StackOverflow](http://stackoverflow.com/questions/tagged/html5boilerplate) for help, and make sure to tag your question with `html5boilerplate`.
 
 
 ## No Seriously, it's Boilerplate's fault!
 
-If that's the case, please [submit an issue](https://github.com/h5bp/html5-boilerplate/issues) ASAP! Even better if you know the solution, as that would make it faster to fix (everyone wins!)
+If that's the case, please [submit an issue](https://github.com/h5bp/html5-boilerplate/issues). Even better if you know the solution, as that would make it faster to fix (everyone wins!)
 
 
 ## Can I integrate [[Twitter Bootstrap|http://twitter.github.com/bootstrap/]] with HTML5 Boilerplate?
