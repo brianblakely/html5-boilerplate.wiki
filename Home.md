@@ -37,7 +37,7 @@ HTML5 Boilerplate has separate build script projects to help improve the perform
 
 * [[Rake build script|https://github.com/h5bp/rake-build-script]] - _work in progress_.
 
-* [[Node build script|https://github.com/h5bp/rake-build-script]] - _work in progress_.
+* [[Node build script|https://github.com/h5bp/node-build-script]] - _work in progress_.
 
 
 ## Diving in
