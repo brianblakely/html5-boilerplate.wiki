@@ -29,6 +29,15 @@
 
 * Consider [not setting :hover states for touch devices](https://gist.github.com/1275792)
 
+### Working with CSS Media Queries
+
+* [[Essential Considerations for Crafting Media Queries|http://zomigi.com/blog/essential-considerations-for-crafting-quality-media-queries/]]
+
+* [[“Mobile first” CSS and getting Sass to help with legacy IE|http://nicolasgallagher.com/mobile-first-css-sass-and-ie/]]
+
+* [[Community discussion about Mobile First development|https://github.com/h5bp/html5-boilerplate/issues/816]]
+
+* [[Respond.js Media Query polyfill|https://github.com/scottjehl/Respond]]
 
 ## JavaScript
 
