@@ -29,11 +29,15 @@ This wiki guides you through all the features included in the HTML5 Boilerplate 
 * [[.htaccess|htaccess]] - The Apache web server config ([[other server config files|https://github.com/h5bp/server-configs]]).
 
 
-## The build tools 
+## Build scripts
 
-* [[Build script|build-script]] - An introduction and how-to-use for the build script.
+HTML5 Boilerplate has separate build script projects to help improve the performance of your site/app in a production environment. 
 
-* [[createproject.sh|createproject]] - Automate the creation of new H5BP-based projects.
+* [[Ant build script|https://github.com/h5bp/ant-build-script]] - How to [[merge the build script into your project|https://github.com/h5bp/ant-build-script/wiki/install]] and how to [[use the ant build script|https://github.com/h5bp/ant-build-script/wiki/introduction]].
+
+* [[Rake build script|https://github.com/h5bp/rake-build-script]] - _work in progress_.
+
+* [[Node build script|https://github.com/h5bp/rake-build-script]] - _work in progress_.
 
 
 ## Diving in
