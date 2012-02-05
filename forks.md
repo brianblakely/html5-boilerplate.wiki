@@ -77,7 +77,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[HTML5 Boilerplate Wordpress Theme | https://github.com/jayroh/html5_boilerplate_wordpress]]. Theme built with Compass and the Susy Grid Framework.
 
-* [[Roots Theme | http://rootstheme.com/]]. Starting theme based on HTML5 Boilerplate and CSS frameworks, [regularly updated](https://github.com/retlehs/roots/) with H5BP changes.
+* [[Roots Theme | http://www.rootstheme.com/]]. Starting theme based on HTML5 Boilerplate and Bootstrap from Twitter, [regularly updated](https://github.com/retlehs/roots/) with H5BP changes.
 
 * [[Thematic HTML5Boilerplate Theme | http://github.com/sams/Thematic-html5boilerplate]]. A Thematic theme for Wordpress using the goodness of HTML5 Boilerplate.
 
