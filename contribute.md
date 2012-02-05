@@ -23,7 +23,7 @@ Taking the time to create bug reports is great; submitting patches or new featur
 The best way to get your work merged into the project:
 
 1. Fork the project.
-2. Clone down your fork ( `git clone git://github.com/<username>/html5-boilerplate.git` ).
+2. Clone your fork ( `git clone git@github.com:<username>/html5-boilerplate.git` ).
 3. Create a topic branch to contain your change ( `git checkout -b my_feature` ).
 4. Create your changes, runs tests, and make sure everything works.
 5. Commit your changes in logical chunks. Please write [good commit messages](https://github.com/torvalds/subsurface/blob/master/README#L161).
