@@ -111,4 +111,4 @@ Nope. So far there have been no critical bugs within our code that we've fixed f
 However, the `.htaccess` and Build Script you probably didn't edit and therefore can be dropped into your existing sites without much trouble. So feel free to update those, and also update your Modernizr and jQuery versions to the latest versions they have. But remember to thoroughly test following any changes you make.
 
 
-**Has your question not been answered here? Please ask it in the [H5BP Google Group](http://h5bp.com/group)**
+**Has your question not been answered here? Please ask it in on StackOverflow**
