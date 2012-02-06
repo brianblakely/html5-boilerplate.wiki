@@ -2,7 +2,7 @@
 
 ## 3.0.0
 
-* **[[Removed|https://github.com/h5bp/html5-boilerplate/issues/826]] the ant build script. It has moved to a separate repo - [[ant-build-script|https://github.com/h5bp/ant-build-script]] - and its wiki contains instructions on how to [[merge it into your HTML5 Boilerplate clone|https://github.com/h5bp/ant-build-script/wiki/install]].
+* **[[Removed|https://github.com/h5bp/html5-boilerplate/issues/826]] the ant build script**. It has moved to a separate repo - [[ant-build-script|https://github.com/h5bp/ant-build-script]] - and its wiki contains instructions on how to [[merge it into your HTML5 Boilerplate clone|https://github.com/h5bp/ant-build-script/wiki/install]].
 * **[[Removed Respond.js|https://github.com/h5bp/html5-boilerplate/commit/af98e6fc516c1e9bef640307f66cf719289890b5]]**. The appropriate development strategy (or "mobile first" solution) is left up to developers to assess based on their project's needs. Worth reading the [[long discussion about this issue|https://github.com/h5bp/html5-boilerplate/issues/816]].
 * **CSS updated to reflect recent additions to [[normalize.css|https://github.com/necolas/normalize.css]]** and to provide better [[typography defaults|https://github.com/h5bp/html5-boilerplate/commit/380c4f80d83f8bca72f315bfa6a15b0c1af5b596]].
 * **Google Chrome Frame is no longer prompted by a script**. IE6 users are served links to install Chrome Frame or visit [[Browse Happy|http://browsehappy.com/]] to choose an alternative browser.
