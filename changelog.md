@@ -7,7 +7,7 @@
 * Google Chrome Frame is no longer prompted by a script. IE6 users are served links to install Chrome Frame or visit [[Browse Happy|http://browsehappy.com/]] to choose an alternative browser.
 * The viewport `meta` is no longer included `initial-scale=1`. This prevents [[iOS scaling bugs|https://github.com/h5bp/html5-boilerplate/issues/824]].
 * Improved 404 design.
-* Updated to Modernizr 2.5
+* Updated to Modernizr 2.5 with yepnope 1.5 and html5shiv 3.2
 * Updated to jQuery 1.7.1
 * [[Respond.js has been removed|https://github.com/h5bp/html5-boilerplate/commit/af98e6fc516c1e9bef640307f66cf719289890b5]]. The appropriate development strategy (or "mobile first" solution) is left up to developers to assess based on their project's needs. Worth reading the [[long discussion about this issue|https://github.com/h5bp/html5-boilerplate/issues/816]].
 * Simplified JS folder structure.
