@@ -160,6 +160,7 @@
 * [[Singapore Company Incorporation|http://www.servolve.com/]] - Servolve - Singapore Company Incorporation and Business Portal
 * [[Spotalike|http://www.spotalike.com]] - Name a track and get a Spotify playlist with similar songs, according to Last.fm
 * [[Solo|http://www.thrivesolo.com/]] - Project management for the modern freelancer
+* [[Square|https://squareup.com/]] - Accept credit card payments with your mobile phone
 * [[Stafford &amp; Rural Homes | http://www.sarh.co.uk/]] - Website for a UK-based Housing Association
 * [[Suit Direct|http://www.suitdirect.co.uk]] - Men's designer suits
 * [[SUNY Adirondack|http://www.sunyacc.edu]] - Drupal based website for community college
