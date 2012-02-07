@@ -33,7 +33,7 @@ This wiki guides you through all the features included in the HTML5 Boilerplate 
 
 HTML5 Boilerplate has separate build script projects to help improve the performance of your site/app in a production environment. 
 
-* [[Ant build script|https://github.com/h5bp/ant-build-script]] - How to [[merge the build script into your project|https://github.com/h5bp/ant-build-script/wiki/install]] and how to [[use the ant build script|https://github.com/h5bp/ant-build-script/wiki/introduction]].
+* [[Ant build script|https://github.com/h5bp/ant-build-script]] - How to [[merge the build script into your project|https://github.com/h5bp/ant-build-script/wiki/install]] and how to [[use the ant build script|https://github.com/h5bp/ant-build-script/wiki]].
 
 * [[Rake build script|https://github.com/h5bp/rake-build-script]] - _work in progress_.
 
