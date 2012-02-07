@@ -7,7 +7,6 @@ The boilerplate ships with a number of features:
 * HTML, CSS, and JavaScript starting points
 * A custom build of **Modernizr** which includes: 
  * Modernizr itself which detects HTML5 and CSS3 features and adds classes to the html tag to let you style accordingly. [[http://modernizr.com/docs/]]
- * Respond.js which is a polyfill that allows you to use media queries with browsers that do not support media queries such as IE6, 7, & 8 [[https://github.com/scottjehl/Respond]].
  * Yepnope an asynchronous resource loader that you can use to load scripts, styles, and resources asynchronously and conditionally [[http://yepnopejs.com]]. 
 * A [[build script|Build-script]]
 * A default configuration for the apache **web server** - [[htaccess]]. Configuration files for other servers are available in our [server-configs](https://github.com/h5bp/server-configs/) repo.
