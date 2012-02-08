@@ -60,4 +60,4 @@ To help with translation, please submit translations to the <a href="https://git
 
 ## Discussion
 
-Most of us can be found in freenode IRC channel #HTML5 and we also have a [Google Group](http://h5bp.com/group). We'd love your help answering other people's questions on the Google Group. There are also regular threads about H5BP on [StackOverflow](http://stackoverflow.com/search?tab=newest&q=%22html5%20boilerplate%22) that you can jump in on.
+Most of us can be found in freenode IRC channel #HTML5 and we also have a [currently closed](https://groups.google.com/forum/#!topic/html5boilerplate/yNdLDMic5aQ) [Google Group](http://h5bp.com/group). Please ask us on [twitter](http://twitter.com/h5bp) or StackOverflow (tag the question with [html5boilerplate](http://stackoverflow.com/questions/tagged/html5boilerplate) or [h5bp](http://stackoverflow.com/questions/tagged/h5bp)) or open an issue on [Github](http://github.com/h5bp/html5-boilerplate).
