@@ -18,6 +18,8 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Django-CMS HTML5 1140px Boilerplate | https://github.com/bitmazk/django-cms-html5-1140px-boilerplate]]: A django-cms project template
 
+* [[Drupal 7 HTML5 Boilerplate theme w/ SASS | http://drupal.org/project/boilerplate]]: A Drupal 7 base theme
+
 * [[Expressling | https://github.com/niftylettuce/expressling]]: Open source node.js + express application framework.
 
 * [[Flask Boilerplate | http://github.com/swaroopch/flask-boilerplate]]. Flask skeleton for Apache/mod_wsgi deployment
