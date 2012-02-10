@@ -103,3 +103,5 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 * [[Magento HTML5 Boilerplate Theme including CSS3PIE | https://github.com/zeljkoprsa/Magento-Boilerplate]]
 
 * [[HTML5 Boilerplate extension for TYPO3 | http://typo3.org/extensions/repository/view/html5boilerplate/current/]]
+
+* [[Nanoc HTML5 Boilerplate with Haml/Sass/Compass | https://github.com/jingoro/nanoc-html5boilerplate]]
