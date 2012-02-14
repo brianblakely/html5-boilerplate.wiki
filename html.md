@@ -66,7 +66,7 @@ If you are serving your site on a non-standard port, you will need to set this h
 
 The next key line that’s worth looking at is the Viewport meta tag ([explanation](https://docs.google.com/present/view?id=dkx3qtm_22dxsrgcf4)):
 
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="viewport" content="width=device-width">
 
 There are a few different options that you can use with this meta tag. You can find out more in [the Apple developer docs](http://j.mp/mobileviewport).
 
