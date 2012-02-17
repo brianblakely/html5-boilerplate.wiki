@@ -14,6 +14,13 @@ In case you need more settings, just extend the array literal instead of [`.push
 var _gaq = [['_setAccount', 'UA-XXXXX-X'], ['_trackPageview'], ['_setAllowAnchor', true]];
 ```
 
+## Anonymize IP Addresses
+
+In some countries, no personal data may be transferred outside jurisdictions that have have not similarly strict laws (ie. from Germany to outside the EU). Thus a webmaster using the google analytics script may have to ensure that no personal (trackable) data is transferred to the US.  You can do that with [the `_gat.anonymizeIp` option](http://code.google.com/apis/analytics/docs/gaJS/gaJSApi_gat.html#_gat._anonymizeIp).  In use it looks like this:
+
+```js
+var _gaq = [['_setAccount', 'UA-XXXXX-X'], ['_gat._anonymizeIp'], ['_trackPageview']];
+```
 
 ## Track jQuery AJAX Requests in Google Analytics
 
