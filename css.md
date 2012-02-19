@@ -1,6 +1,6 @@
 # The CSS
 
-The HTML5 Boilerplate uses 111[[CSS normalization|http://necolas.github.com/normalize.css]] combined with other useful default styles. It comes packaged with a handful of common helper classes and a base print style sheet. The HTML5 Boilerplate favours a "mobile first" approach to design and development; some placeholder Media Queries are included to help you on your way. 
+The HTML5 Boilerplate uses [[CSS normalization|http://necolas.github.com/normalize.css]] combined with other useful default styles. It comes packaged with a handful of common helper classes and a base print style sheet. The HTML5 Boilerplate favours a "mobile first" approach to design and development; some placeholder Media Queries are included to help you on your way. 
 
 This starting CSS does not rely on the presence of conditional classnames, conditional style sheets, or Modernizr. Hence the use of "safe CSS hacks" to target IE6/7 where needed.
 
