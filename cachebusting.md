@@ -1,4 +1,7 @@
+# Version Control with Cachebusting
+
 ## Why do you need to cache JavaScript CSS?
+
 Web page designs are getting richer and richer, which means more scripts and stylesheets in the page. A first-time visitor to your page may have to make several HTTP requests, but by using the Expires header you make those components cacheable. This avoids unnecessary HTTP requests on subsequent page views. Expires headers are most often used with images, but they should be used on all components including scripts, stylesheets etc.
 
 ## How does HTML5 Boilerplate handle JavaScript CSS cache?
