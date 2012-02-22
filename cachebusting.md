@@ -5,7 +5,7 @@
 Web page designs are getting richer and richer, which means more scripts and stylesheets in the page. A first-time visitor to your page may have to make several HTTP requests, but by using the Expires header you make those components cacheable. This avoids unnecessary HTTP requests on subsequent page views. Expires headers are most often used with images, but they should be used on all components including scripts, stylesheets etc.
 
 ## How does HTML5 Boilerplate handle JavaScript and CSS cache?
-HTML5 Boilerplate comes with server configuration files: .htacess, web.config and nginx.conf. These files tell the server to add JavaScript and CSS cache control.
+HTML5 Boilerplate comes with server configuration files: .htaccess, web.config and nginx.conf. These files tell the server to add JavaScript and CSS cache control.
 
 ## When do you need to use version control with cachebusting?
 Traditionally, if you use a far future Expires header you have to change the component's filename whenever the component changes.
