@@ -35,7 +35,7 @@ On Mac , people using ports can run the following command `port install ant-cont
 
 ### If you're on Windows...
 
-* Get the [[Java JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (JRE isn't enough)
+* Get the [[Java JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (JRE isn't enough but can someone define which of the four links is preferred?)
 * Get [[WinAnt|http://code.google.com/p/winant/]] and point the installer to `Program Files/Java/jre6/bin/`
 
 ### Using the Build Script
