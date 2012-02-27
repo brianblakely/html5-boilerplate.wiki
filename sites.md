@@ -79,6 +79,7 @@
 
 ### I
 
+* [[IDG|http://idg.com/]] - International Data Group
 * [[Initializr|http://www.initializr.com]] - Initializr is an HTML5 templates generator to help you getting started with a new web project based on HTML5 Boilerplate
 * [[intellisult.com|http://www.intellisult.com]] - The best and most intelligent insult generator on the web!
 * [[Introduce Me|http://introd.uce.me]] - A web app for introducing people to each other
