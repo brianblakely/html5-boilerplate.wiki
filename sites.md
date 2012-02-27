@@ -65,6 +65,7 @@
 * [[GoldCoast Oceanfest 2012|http://goldcoastoceanfest.co.uk/]] - A UK Surf &amp; Music Festival
 * [[Google Music Tour|http://music.googlevendorcontent.com/about/tour/]]
 * [[Grocery Manufacturers Association|http://www.gmaonline.org/]]
+* [[Getquantify|http://www.getquantify.com/]]
 
 ### H
 
