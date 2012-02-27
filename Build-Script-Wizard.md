@@ -48,7 +48,7 @@
 <li>3) Now, look in your H5BP project folder and see that there is a newly created "publish" directory within your project.  Inside, you will find your minified CSS, JS and along with duplicates of the files from your original directory. This new set of files within "publish" is your production code.  The site should look and function the same in browser as it did before, but only now faster!</li>
 </ul>
 <blockquote>
-<p>Note: If your new pages do not render in browser the same as they did before your ran the build script, click here.</p>
+<p>Note: If your new pages do not render in browser the same as they did before your ran the build script, <a href="https://github.com/h5bp/ant-build-script/wiki">click here</a> (see <i>Troubleshooting</i> at the bottom).</p>
 </blockquote>
 <h3>Going Further</h3>
 <p>There are a few different build options:</p>
