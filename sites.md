@@ -144,6 +144,7 @@
 * [[PennyAce.com|http://pennyace.com/]] - One Search. All Auctions.
 * [[Photry.com|http://www.photry.com/]] - Cloud Photo Storage
 * [[PicsCraft |http://picscraft.com/demo/]] - Free Image Hosting Script
+* [[Pique Interactive|http://piqueinteractive.com/]] - An interactive collective
 * [[Playcobalt.com|http://playcobalt.com]]
 * [[Plink|http://labs.dinahmoe.com/plink/]] - Multiplayer music experience
 
