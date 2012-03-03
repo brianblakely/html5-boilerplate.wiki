@@ -44,6 +44,7 @@
 
 * [[DarkWingsGuild|http://darkwingsguild.com/]]
 * [[dcurt.is|http://dcurt.is/]]
+* [[dl.bukkit.org|http://dl.bukkit.org/]]
 * [[doe.vc|http://doe.vc/]] - An URL shortener for 5% blood donation&#39;s campaign
 * [[Donald Jenkins|http://donaldjenkins.com/]]
 * [[De Eerste Kamer|http://deeerstekamer.nl/]] - Dutch Local Business e-commerce website
