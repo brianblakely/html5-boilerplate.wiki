@@ -2,7 +2,7 @@
 
 Granularly adjust the way your application interacts with search engines, browsers, and other applications with easy-to-include elements within the `head` of your HTML documents.
   
-## [[DNS prefetching|DNS-prefetching]] 
+## [[DNS prefetching|DNS-Prefetching]] 
    
 ### Enable manual DNS prefetching.
 
@@ -23,7 +23,7 @@ You can use as many of these as you need, but it's best if they are all immediat
 
 **_WARNING:_** THIS MAY MAKE YOUR SITE SLOWER IF YOU RELY ON RESOURCES FROM FOREIGN DOMAINS.
 
-**Read a lot more on our comprehensive page about [[DNS prefetching|DNS-prefetching]]**
+**Read a lot more on our comprehensive page about [[DNS prefetching|DNS-Prefetching]]**
 
 
 ## Search
