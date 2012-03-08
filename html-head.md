@@ -54,19 +54,37 @@ Sites with in-site search functionality should be strongly considered for a brow
 <link rel="search" title="" type="application/opensearchdescription+xml" href="">
 ```
 
-## Suppress IE6 image toolbar
+## Internet Explorer
+
+### Suppress IE6 image toolbar
 
 Kill IE6's pop-up-on-mouseover toolbar for images that can interfere with certain designs and be pretty distracting in general.
 
 ```
 <meta http-equiv="imagetoolbar" content="false">
 ```
+
+### Prompt users to switch to "Desktop Mode" in IE10 Metro
+
+IE10 does not support plugins, such as Flash, in Metro Mode.  If your site requires plugins, you can let users know that via the X-UA-Compatible meta element, which will prompt them to switch to Desktop Mode.
+
+```
+<meta http-equiv="X-UA-Compatible" content="requiresActiveX=true">
+```
+
+Here's what it looks like alongside H5BP's default X-UA-Compatible values:
+
+```
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1,requiresActiveX=true">
+```
+
+You can find more information in [[Microsoft's IEBlog post about prompting for plugin use in IE10 Metro Mode|http://blogs.msdn.com/b/ie/archive/2012/01/31/web-sites-and-a-plug-in-free-web.aspx]].
     
-## IE9 Pinned Sites
+## IE Pinned Sites (IE9+)
 
 Enabling your application for pinning will allow IE9 users to add it to their Windows Taskbar and Start Menu.  This comes with a range of new tools that you can easily configure with the elements below.  See more [[documentation on IE9 Pinned Sites|http://msdn.microsoft.com/en-us/library/gg131029.aspx]].
 
-### Name the pinned site for Windows
+### Name the Pinned Site for Windows
 
 Without this rule, Windows will use the page title as the name for your application.
 
@@ -90,9 +108,9 @@ If the site should go to a specific URL when it is pinned (such as the homepage)
 <meta name="msapplication-starturl" content="http://www.example.com/index.html?pinned=true">
 ```
 
-### Recolor IE9's controls manually
+### Recolor IE's controls manually for a Pinned Site
 
-IE9 will automatically use the overall color of your Pinned Site's favicon to shade its browser buttons. UNLESS you give it another color here. Only use named colors ("red") or hex colors ("#f00").
+IE9+ will automatically use the overall color of your Pinned Site's favicon to shade its browser buttons. UNLESS you give it another color here. Only use named colors ("red") or hex colors ("#f00").
 
 ```
 <meta name="msapplication-navbutton-color" content="#f00">
@@ -106,7 +124,7 @@ If the site should open at a certain window size once pinned, you can specify th
 <meta name="msapplication-window" content="width=800;height=600">
 ```
 
-### Jump List (right-click) "Tasks"
+### Jump List "Tasks" for Pinned Sites
 
 Add Jump List Tasks that will appear when the Pinned Site's icon gets a right-click. Each Task goes to the specified URL, and gets its own mini icon (essentially a favicon, a 16x16 .ICO).  You can add as many of these as you need.
 
@@ -114,6 +132,7 @@ Add Jump List Tasks that will appear when the Pinned Site's icon gets a right-cl
 <meta name="msapplication-task" content="name=Task 1;action-uri=http://host/Page1.html;icon-uri=http://host/icon1.ico">
 <meta name="msapplication-task" content="name=Task 2;action-uri=http://microsoft.com/Page2.html;icon-uri=http://host/icon2.ico">
 ```
+
 
 ## Facebook Open Graph data
 
