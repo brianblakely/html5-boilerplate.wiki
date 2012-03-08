@@ -39,7 +39,7 @@ Read on for a detailed look at each part of the CSS.
 
 * `margin: 0` : Removes margin in all browsers.
 
-* `font-size: 1em; line-height: 1.4` : Set the base font size to the default font-size in browsers (16px) and line height to 22px. By using ems or %, we allow text resizing in IE6/7. 
+* `font-size: 1em; line-height: 1.4` : Set font-size and line-height to readable defaults. Use browser default font-size, equivalent to 16px.
 
 ### ::-moz-selection and ::selection 
 
@@ -215,17 +215,11 @@ We zero out the border, margin, and padding on `form` and `fieldset`.
 
 Add the `.ir` class to any element you are applying image-replacement to. Be sure to include `background-image: url(pathtoimage.png);` for that specific element so that image replacement can occur.
 
-* `display: block` : Without this, image-replacement won't work on inline elements (e.g. `span`)
 * `border: 0` : Remove the default border from elements like `button`
-* `text-indent: -999em` : Hide the text off-screen
-* `overflow: hidden` : Clip the text and prevent the focus outline from extending off-screen in some browsers.
+* `font: 0/0 a` : Crush the text down to take up no space
+* `text-shadow: none` : Remove any text shadows
+* `color: transparent` : Hide any residual text in Safari 4 and any mobile devices that may need it
 * `background-color: transparent` : Hide the default background color on elements like `button`
-* `background-repeat: no-repeat` : Prevent tiling of the background image
-* `text-align: left` : Make sure the text is left aligned for the negative text-indent to work
-* `direction: ltr` : Avoid problems with the off-screen text in `rtl` settings
-* `*line-height: 0` : Hide text of submit inputs in IE6/7
-
-* `.ir br { display: none; }` : Hide line breaks within the element as these mess up the off-screen positioning of the text
 
 ### .hidden {}
 
