@@ -39,7 +39,7 @@ Read on for a detailed look at each part of the CSS.
 
 * `margin: 0` : Removes margin in all browsers.
 
-* `font-size: 13px; line-height: 1.231` : Set base font size to 13px and line height to 16px. A known limitation is the prevention of text resizing in IE6/7. Changing the `font-size` to use `em` or `%` units will allow resizing in those legacy browsers.
+* `font-size: 1em; line-height: 1.4` : Set the base font size to the default font-size in browsers (16px) and line height to 22px. By using ems or %, we allow text resizing in IE6/7. 
 
 ### ::-moz-selection and ::selection 
 
