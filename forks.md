@@ -90,6 +90,8 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 ## HTML5 Boilerplate Frameworks
 
+* [[Silverstripe HTML5 Boilerplate Theme | https://github.com/alex-zige/h5bp-silverstripe]] Theme based on 'blackcandy' and inherited all h5bp default features.  
+
 * [[Concrete5 HTML5 Boilerplate Starter Theme | http://www.concrete5.org/marketplace/themes/theme-blank-html5-boilerplate/]]
 
 * [[Jekyll HTML5 Boilerplate Template with Compass | https://github.com/ericdfields/HTML5-Boilerplate-Jekyll-Template]]
