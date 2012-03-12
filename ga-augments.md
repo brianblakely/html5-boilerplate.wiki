@@ -94,7 +94,3 @@ $(function(){
     }); 
 });
 ```
-
-## Track what social networks your users logged in
-
-https://github.com/stereobooster/social_detector
