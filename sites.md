@@ -32,7 +32,8 @@
 
 ### C
 
-* [[Chukar Cherries |http://www.chukar.com/]] - Ecommerce
+* [[Chukar Cherries|http://www.chukar.com/]] - Ecommerce
+* [[Coke - Project Re:Brief by Google|http://www.projectrebrief.com/coke]]
 * [[Coleman Entrepreneurship Center at DePaul University|http://coleman.depaul.edu/]]
 * [[Color Api|http://www.colorapi.com/]] - Get color swatches from Flickr searches
 * [[ConceptSpace|http://conceptspace.at/]] - Austrian event venue
