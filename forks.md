@@ -65,7 +65,10 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 * [[Zend Frameword + HTML 5 Boilerplate | http://chrisoconnell.github.com/HTML5Boilerplate-ZF-edition/]] : Bringing the awesome-ness of HTML5 Boilerplate and the Zend Framework together!
 
 * [[HTML5 Boilerplate Zend Framework Integration | https://github.com/muiku/h5bp-zendframework]]. Yet another ZF integration.
-  * [[The H5BP ant build script Zend Framework integration | https://github.com/muiku/h5bp-antbs-zendframework]]
+
+* [[The H5BP ant build script Zend Framework integration | https://github.com/muiku/h5bp-antbs-zendframework]]
+
+* [[HTML5 BoilerKick Framework | http://centuryseven.wordpress.com/]]. A customized integration of HTML5 Boilerplate & 99Lime's KickStart.
 
 ## HTML5 Boilerplate themes for WordPress
 
