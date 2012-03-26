@@ -2,7 +2,7 @@
 
 The build script is a tool that optimizes your code for production use on the web.
 
-## Why use it?.
+## Why use it?
 
 Faster page load times and happy end users :)
 
