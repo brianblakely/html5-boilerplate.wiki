@@ -30,6 +30,7 @@ The best way to get your work merged into the project:
 6. Push the branch up ( `git push origin my_feature` ).
 7. [Open a Pull Request](http://help.github.com/send-pull-requests/) with a clear title and description.
 
+You might also want to read this helpful guide on [how to properly contribute to open source projects on GitHub](http://gun.io/blog/how-to-github-fork-branch-and-pull-request/).
 
 ### HTML coding conventions
 
