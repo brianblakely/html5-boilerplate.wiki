@@ -116,7 +116,7 @@
 * [[Markdrop|http://markdrop.com/]]
 * [[Masondesu|http://masondesu.com/]] - BETA as hell, but you&#39;ll have a good time anyway. 
 * [[Meraki |http://meraki.com/]] - Cloud-managed Networking.
-* [[Mercedes-Benz A-Class |a-class.mercedes-benz.com]] - New A-Class Mercedes-Benz – impressive website
+* [[Mercedes-Benz A-Class |http://a-class.mercedes-benz.com/]] - New A-Class Mercedes-Benz – impressive website
 
 * [[Mike Dignam | http://www.mikedignam.com/]] - Mike Dignam is an acoustic guitarist/vocalist from the UK
 * [[Modea | http://www.modea.com]] - a digital advertising agency specializing in digital media, advertising, and internet marketing.
