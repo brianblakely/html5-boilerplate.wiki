@@ -2,11 +2,11 @@
 
 ### Quotes
 
-In HTML, we use `"` as quotes around attribute values, like this:
+In HTML, we use double quotes (`"`) around attribute values, like this:
 
     <a href="foo">bar</a>
 
-In JavaScript, we use `'` as much as possible.
+In JavaScript, we use single quotes (`'`) as much as possible.
 
     alert('qux');
 
@@ -16,30 +16,30 @@ This way, we can use consistent quotes when writing HTML inside of JS:
 
 ### IE `html` tag classes
 
-A series of ‘if’ statements detecting the IE browser version and applying the relevant class to the html tag. The benefit of this is it allows CSS fixes for specific IE version without needing to use hacks such as:
+A series of `if` statements detecting the IE browser version and applying the relevant class to the html tag. The benefit of this is it allows CSS fixes for specific IE version without needing to use hacks such as:
 
     .this_element { float:right; margin-top: 10px; *margin-top: 5px; }
 
-Hacks like these are commonly used to overcome bugs in the IE6/7 rendering engines. But if you are using conditional classnames on the `html` element, you could write your CSS like this:
+Hacks like these are commonly used to overcome bugs in the IE6/7 rendering engines. If you are using conditional classnames on the `html` element, you could write your CSS like this:
 
     .this_element { float:right; margin-top: 10px; }
     .ie6 .this_element { margin-top: 5px; }
 
 **Why?**
 
-* This fixes a [file blocking issue](http://webforscher.wordpress.com/2010/05/20/ie-6-slowing-down-ie-8/) discovered by Stoyan Stefanov and Markus Leptien.
+* This fixes a [file blocking issue](http://webforscher.wordpress.com/2010/05/20/ie-6-slowing-down-ie-8/ "IE 6 slowing down IE 8") discovered by Stoyan Stefanov and Markus Leptien.
 * It avoids an empty comment that also fixes the above issue.
-* CMSes like Wordpress and Drupal use the body class more heavily. This makes integrating there a touch simpler.
+* CMSes like WordPress and Drupal use the body class more heavily. This makes integrating there a touch simpler.
 * It doesn't validate as HTML4 but does validate as HTML5. Deal with it.
-* It plays nicely with a technique to kick off your page-specific Javascript [based on your markup](http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/).
+* It plays nicely with a technique to kick off your page-specific JavaScript [based on your markup](http://paulirish.com/2009/markup-based-unobtrusive-comprehensive-dom-ready-execution/).
 * It uses the same element as Modernizr (and Dojo). That feels nice.
 * It can improve the clarity of code in multi-developer teams.
 
 ### The `<html>`,`<head>` and `<body>` tags  
 
-HTML5 doesn’t require the `<html>`,`<head>` and `<body>` tags (browsers add them if missing), but you should always use them !
+HTML5 doesn’t require the `<html>`,`<head>` and `<body>` tags (browsers add them if missing), but you should always use them!
 
-* If, for example, you omit the `<body>` tag in IE, use the [html5shiv](http://code.google.com/p/html5shiv/) and don't have any visible content (like text, images...) in front of a new HTML5 element, that element with all the content from inside it will be [included by IE in the `<head>` tag](https://gist.github.com/846669).
+* If, for example, you omit the `<body>` tag in IE, use the [html5shiv](http://code.google.com/p/html5shiv/) and don't have any visible content (like text, images, etc.) in front of a new HTML5 element, that element with all the content from inside it will be [included by IE in the `<head>` tag](https://gist.github.com/846669).
 
 ### The order of charset, meta tags, and `<title>`...
 
@@ -47,7 +47,7 @@ As recommended by [the HTML5 spec](http://www.whatwg.org/specs/web-apps/current-
 
 The charset should also come before the `<title>` tag, due to [[potential XSS vectors |http://code.google.com/p/doctype/wiki/ArticleUtf7]].
 
-The meta tag for compatibility mode needs to be before all elements except title & meta [[source: msdn |http://h5bp.com/f]] And that same meta tag, can only be invoked for Chrome Frame if it is within the [[first 1024 bytes |http://code.google.com/p/chromium/issues/detail?id=23003]].
+The meta tag for compatibility mode [needs to be before all elements except title and meta](http://h5bp.com/f "Defining Document Compatibility - MSDN"). And that same meta tag can only be invoked for Google Chrome Frame if it is within the [[first 1024 bytes |http://code.google.com/p/chromium/issues/detail?id=23003]].
 
 
 ### Make sure the latest version of IE is used
@@ -56,15 +56,20 @@ Versions 8 and 9 of Internet Explorer contain multiple rendering engines. So eve
 
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
 
-The meta tag tells the IE rendering engine two things: first, it should use the latest, or edge, version of the IE rendering environment; second, if already installed, it should use the Chrome frame’s rendering engine. This meta tag ensures that anyone browsing your site in IE is treated to the best possible user experience that their browser can offer.
+The meta tag tells the IE rendering engine two things: 
 
-This line breaks validation, and the Chromeframe part won't work inside a conditional comment. One workaround is to use the apache/nginx/IIS/lighthttpd configuration to send these as headers instead. You also might want to read [[Validating: X-UA-Compatible |http://groups.google.com/group/html5boilerplate/browse_thread/thread/6d1b6b152aca8ed2#]]
+1. It should use the latest, or edge, version of the IE rendering environment
+2. If already installed, it should use the Google Chrome Frame rendering engine. 
+
+This meta tag ensures that anyone browsing your site in IE is treated to the best possible user experience that their browser can offer.
+
+This line breaks validation, and the Google Chrome Frame part won't work inside a conditional comment. One workaround is to use the apache/nginx/IIS/lighthttpd configuration to send these as headers instead. You also might want to read [[Validating: X-UA-Compatible |http://groups.google.com/group/html5boilerplate/browse_thread/thread/6d1b6b152aca8ed2#]]
 
 If you are serving your site on a non-standard port, you will need to set this header on the server-side. This is because the IE preference option 'Display intranet sites in Compatibility View' is checked by default.
 
 ### Mobile Viewport – Creating a mobile version
 
-The next key line that’s worth looking at is the Viewport meta tag ([explanation](https://docs.google.com/present/view?id=dkx3qtm_22dxsrgcf4)):
+The next key line that’s worth looking at is [the `viewport` meta tag](https://docs.google.com/present/view?id=dkx3qtm_22dxsrgcf4 "Viewport and Media Queries - The Complete Idiot's Guide"):
 
     <meta name="viewport" content="width=device-width">
 
@@ -82,7 +87,7 @@ The CSS link is fairly straight-forward though it is worth mentioning that `medi
 
 ### Modernizr, Yepnope, Respond
 
-[Modernizr](http://modernizr.com) is a Javascript library which hooks into the class attribute of the opening `html` tag (Line 2 in both versions of the Boilerplate), generates class names using feature detection, and sets up all browsers to properly render HTML5 elements.
+[Modernizr](http://modernizr.com) is a JavaScript library which hooks into the class attribute of the opening `html` tag (Line 2 in both versions of the Boilerplate), generates class names using feature detection, and sets up all browsers to properly render HTML5 elements.
 
 (Wondering why the [HTML5 Shiv](https://code.google.com/p/html5shiv/) project, which uses JavaScript to fix the issues IE and others have with rendering HTML5, hasn’t been included in the boilerplate? The HTML5 Shiv is actually incorporated into Modernizr.)
 
@@ -101,7 +106,7 @@ If you provided a basic style first and provided detailed styling rules based on
 
 In H5BP 2.0, Yepnope is also used to load Google Analytics snippet asynchronously.
 
-If you do not wish to use this custom build of modernizr, make sure you also change the Google analytics snippet to not be loaded via the Yepnope resource loader (See section on Google Analytics below). 
+If you do not wish to use this custom build of modernizr, make sure you also change the Google Analytics snippet to not be loaded via the Yepnope resource loader (see section on Google Analytics below). 
 
 
 ### `no-js`
@@ -110,7 +115,7 @@ I prefer writing explicit styles for the user without JavaScript. Most of my sit
 
 As well as improving HTML5 support, Modernizr also adds a series of class names to the `html` tag, where it initially says `no-js`, according to the browsers support for CSS3 and HTML5. This allows you to target parts of your CSS at only supporting browsers, leaving the rest to serve the plainer, albeit functional, version.
 
-In general, in order to keep page load times to a minimum, it's best to call any Javascript at the end of the page -- because if a script is slow to load from an external server, it may cause the whole page to hang. That said, the Modernizr script *needs* to run *before* the browser begins rendering the page, so that browsers lacking support for some of the new HTML5 elements are able to handle them properly. Therefore the Modernizr script is the only Javascript file loaded at the top of the document.
+In general, in order to keep page load times to a minimum, it's best to call any JavaScript at the end of the page -- because if a script is slow to load from an external server, it may cause the whole page to hang. That said, the Modernizr script *needs* to run *before* the browser begins rendering the page, so that browsers lacking support for some of the new HTML5 elements are able to handle them properly. Therefore the Modernizr script is the only JavaScript file loaded at the top of the document.
 
 # After the `head` element
 
@@ -137,7 +142,7 @@ The following line provides the page with a fallback should the CDN version of t
 Finally, we get the latest version of the Google Analytics tracking code. This latest version includes a few new handy tricks from an analytics perspective, and also loads faster than the previous version. Google recommends that this script be placed at the top of the page. Factors to consider: if you place this script at the top of the page, you’ll be able to count users who don’t fully load the page, and you’ll incur the max number of simultaneous connections of the browser.
 
 H5BP 2.0 uses Yepnope to load the analytics script asynchronously. As mentioned earlier, if you intend to use
-without Modernizr's custom build, look up <http://mathiasbynens.be/notes/async-analytics-snippet> and <http://code.google.com/apis/analytics/docs/tracking/asyncTracking.html>. 
+without Modernizr's custom build, read [Optimizing the asynchronous Google Analytics snippet](http://mathiasbynens.be/notes/async-analytics-snippet) and [Tracking Site Activity - Google Analytics](http://code.google.com/apis/analytics/docs/tracking/asyncTracking.html). 
 
 ### Google Chrome Frame
 
@@ -145,6 +150,6 @@ We finally have a Chrome Frame that [you do not need administrative rights to in
 
 ### Thanks!
 
-Much of this guide was extracted from [[an unofficial guide to html5 boilerplate |http://designreviver.com/articles/an-unofficial-guide-to-the-html5-boilerplate/]] — thank you!
+Much of this guide was extracted from [[An Unofficial Guide to the HTML5 Boilerplate |http://designreviver.com/articles/an-unofficial-guide-to-the-html5-boilerplate/]] - thank you!
 
-*If you have also contributed to this guide.. please drop your name here: Design Reviver, Paul Irish, Divya Manian, Mathias Bynens, Ruthie BenDor *
+*If you have also contributed to this guide please drop your name here: Design Reviver, Paul Irish, Divya Manian, Mathias Bynens, Ruthie BenDor*
