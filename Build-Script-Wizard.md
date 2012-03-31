@@ -19,11 +19,10 @@
 <h2>Which added tool are you using?</h2>
 <ul>
 <li><a href="#default" class="nav">None. Just the build script.</a></li>
-<li><a href="#wordpress" class="nav">Wordpress (PHP)</a></li>
-<li><a href="#cake" class="nav">Cake (Coffeescript)</a></li>
+<li><a href="#wordpress" class="nav">WordPress (PHP)</a></li>
+<li><a href="#cake" class="nav">Cake (CoffeeScript)</a></li>
 <li><a href="#rake" class="nav">Rake (Ruby)</a></li>
 <li><a href="#rake" class="nav">Django (Python)</a></li>
-
 </ul>
 <p class="dwn">
 <span class="button"><a class="nav" href="#panel-2">Go Back</a></span>
@@ -32,9 +31,9 @@
 <section id="default">
 <h3>Using the Build Script</h3>
 <ul>
-<li>1) Mac users, open the application "Terminal".  Windows users, open command line interface by doing Start Menu > Run > <code><span class="pln">cmd</span><span class="pun">.</span><span class="pln">exe</span></code>.  However, Windows users, we created a friendly <code><span class="pln">runbuildscript</span><span class="pun">.</span><span class="pln">bat</span></code> file for you if you'd like to avoid the command line and navigate to the build directory within your project. </li>
+<li>1) Mac users, open the application "Terminal".  Windows users, open command line interface by doing Start Menu > Run > <code><span class="pln">cmd</span><span class="pun">.</span><span class="pln">exe</span></code>.  For Windows users, we have created a friendly <code><span class="pln">runbuildscript</span><span class="pun">.</span><span class="pln">bat</span></code> file for you if you'd like to avoid the command line and navigate to the build directory within your project. </li>
 </ul>
-<p>For those of you new to terminal or command line, use the change directory command followed by the directory path. for example...</p>
+<p>For those of you new to terminal or command line, use the change directory command followed by the directory path. For example:</p>
 <pre><code><span class="pln">cd sites</span><span class="pun">/</span><span class="pln">your</span><span class="pun">-</span><span class="pln">site</span><span class="pun">/</span><span class="pln">build</span><span class="pun">/</span><span class="pln"><br /></span></code></pre>
 <blockquote>
 <p>Note: To ensure you've navigated to the correct directory, you may want to now check the files within the current directory. Mac users can type "ls" in terminal. Windows users should type "dir" in command line. If the file list returned is what you were expecting, move to step 2. Otherwise, check the directory location in Finder or Windows Explorer and start over.</p>
@@ -45,10 +44,10 @@
 <pre><code><span class="pln">ant build</span></code></pre>
 <p>The H5BP build script will begin to run and compress your files.  At the very end you should see "BUILD SUCCESSFUL" followed by the total time it took to build.</p>
 <ul>
-<li>3) Now, look in your H5BP project folder and see that there is a newly created "publish" directory within your project.  Inside, you will find your minified CSS, JS and along with duplicates of the files from your original directory. This new set of files within "publish" is your production code.  The site should look and function the same in browser as it did before, but only now faster!</li>
+<li>3) Now, look in your H5BP project folder and see that there is a newly created "publish" directory within your project.  Inside, you will find your minified CSS and JS, along with duplicates of the files from your original directory. This new set of files within "publish" is your production code.  The site should look and function the same in browser as it did before, only faster!</li>
 </ul>
 <blockquote>
-<p>Note: If your new pages do not render in browser the same as they did before your ran the build script, <a href="https://github.com/h5bp/ant-build-script/wiki">click here</a> (see <i>Troubleshooting</i> at the bottom).</p>
+<p>Note: If your new pages do not render in browser the same as they did before you ran the build script, <a href="https://github.com/h5bp/ant-build-script/wiki">see the <i>Troubleshooting</i> section</a> of the build script help page.</p>
 </blockquote>
 <h3>Going Further</h3>
 <p>There are a few different build options:</p>
@@ -58,10 +57,10 @@
 </p>
 </section>
 <section id="wordpress">
-<h3>Wordpress integration</h3>
-<p>Check out Jay George's wordpress screencast videos: <a href='http://www.jaygeorge.co.uk/1-html5-buildscript-wordpress-1/'>http://www.jaygeorge.co.uk/1-html5-buildscript-wordpress-1/</a></p>
-<p>Using the build script on a Wordpress theme introduces a significant problem: Wordpress themes are installed to a website's <code><span class="str">/wp-content/</span><span class="pln">themes</span><span class="pun">/&lt;</span><span class="pln">theme</span><span class="pun">-</span><span class="pln">name</span><span class="pun">&gt;</span></code> directory while the build script's output references the minified/concatenated files in a relative URI as <code><span class="pln">js</span><span class="pun">/</span><span class="pln">scripts</span><span class="pun">-</span><span class="pln">xxxx</span><span class="pun">.</span><span class="pln">min</span><span class="pun">.</span><span class="pln">js</span></code>. Therefore, output of the build script will reference files in the wrong location.</p>
-<p>To make the build script output files that reference the correct url <code><span class="str">/wp-content/</span><span class="pln">themes</span><span class="pun">/&lt;</span><span class="pln">theme</span><span class="pun">-</span><span class="pln">name</span><span class="pun">&gt;</span><span class="str">/js/</span><span class="pln">scripts</span><span class="pun">-</span><span class="pln">xxxx</span><span class="pun">.</span><span class="pln">js</span></code>, the build.xml file must be modified. Edit the 2 regular expressions near lines 599 (for js) and 699 (for css) to include the Wordpress PHP that dynamically references the theme's folder: (the line to add is indented)</p>
+<h3>WordPress integration</h3>
+<p>Check out Jay George's WordPress screencast videos: <a href='http://www.jaygeorge.co.uk/1-html5-buildscript-wordpress-1/'>http://www.jaygeorge.co.uk/1-html5-buildscript-wordpress-1/</a></p>
+<p>Using the build script on a WordPress theme introduces a significant problem: WordPress themes are installed to a website's <code><span class="str">/wp-content/</span><span class="pln">themes</span><span class="pun">/&lt;</span><span class="pln">theme</span><span class="pun">-</span><span class="pln">name</span><span class="pun">&gt;</span></code> directory while the build script's output references the minified/concatenated files in a relative URI as <code><span class="pln">js</span><span class="pun">/</span><span class="pln">scripts</span><span class="pun">-</span><span class="pln">xxxx</span><span class="pun">.</span><span class="pln">min</span><span class="pun">.</span><span class="pln">js</span></code>. Therefore, output of the build script will reference files in the wrong location.</p>
+<p>To make the build script output files that reference the correct url <code><span class="str">/wp-content/</span><span class="pln">themes</span><span class="pun">/&lt;</span><span class="pln">theme</span><span class="pun">-</span><span class="pln">name</span><span class="pun">&gt;</span><span class="str">/js/</span><span class="pln">scripts</span><span class="pun">-</span><span class="pln">xxxx</span><span class="pun">.</span><span class="pln">js</span></code>, the build.xml file must be modified. Edit the two regular expressions near lines 599 (for js) and 699 (for css) to include the WordPress PHP that dynamically references the theme's folder (the line to add is indented): </p>
 <pre><code><span class="tag">&lt;replaceregexp</span><span class="pln"> </span><span class="atn">match</span><span class="pun">=</span><span class="atv">"&amp;lt;!-- scripts concatenated [\d\w\s\W]*?!-- <br />end ((scripts)|(concatenated and minified scripts))--&amp;gt;"</span><span class="pln"> <br /></span><span class="atn">replace</span><span class="pun">=</span><span class="atv">"&amp;lt;script src='<br />&nbsp; &nbsp; &amp;lt;?php bloginfo('template_url'); ?&amp;gt;/<br />${dir.js}/scripts-${build.number}.min.js\'&amp;gt;&amp;lt;/script&amp;gt;"</span><span class="pln"> </span><span class="atn">flags</span><span class="pun">=</span><span class="atv">"m"</span><span class="tag">&gt;</span><span class="pln"><br /></span></code></pre>
 <p>That's all.</p>
 <p class="dwn">
