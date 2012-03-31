@@ -15,7 +15,7 @@ Host your site on a server other than Apache? You're likely to find the correspo
 _coming soon_
 
 
-## Litte details
+## Little details
 
 * Replace the default `favicon.ico` and apple touch icons with your own. You might want to check out Hans Christian's handy [HTML5 Boilerplate Favicon PSD-Template](http://drublic.de/blog/html5-boilerplate-favicons-psd-template/)
 
