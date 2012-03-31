@@ -1,12 +1,10 @@
 # Script loading techniques
 
-Few years back when JavaScript was only used as functions, the best practice was to just combine all your JavaScript and load from an external source. These few years, JavaScript is often used as framework that create sites with heavy front-end scripting. To simply load everything once isn't a one fit for all solution anymore. This article talks about some basic script loading techniques and coupling technique.
-
-*Attribution
-“Even Faster Web Sites, by Steve Souders.
-Copyright 2009 Steve Souders, 978-0-596-52230-8.”*
+Initially when JavaScript was only used as functions, best practice was to combine all your JavaScript and load from an external source. In the last few years, JavaScript is often used as framework that creates sites with heavy front-end scripting. To simply load everything once is no longer a one size fits all solution. This article talks about some basic script loading and coupling techniques.
 
 [[http://lh3.ggpht.com/_Ivh-Q9a0IUw/TQ9kgpGRspI/AAAAAAAAAG0/7B_0xZKWib4/s576/chart.png]]
+
+*Attribution: “Even Faster Web Sites, by Steve Souders. Copyright 2009 Steve Souders, 978-0-596-52230-8.”*
 
 ##Script Loading
 Normally, most browsers download components in parallel, but that’s not the case for external scripts. When the browser starts downloading an external script, it won’t start any additional downloads until the script has been completely downloaded, parsed, and executed. 
