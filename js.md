@@ -4,9 +4,9 @@ Information about the default JavaScript included in the project.
 
 ## Plugins.js
 
-Plugins.js is meant to hold all of a sites plugin code. Instead of linking to many different files, we can improve performance by including plugin code directly in this one file.  There can and should be exceptions to this usage. An extremely large plugin only used on one rarely visited page, for example, might be better off in a separate download, only accessed on the target page. Most of the time, however, it’s safe to just paste in minified versions of all your plugins here for easy access.
+Plugins.js is meant to hold all of a site's plugin code. Instead of linking to many different files, we can improve performance by including plugin code directly in this one file.  There can and should be exceptions to this usage. An extremely large plugin only used on one rarely visited page, for example, might be better off in a separate download, only accessed on the target page. Most of the time, however, it’s safe to just paste in minified versions of all your plugins here for easy access.
 
-Here’s what an example file might looks like, including a small table of contents. This can serve as a handy guide for what plugins are in use, including URLs for documentation, rationale for use and the like.
+Here’s what an example file might look like, including a small table of contents. This can serve as a handy guide for what plugins are in use, including URLs for documentation, rationale for use and the like.
 
 ```javascript
 /* PLUGIN DIRECTORY
