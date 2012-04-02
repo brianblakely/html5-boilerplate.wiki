@@ -74,6 +74,8 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 ## HTML5 Boilerplate themes for WordPress
 
+* [[WP-Flex | https://github.com/grayghostvisuals/WP-Flex]]. WP-Flex is a blank, responsive Wordpress theme foundation that includes the HTML5-Boilerplate. So much goodness baked on top of H5BP it will make you jump for joy. Yay!
+
 * [[Annex Theme | https://github.com/asuh/Annex]]. Wordpress annexed HTML5 Boilerplate theme, featuring Twenty Eleven and Boilerplate themes.
 
 * [[Boilerplate Theme | http://wordpress.org/extend/themes/boilerplate]]. A merger of the HTML5 Boilerplate and the Starkers theme.
