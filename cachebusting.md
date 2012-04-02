@@ -25,12 +25,10 @@ This will route all requests to `/path/filename.20120101.ext` to `/path/filename
 
 ### Examples:
 
-```
-<script type="text/javascript" src="/js/myscript.20120305.js"></script>
-<script type="text/javascript" src="/js/jqueryplugin.45.js"></script>
-<link rel="stylesheet" href="css/somestyle.49559939932.css">
-<link rel="stylesheet" href="css/anotherstyle.2.css">
-```
+    <script type="text/javascript" src="/js/myscript.20120305.js"></script>
+    <script type="text/javascript" src="/js/jqueryplugin.45.js"></script>
+    <link rel="stylesheet" href="css/somestyle.49559939932.css">
+    <link rel="stylesheet" href="css/anotherstyle.2.css">
 
 ## Do I have to rename the resource on the filesystem as well?
 No. The whole purpose of this cachebusting method is that you can leave your JavaScript and CSS file names alone. All you have to do is add the timestamp number to the filename in your HTML source. The `.htaccess` directive will serve up the proper file.
@@ -38,9 +36,7 @@ No. The whole purpose of this cachebusting method is that you can leave your Jav
 ## What about `file?v=1231` ?
 Traditional cachebusting involved adding a query string to the end of your JavaScript or CSS filename whenever you updated it:
 
-```
-<script type="text/javascript" src="/js/all.js?v=12"></script>
-```
+    <script type="text/javascript" src="/js/all.js?v=12"></script>
 
 However, as [Steve Souders](http://stevesouders.com/) explains in [*Revving Filenames: don’t use querystring*](http://www.stevesouders.com/blog/2008/08/23/revving-filenames-dont-use-querystring/), the query string approach is not reliable for clients behind a Squid Proxy Server. The proxy server can be configured to work with this form of cachebusting, but its default configuration is unreliable for this method. 
 
