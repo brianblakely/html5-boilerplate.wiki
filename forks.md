@@ -38,6 +38,8 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[HTML5 Boilerplate ASP.NET Web Forms (Web Application) Visual Studio 2010 Template | http://h5bpwebapptemplate.codeplex.com/]]
 
+* [[SASS/SCSS Boilerplate | https://github.com/grayghostvisuals/html5-boilerplate/tree/h5bp-scss]]. WOW! just what I needed, an .SCSS version of the H5BP-Boilerplate. Feel free to fork this branch and make the sass/scss more sassy!
+
 * [[LESS Boilerplate | https://github.com/m6tt/less-boilerplate]]. A LESS version of HTML5 Boilerplate. Optimised for LESS CSS. Supports LESS compiling with build script.
 
 * [[MODX Boilerplate | https://github.com/smooth-graphics/modx-boilerplate]]. A HTML5 Boilerplate based template set with chunks and template code for MODX Evolution + Revolution.
