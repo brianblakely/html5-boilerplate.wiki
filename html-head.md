@@ -144,6 +144,14 @@ You can control the information that Facebook displays when users share your sit
 <meta property="og:image" content="">
 ```
 
+## Meta Tag for Google Webmasters Verification
+
+Get data about crawling, indexing and search traffic. Receive notifications about problems on your site. Sign in to Webmaster Tools and verify your website to Google and get access to [Webmaster Tools](https://www.google.com/webmasters/).   
+```
+<!-- Just change the XXXXXXXXXX with your Google Webmasters verification content -->
+<meta name="google-site-verification" content="XXXXXXXXXX">
+```
+
 ## URLs
 
 ### Canonical URL
