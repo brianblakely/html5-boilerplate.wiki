@@ -36,6 +36,8 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 
 * You can add `hyphen` to hyphenate your text, [read more here](http://drublic.de/blog/css3-auto-hyphenation-for-text-elements/)
 
+* [Enabling ligatures](http://blog.fontdeck.com/post/15777165734/opentype-1) with `font-variant-ligatures: common-ligatures` improves readability.
+
 ### CSS pre-processors
 
 _insert articles on getting started with pre-processors_
