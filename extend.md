@@ -91,4 +91,4 @@ _insert articles on getting started with pre-processors_
 
 ### Using a mobile-first approach
 
-Consider setting your base styles and mobile-friendly less-image-heavy styles first, and [use media queries to set the more intensive desktop friendly styles](https://github.com/h5bp/html5-boilerplate/issues/166). Our 2.0 release includes [respond.js](https://github.com/scottjehl/Respond) within the modernizr.js and enables all media-queries to work in IE6, 7 and 8.
+Consider setting your base styles and mobile-friendly, less-image-heavy styles first. [Use media queries to set the more intensive desktop friendly styles](https://github.com/h5bp/html5-boilerplate/issues/166). Our 2.0 release included [Respond.js](https://github.com/scottjehl/Respond) within the Modernizr.js to polyfill certain CSS3 Media Queries in IE6, 7 and 8.
