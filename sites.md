@@ -49,6 +49,7 @@
 * [[doe.vc|http://doe.vc/]] - An URL shortener for 5% blood donation&#39;s campaign
 * [[Donald Jenkins|http://donaldjenkins.com/]]
 * [[De Eerste Kamer|http://deeerstekamer.nl/]] - Dutch Local Business e-commerce website
+* [[Dwyane Wade|http://dwyanewade.com/]] - Official Website of NBA Champion Dwyane Wade.
 
 ### E
 
@@ -102,6 +103,8 @@
 * [[Keep a Child Alive|http://buylife.org]]
 * [[Keynote UX |http://keynoteux.com/]] - Wireframing product
 * [[Killersupport.me|http://killersupport.me]] - Just another awesome helpdesk
+* [[Kobe Bryant|http://kb24.com/]] - Official Website of NBA Champion Kobe Bryant.
+
 
 ### L
 
