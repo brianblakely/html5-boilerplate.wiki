@@ -13,7 +13,7 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 
 * Use [Microformats](http://microformats.org/wiki/Main_Page) (via [microdata](http://microformats.org/wiki/microdata)) for optimum search results [visibility](http://googlewebmastercentral.blogspot.com/2009/05/introducing-rich-snippets.html)
 
-* Read about [[HTML `head` options|html-head]] (also see http://gist.github.com/581868)
+* Read about [[HTML `head` options|html-head]] (also see <http://gist.github.com/581868>)
 
 * Use the [favicon PSD template](http://drublic.de/blog/html5-boilerplate-favicons-psd-template/) to generate all of the touch icons
 
