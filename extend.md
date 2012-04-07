@@ -36,7 +36,7 @@ Here is some useful advice for how you can make your project with HTML5 Boilerpl
 
 * You can add `hyphen` to hyphenate your text, [read more here](http://drublic.de/blog/css3-auto-hyphenation-for-text-elements/)
 
-* [Enabling ligatures](http://blog.fontdeck.com/post/15777165734/opentype-1) with `font-variant-ligatures: common-ligatures` improves readability.
+* [Enabling ligatures](http://blog.fontdeck.com/post/15777165734/opentype-1) with `font-variant-ligatures: common-ligatures` (must be vendor-prefixed) improves readability. This might cause characters to disappear while using custom fonts where ligatures are not available in Firefox. A [test-case is available on dabblet](http://dabblet.com/gist/2324057). Please read the [full discussion](https://github.com/h5bp/html5-boilerplate/issues/928).
 
 ### CSS pre-processors
 
