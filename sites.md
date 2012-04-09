@@ -38,7 +38,7 @@
 * [[Color Api|http://www.colorapi.com/]] - Get color swatches from Flickr searches
 * [[ConceptSpace|http://conceptspace.at/]] - Austrian event venue
 * [[Contemporary Landscape Artist|http://contemporarylandscapeartist.co.uk]] - Sue Heron, Artist
-* [[Creative Commons|creativecommons.org]]
+* [[Creative Commons|http://creativecommons.org/]]
 * [[CSS-Tricks|http://css-tricks.com]] - A web design community
 
 
@@ -194,7 +194,7 @@
 * [[Tradeshift|http://tradeshift.com/]]
 * [[Treehouse|http://teamtreehouse.com/]] - Formerly Think Vitamin Membership.
 * [[Turkish e-Government Gateway Portal|https://www.turkiye.gov.tr]] - e-Government Gateway and Service Portal of Turkey
-* [[Twist our Words | http://twist.channel4.com/]] - Innovative site by Channel4 splicing together clips of Celebs to create sentences
+* [[Twist our Words| http://twist.channel4.com/]] - Innovative site by Channel4 splicing together clips of celebs to create sentences
 * [[Twitter 2010: Year in Review|http://yearinreview.twitter.com/]]
 
 ### U
@@ -204,18 +204,18 @@
 
 ### V
 
-* [[VideoJS|http://videojs.com]] - A Free & Open Source HTML5 Video Player
+* [[VideoJS|http://videojs.com]] - Free and open source HTML5 video player
 
 ### W
 
 * [[W3Fools|http://w3fools.com]]
 * [[Waiter On The Way |http://www.waiterontheway.biz]] - Meal delivery service
-* [[Web Designer Wall|http://webdesignerwall.com]] - Design Trends and Tutorials
+* [[Web Designer Wall|http://webdesignerwall.com]] - Design trends and tutorials
 * [[WebKit Clock|http://onotakehiko.com/webkitclock/]] - World clock made entirely using modern web technologies
 * [[Well Crafted |http://www.wellcrafted.is]] - A simple portfolio for designers.
 * [[Who Dribbled? |http://www.whodribbled.com/]]
 
 ### Y
 
-* [[Yours Clothing|http://www.yoursclothing.co.uk/]] - Leading retailer of plus size women's clothingk
+* [[Yours Clothing|http://www.yoursclothing.co.uk/]] - Leading retailer of plus size women's clothing
 * [[Yves Larock|http://www.yveslarock.com/]] - website of international superstar DJ Yves Larock
