@@ -137,6 +137,7 @@
 * [[New York Color|http://www.newyorkcolor.com/]] - Drupal based multi-lingual site for COTY
 * [[Nike Skateboarding |http://www.nikeskateboarding.com/]]
 * [[Ninite|http://ninite.com]]
+* [[Nixon|http://nixon.com]]
 * [[nclud|http://nclud.com/]] - Creative web design agency
 * [[Nokia C7 Belgium|http://www.c7.nokia.be/contests]]
 * [[Nokia Discovery Zone|http://discoveryzone.be/]] - Explore and review Nokia phones (Belgium and Holland)
