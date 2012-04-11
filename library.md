@@ -29,6 +29,8 @@
 
 * Consider [not setting :hover states for touch devices](https://gist.github.com/1275792)
 
+* Be aware of [issues with disabled field display in IE <= 9](http://tjvantoll.com/2012/03/17/Styling-Disabled-Form-Fields/) (see [#1022](https://github.com/h5bp/html5-boilerplate/pull/1022)).
+
 ### Working with CSS Media Queries
 
 * [[Essential Considerations for Crafting Media Queries|http://zomigi.com/blog/essential-considerations-for-crafting-quality-media-queries/]]
