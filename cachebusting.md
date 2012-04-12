@@ -11,9 +11,7 @@ HTML5 Boilerplate comes with server configuration files: `.htaccess`, `web.confi
 Traditionally, if you use a far future Expires header you have to change the component's filename whenever the component changes.
 
 ## How to use cachebusting
-The H5BP `.htaccess` and `web.config` have built-in filename cache busting. To use it, uncomment the following lines:
-
-### In the `.htaccess` file:
+The H5BP `.htaccess` has built-in filename cache busting. To use it, uncomment the following lines in the `.htaccess` file:
 
 ```
 <IfModule mod_rewrite.c>
@@ -21,15 +19,6 @@ The H5BP `.htaccess` and `web.config` have built-in filename cache busting. To u
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^(.+)\.(\d+)\.(js|css|png|jpg|gif)$ $1.$3 [L]
 </IfModule>
-```
-
-### In the `web.config` file:
-
-```
-<rule name="Cachebusting">
-  <match url="^(.+)\.\d+(\.(js|css|png|jpg|gif)$)" />
-  <action type="Rewrite" url="{R:1}{R:2}" />
-</rule>
 ```
 
 This will route all requests to `/path/filename.20120101.ext` to `/path/filename.ext`. To use this, just add a time-stamp number (or your own numbered versioning system) into your resource filenames in your HTML source whenever you update those resources. 
