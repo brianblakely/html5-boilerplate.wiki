@@ -16,7 +16,7 @@ var _gaq = [['_setAccount', 'UA-XXXXX-X'], ['_trackPageview'], ['_setAllowAnchor
 
 ## Anonymize IP Addresses
 
-In some countries, no personal data may be transferred outside jurisdictions that have have not similarly strict laws (ie. from Germany to outside the EU). Thus a webmaster using the google analytics script may have to ensure that no personal (trackable) data is transferred to the US.  You can do that with [the `_gat.anonymizeIp` option](http://code.google.com/apis/analytics/docs/gaJS/gaJSApi_gat.html#_gat._anonymizeIp).  In use it looks like this:
+In some countries, no personal data may be transferred outside jurisdictions that do not have similarly strict laws (i.e. from Germany to outside the EU). Thus a webmaster using the Google Analytics script may have to ensure that no personal (trackable) data is transferred to the US.  You can do that with [the `_gat.anonymizeIp` option](http://code.google.com/apis/analytics/docs/gaJS/gaJSApi_gat.html#_gat._anonymizeIp).  In use it looks like this:
 
 ```js
 var _gaq = [['_setAccount', 'UA-XXXXX-X'], ['_gat._anonymizeIp'], ['_trackPageview']];
@@ -24,7 +24,7 @@ var _gaq = [['_setAccount', 'UA-XXXXX-X'], ['_gat._anonymizeIp'], ['_trackPagevi
 
 ## Track jQuery AJAX Requests in Google Analytics
 
-An article by @JangoSteve explains how to [track jQuery AJAX Requests in Google Analytics](http://www.alfajango.com/blog/track-jquery-ajax-requests-in-google-analytics/).
+An article by @JangoSteve explains how to [track jQuery AJAX requests in Google Analytics](http://www.alfajango.com/blog/track-jquery-ajax-requests-in-google-analytics/).
 
 All you need is to add to the `js/plugins.js`:
 
@@ -41,7 +41,7 @@ if (typeof _gaq !== "undefined" && _gaq !== null) {
 ```
 
 
-## Track javascript errors in Google Analytics
+## Track JavaScript errors in Google Analytics
 
 All you need is to add where `_gaq` defined:
 
