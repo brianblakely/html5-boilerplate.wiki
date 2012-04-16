@@ -28,7 +28,7 @@ If that's the case, please [submit an issue](https://github.com/h5bp/html5-boile
 Yes. You can use [[Initializr|http://initializr.com]] or this [[shell script|https://gist.github.com/1422879]] to help automate the process. Or read about how to manually [[integrate Twitter Bootstrap with HTML5 Boilerplate|http://www.quora.com/Is-Bootstrap-a-complement-OR-an-alternative-to-HTML5-Boilerplate-or-viceversa/answer/Nicolas-Gallagher]].
 
 
-## Can I ddddintegrate [[960.gs|http://960.gs/]] with HTML5 Boilerplate?
+## Can I integrate [[960.gs|http://960.gs/]] with HTML5 Boilerplate?
 
 Yes.
 
