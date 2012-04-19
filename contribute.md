@@ -20,6 +20,8 @@ Please try to be as detailed as possible in your report too. What is your enviro
 
 Taking the time to create bug reports is great; submitting patches or new features for review is even better!
 
+First, head over to the Issues tab. Check for any open or closed issues relevant to what you're interested in working on. If your contribution involves a significant amount of work or substantial changes to any part of the project, please open an issue first to check that the work is wanted or matches the goals of the project. For more details, please read: [How to properly contribute to open source projects on GitHub](http://gun.io/blog/how-to-github-fork-branch-and-pull-request/). 
+
 The best way to get your work merged into the project:
 
 1. Fork the project.
@@ -29,8 +31,6 @@ The best way to get your work merged into the project:
 5. Commit your changes in logical chunks. Please write [good commit messages](https://github.com/torvalds/subsurface/blob/master/README#L161).
 6. Push the branch up ( `git push origin my_feature` ).
 7. [Open a Pull Request](http://help.github.com/send-pull-requests/) with a clear title and description.
-
-You might also want to read this helpful guide on [how to properly contribute to open source projects on GitHub](http://gun.io/blog/how-to-github-fork-branch-and-pull-request/).
 
 ### HTML coding conventions
 
