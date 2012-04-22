@@ -1,11 +1,11 @@
 # Contribute to HTML5 Boilerplate
 
-♥ H5BP and want to get involved? Thanks! There are plenty of ways you can help!
+♥ HTML5 Boilerpalte and want to get involved? Thanks! There are plenty of ways you can help!
 
 
 ## Reporting issues
 
-If you come across an issue with the HTML5 Boilerplate code, we'd really appreciate you taking the time to report it. Please read these guidelines before you submit an issue to the [H5BP issue tracker](http://github.com/h5bp/html5-boilerplate/issues).
+If you come across an issue with the HTML5 Boilerplate code, we'd really appreciate you taking the time to report it. Please read these guidelines before you submit an issue to the [HTML5 Boilerplate issue tracker](http://github.com/h5bp/html5-boilerplate/issues).
 
 * **Check that the issue has not already been reported.** Please use the GitHub issue search to check if someone has already reported the issue. If the issue already exists and you have something to add, please reply to the existing issue.
 
