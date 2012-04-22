@@ -10,6 +10,8 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Codeigniter Boilerplate | http://ariok.github.com/codeigniter-boilerplate]]. Codeigniter Boilerplate helps Codeigniter developers to start a new project in just a few minutes thanks to a simple template based on HTML5 Boilerplate.
 
+* [[Codeigniter Boilerplate + bootstrap | https://github.com/vesparny/codeigniter-html5boilerplate-twitter-bootstrap]]. Skeleton codeigniter application based on h5bp and twitter bootstrap .
+
 * [[Compass HTML5 Boilerplate | http://github.com/sporkd/compass-html5-boilerplate ]]. Compass extension based on HTML5 Boilerplate.
 
 * [[Django HTML5Boilerplate |https://github.com/HowlingEverett/django-html5boilerplate]]. HTML5 Boilerplate set up for Django with templates and media folders.
