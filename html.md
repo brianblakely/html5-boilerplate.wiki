@@ -77,7 +77,7 @@ There are a few different options that you can use with this meta tag. You can f
 
 ### Favicons and Touch Icons
 
-The shortcut icons should be put in the root directory of your site. The H5BP comes with a default set of icons that you can use as a baseline to create yours. 
+The shortcut icons should be put in the root directory of your site. The HTML5 Boilerplate comes with a default set of icons that you can use as a baseline to create yours. 
 
 If your site is in a sub-directory, make sure you add the `link` tags too so that the favicons can render as we noted in an [earlier version of this document](https://github.com/h5bp/html5-boilerplate/wiki/The-markup/5ab89f343a95483b068b22d8bbabaaffa3ad30fd). 
 
@@ -91,7 +91,7 @@ The CSS link is fairly straight-forward though it is worth mentioning that `medi
 
 (Wondering why the [HTML5 Shiv](https://code.google.com/p/html5shiv/) project, which uses JavaScript to fix the issues IE and others have with rendering HTML5, hasn’t been included in the boilerplate? The HTML5 Shiv is actually incorporated into Modernizr.)
 
-H5BP 2.0 uses a custom build of Modernizr which also includes Yepnope script loading framework and Respond, a media query polyfill. 
+HTML5 Boilerplate 2.0 uses a custom build of Modernizr which also includes Yepnope script loading framework and Respond, a media query polyfill. 
 
 #### Respond
 
@@ -104,7 +104,7 @@ If you provided a basic style first and provided detailed styling rules based on
 
 [yepnope](http://yepnopejs.com/) is an asynchronous conditional resource loader that's super-fast, and allows you to load only the scripts that your users need. 
 
-In H5BP 2.0, Yepnope is also used to load Google Analytics snippet asynchronously.
+In HTML5 Boilerplate 2.0, Yepnope is also used to load Google Analytics snippet asynchronously.
 
 If you do not wish to use this custom build of modernizr, make sure you also change the Google Analytics snippet to not be loaded via the Yepnope resource loader (see section on Google Analytics below). 
 
@@ -141,7 +141,7 @@ The following line provides the page with a fallback should the CDN version of t
 
 Finally, we get the latest version of the Google Analytics tracking code. This latest version includes a few new handy tricks from an analytics perspective, and also loads faster than the previous version. Google recommends that this script be placed at the top of the page. Factors to consider: if you place this script at the top of the page, you’ll be able to count users who don’t fully load the page, and you’ll incur the max number of simultaneous connections of the browser.
 
-H5BP 2.0 uses Yepnope to load the analytics script asynchronously. As mentioned earlier, if you intend to use
+HTML5 Boilerplate 2.0 uses Yepnope to load the analytics script asynchronously. As mentioned earlier, if you intend to use
 without Modernizr's custom build, read [Optimizing the asynchronous Google Analytics snippet](http://mathiasbynens.be/notes/async-analytics-snippet) and [Tracking Site Activity - Google Analytics](http://code.google.com/apis/analytics/docs/tracking/asyncTracking.html). 
 
 ### Google Chrome Frame
