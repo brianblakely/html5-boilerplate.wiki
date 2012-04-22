@@ -45,7 +45,7 @@ _insert articles on getting started with pre-processors_
 
 ## JS
 
-* Use a script loader like [yepnope.js](http://github.com/SlexAxton/yepnope.js) in combo with your [HTML5 polyfills](http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills) to bring the future to all browsers. `yepnope.js` is already part of Modernizr (included in H5BP by default). So you can use it right away.
+* Use a script loader like [yepnope.js](http://github.com/SlexAxton/yepnope.js) in combo with your [HTML5 polyfills](http://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills) to bring the future to all browsers. `yepnope.js` is already part of Modernizr (included in HTML5 Boilerplate by default). So you can use it right away.
 
 * [Tell your users to Enable JavaScript](https://github.com/h5bp/html5-boilerplate/issues/115/#issuecomment-439219) (maybe with a link to [enable-javascript.com](http://enable-javascript.com/))
 
