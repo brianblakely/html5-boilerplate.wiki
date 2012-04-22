@@ -38,7 +38,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[HTML5 Boilerplate ASP.NET Web Forms (Web Application) Visual Studio 2010 Template | http://h5bpwebapptemplate.codeplex.com/]]
 
-* [[SASS/SCSS Boilerplate | https://github.com/grayghostvisuals/html5-boilerplate/tree/h5bp-scss]]. WOW! just what I needed, an .SCSS version of the H5BP-Boilerplate. Feel free to fork this branch and make the sass/scss more sassy!
+* [[SASS/SCSS Boilerplate | https://github.com/grayghostvisuals/html5-boilerplate/tree/h5bp-scss]]. A SCSS version of the HTML5 Boilerplate. Feel free to fork this branch and make the sass/scss more sassy!
 
 * [[LESS Boilerplate | https://github.com/m6tt/less-boilerplate]]. A LESS version of HTML5 Boilerplate. Optimised for LESS CSS. Supports LESS compiling with build script.
 
@@ -50,7 +50,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Node Express Boilerplate | https://github.com/mape/node-express-boilerplate]] : Joins HTML5 Boilerplate with Node.js, Expressjs, and Socket.io and more.
 
-* [[PyroCMS theme | https://github.com/wturrell/pyrocms-h5bp-theme]].  Empty page template with standard JS/CSS libraries - more sophisticated H5BP-based themes available in PyroCMS store.
+* [[PyroCMS theme | https://github.com/wturrell/pyrocms-h5bp-theme]].  Empty page template with standard JS/CSS libraries - more sophisticated "HTML5 Boilerplate"-based themes available in PyroCMS store.
 
 * [[Rails 3 HTML5 Boilerplate | https://github.com/Xac/Rails-3-HTML5-Boilerplate]]. Rails 3 implementation of HTML5 Boilerplate.
 
@@ -74,7 +74,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 ## HTML5 Boilerplate themes for WordPress
 
-* [[WP-Flex | https://github.com/grayghostvisuals/WP-Flex]]. WP-Flex is a blank, responsive Wordpress theme foundation that includes the HTML5-Boilerplate. So much goodness baked on top of H5BP it will make you jump for joy. Yay!
+* [[WP-Flex | https://github.com/grayghostvisuals/WP-Flex]]. WP-Flex is a blank, responsive Wordpress theme foundation that includes the HTML5-Boilerplate. So much goodness baked on top of HTML5 Boilerplate it will make you jump for joy. Yay!
 
 * [[Annex Theme | https://github.com/asuh/Annex]]. Wordpress annexed HTML5 Boilerplate theme, featuring Twenty Eleven and Boilerplate themes.
 
@@ -90,14 +90,14 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[HTML5 Boilerplate Wordpress Theme | https://github.com/jayroh/html5_boilerplate_wordpress]]. Theme built with Compass and the Susy Grid Framework.
 
-* [[Roots Theme | http://www.rootstheme.com/]]. Starting theme based on HTML5 Boilerplate and Bootstrap from Twitter, [regularly updated](https://github.com/retlehs/roots/) with H5BP changes.
+* [[Roots Theme | http://www.rootstheme.com/]]. Starting theme based on HTML5 Boilerplate and Bootstrap from Twitter, [regularly updated](https://github.com/retlehs/roots/) with HTML5 Boilerplate changes.
 
 * [[Thematic HTML5Boilerplate Theme | http://github.com/sams/Thematic-html5boilerplate]]. A Thematic theme for Wordpress using the goodness of HTML5 Boilerplate.
 
 
 ## HTML5 Boilerplate Frameworks
 
-* [[Silverstripe HTML5 Boilerplate Theme | https://github.com/alex-zige/h5bp-silverstripe]] Theme based on 'blackcandy' and inherited all h5bp default features.  
+* [[Silverstripe HTML5 Boilerplate Theme | https://github.com/alex-zige/h5bp-silverstripe]] Theme based on 'blackcandy' and inherited all HTML5 Boilerplate default features.  
 
 * [[Concrete5 HTML5 Boilerplate Starter Theme | http://www.concrete5.org/marketplace/themes/theme-blank-html5-boilerplate/]]
 
