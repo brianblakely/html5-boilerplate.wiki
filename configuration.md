@@ -2,7 +2,7 @@
 
 ## Initializr custom configuration
 
-If you're looking to automatically configure H5BP to suit your preferences, Jonathan Verrecchia's [Initializr](http://www.initializr.com/) provides a number of advanced custom configurations.
+If you're looking to automatically configure HTML5 Boilerplate to suit your preferences, Jonathan Verrecchia's [Initializr](http://www.initializr.com/) provides a number of advanced custom configurations.
 
 
 ## Server-side configuration
