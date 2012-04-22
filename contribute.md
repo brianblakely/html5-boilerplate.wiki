@@ -1,6 +1,6 @@
 # Contribute to HTML5 Boilerplate
 
-♥ HTML5 Boilerpalte and want to get involved? Thanks! There are plenty of ways you can help!
+♥ HTML5 Boilerplate and want to get involved? Thanks! There are plenty of ways you can help!
 
 
 ## Reporting issues
