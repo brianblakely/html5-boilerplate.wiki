@@ -231,7 +231,7 @@ Add the `.hidden` class to any elements that you want to hide from all presentat
 
 ### .visuallyhidden {}
 
-Add the `.visuallyhidden` class to hide text from browsers but make it available for screen readers. You can use this to hide text that is specific to screen readers but that other users should not see. [[About invisible content|http://www.webaim.org/techniques/css/invisiblecontent/]], [[Hiding content for accessibility|http://snook.ca/archives/html_and_css/hiding-content-for-accessibility]], [[H5BP issue/research|https://github.com/h5bp/html5-boilerplate/issues/194/]]
+Add the `.visuallyhidden` class to hide text from browsers but make it available for screen readers. You can use this to hide text that is specific to screen readers but that other users should not see. [[About invisible content|http://www.webaim.org/techniques/css/invisiblecontent/]], [[Hiding content for accessibility|http://snook.ca/archives/html_and_css/hiding-content-for-accessibility]], [[HTML5 Boilerplate issue/research|https://github.com/h5bp/html5-boilerplate/issues/194/]]
 
 * `border: 0` :
 * `clip: rect(0 0 0 0)` : 
@@ -252,7 +252,7 @@ If you need the layout to not shift when you show/hide an element, this would be
 
 ### clearfix {}
 
-Adding `.clearfix` to an element will ensure that it always fully contains its floated children. There have been many variants of the clearfix hack over the years, and there are other hacks that can also help you to contain floated children, but the H5BP currently provides this [[micro clearfix|http://nicolasgallagher.com/micro-clearfix-hack/]] helper class.
+Adding `.clearfix` to an element will ensure that it always fully contains its floated children. There have been many variants of the clearfix hack over the years, and there are other hacks that can also help you to contain floated children, but the HTML5 Boilerplate currently provides this [[micro clearfix|http://nicolasgallagher.com/micro-clearfix-hack/]] helper class.
 
 * `.clearfix:before, .clearfix:after { content: ""; display: table; }` : This rule is understood by all browsers except for IE6/7. It generates a pseudo-element before and after the content of the element that contains floats. Setting `display: table` creates an anonymous `table-cell` and a new block formatting context. This acts to prevent top-margin collapse and improve the consistency between modern browsers and IE6/7.
 * `.clearfix:after { clear: both; }` : Makes the `:after` pseudo-element clear the floated children of this element, thereby making the element expand to contain the floats.
