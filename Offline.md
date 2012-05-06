@@ -28,9 +28,3 @@ To enable appcache on a web page, all you need to do is reference a manifest fil
   …
 </html>
 ```
-
-However, H5BP's [[Build script]] can automate this for you. :)
-
-## Automated Offline Support via the Build Script
-
-To enable the appcache, just uncomment the `file.manifest` line in the `project.properties` file. It'll create a manifest.appcache file and wire it all up.
