@@ -233,14 +233,18 @@ Add the `.hidden` class to any elements that you want to hide from all presentat
 
 Add the `.visuallyhidden` class to hide text from browsers but make it available for screen readers. You can use this to hide text that is specific to screen readers but that other users should not see. [[About invisible content|http://www.webaim.org/techniques/css/invisiblecontent/]], [[Hiding content for accessibility|http://snook.ca/archives/html_and_css/hiding-content-for-accessibility]], [[HTML5 Boilerplate issue/research|https://github.com/h5bp/html5-boilerplate/issues/194/]]
 
-* `border: 0` :
-* `clip: rect(0 0 0 0)` : 
-* `height: 1px` : 
-* `margin: -1px` : 
-* `overflow: hidden` : Prevent any content overflow
-* `padding: 0` : 
-* `position: absolute` : Remove from the flow of the document
-* `width: 1px` :
+```css
+.visuallyhidden {
+	border: 0;
+	clip: rect(0 0 0 0); 
+	height: 1px; 
+	margin: -1px; 
+	overflow: hidden; /* Prevent any content overflow */
+	padding: 0; 
+	position: absolute; /* Remove from the flow of the document */
+	width: 1px;
+}
+```
 
 ### .invisible {}
 
