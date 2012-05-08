@@ -38,6 +38,6 @@ Traditional cachebusting involved adding a query string to the end of your JavaS
 
     <script type="text/javascript" src="/js/all.js?v=12"></script>
 
-However, as [Steve Souders](http://stevesouders.com/) explains in [*Revving Filenames: don’t use querystring*](http://www.stevesouders.com/blog/2008/08/23/revving-filenames-dont-use-querystring/), the query string approach is not reliable for clients behind a Squid Proxy Server. The proxy server can be configured to work with this form of cachebusting, but its default configuration is unreliable for this method. 
+However, as [Steve Souders](http://stevesouders.com/) explains in [*Revving Filenames: don’t use querystring*](http://www.stevesouders.com/blog/2008/08/23/revving-filenames-dont-use-querystring/), the query string approach is not reliable for clients behind a Squid Proxy Server. The proxy server can be configured to work with this form of cachebusting, but its default configuration is unreliable for this method. Since Squid Proxy version 2.7 (released May 31 2008) the change is no longer necessary as described in [*Squid Wiki: Caching Dynamic Content*](http://wiki.squid-cache.org/ConfigExamples/DynamicContent).
 
 Bottom line: Query string cachebusting is not guaranteed to work for all your visitors.
