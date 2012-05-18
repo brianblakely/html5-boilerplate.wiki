@@ -216,6 +216,7 @@
 * [[WebKit Clock|http://onotakehiko.com/webkitclock/]] - World clock made entirely using modern web technologies
 * [[Well Crafted |http://www.wellcrafted.is]] - A simple portfolio for designers.
 * [[Who Dribbled? |http://www.whodribbled.com/]]
+* [[WordAddict|http://wordaddict.fr]] - A web-based lexicon for language learners
 
 ### Y
 
