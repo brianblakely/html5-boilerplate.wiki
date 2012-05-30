@@ -1,4 +1,4 @@
-# HTML5 Boilerplate Documentation
+# HTML5 Boilerplate Documentation:
 
 This wiki guides you through all the features included in the HTML5 Boilerplate repository code. It also provides: further information for people looking to extend and customize the boilerplate; examples of sites and projects that use HTML5 Boilerplate; and links to articles on more advanced web development techniques.
 
