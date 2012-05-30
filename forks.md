@@ -44,7 +44,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[LESS Boilerplate | https://github.com/m6tt/less-boilerplate]]. A LESS version of HTML5 Boilerplate. Optimised for LESS CSS. Supports LESS compiling with build script.
 
-* [[MODX Boilerplate | https://github.com/smooth-graphics/modx-boilerplate]]. A HTML5 Boilerplate based template set with chunks and template code for MODX Evolution + Revolution.
+* [[MODX Boilerplate | https://github.com/anselmh/modx-boilerplate]]. A HTML5 Boilerplate based template set with chunks and template code for MODX Evolution + Revolution.
 
 * [[MotherEffin HTML5 Site | https://bitbucket.org/jacob4u2/mothereffin-html5-site]] : ASP.NET MVC 3 site template available as a [[Visual Studio Extension|http://visualstudiogallery.msdn.microsoft.com/2b462e2e-5215-4d07-a4de-4c31c432c12b]] with OpenID.
 
