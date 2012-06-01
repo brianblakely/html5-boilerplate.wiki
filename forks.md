@@ -48,6 +48,8 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[MotherEffin HTML5 Site | https://bitbucket.org/jacob4u2/mothereffin-html5-site]] : ASP.NET MVC 3 site template available as a [[Visual Studio Extension|http://visualstudiogallery.msdn.microsoft.com/2b462e2e-5215-4d07-a4de-4c31c432c12b]] with OpenID.
 
+* [[Nanoc HTML5 Boilerplate | https://github.com/jingoro/nanoc-html5boilerplate]]. A Nanoc skeleton project with HTML5 Boilerplate, Haml, Sass, Compass and more.
+
 * [[Node Boilerplate | https://github.com/robrighter/node-boilerplate]] : Joins HTML5 Boilerplate with Node.js, Expressjs, and Socket.io.
 
 * [[Node Express Boilerplate | https://github.com/mape/node-express-boilerplate]] : Joins HTML5 Boilerplate with Node.js, Expressjs, and Socket.io and more.
@@ -118,5 +120,3 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 * [[Magento HTML5 Boilerplate Theme including CSS3PIE | https://github.com/zeljkoprsa/Magento-Boilerplate]]
 
 * [[HTML5 Boilerplate extension for TYPO3 | http://typo3.org/extensions/repository/view/html5boilerplate/current/]]
-
-* [[Nanoc HTML5 Boilerplate with Haml/Sass/Compass | https://github.com/jingoro/nanoc-html5boilerplate]]
