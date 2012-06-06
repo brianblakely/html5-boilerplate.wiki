@@ -12,7 +12,7 @@ This will provide you with the latest stable release. It can be downloaded in tw
 
 _N.B. You can also get zip file downloads of [[tagged releases|https://github.com/h5bp/html5-boilerplate/tags]] directly from GitHub_
 
-### 2. Advanced customization via [[Initializr|http://www.initializr.com/advanced]]
+### 2. Advanced customization via [[Initializr|http://www.initializr.com]]
 
 The Initializr project lets you pick and choose precisely what parts of HTML5 Boilerplate you'd like to include in your download.
 
