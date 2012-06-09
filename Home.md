@@ -29,7 +29,7 @@ This wiki guides you through all the features included in the HTML5 Boilerplate 
 * [[.htaccess|htaccess]] - The Apache web server config ([[other server config files|https://github.com/h5bp/server-configs]]).
 
 
-## Build scripts!!!
+## Build scripts
 
 HTML5 Boilerplate has separate build script projects to help improve the performance of your site/app in a production environment. 
 
