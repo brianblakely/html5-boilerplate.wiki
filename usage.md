@@ -5,7 +5,7 @@ Once you have [[cloned or downloaded|install]] HTML5 Boilerplate, creating a sit
 1. Set up the basic structure of the site.
 2. Add some content, style, and functionality.
 3. Run your site locally to see how it looks.
-4. (Run the build script to optimise your site).
+4. (Optionally run a build script to automate the optimization of your site - e.g. [ant build script](https://github.com/h5bp/ant-build-script) or [node build script](https://github.com/h5bp/node-build-script)).
 5. Deploy your site.
 
 ## Basic structure
@@ -13,11 +13,9 @@ Once you have [[cloned or downloaded|install]] HTML5 Boilerplate, creating a sit
 A basic HTML5 Boilerplate site usually looks something like this:
 
 ```
-|-- build
 |-- css
 |-- img
 |-- js
-|-- publish
 `-- .htaccess
 `-- humans.txt
 `-- robots.txt
@@ -52,14 +50,6 @@ The directory should contain all your project's CSS files. By default, the proje
 ### js
 
 This directory should contain all your project's JS files. Libraries, plugins, and custom code can all be included here. The `plugins.js` file is a useful place to add any plugins that you need, and `scripts.js` is meant to contain your site/app-specific JS code.
-
-### build
-
-By default, the project includes a powerful [[Build script|build-script]] to automate various tasks and improve the performance of your website in a production environment.
-
-### publish
-
-If you use the build script, it will create a `publish` directory with optimized versions of all of your site's files. The contents of this file is what should be served to a production server.
 
 
 ## Community guides to HTML5 Boilerplate
