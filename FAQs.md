@@ -106,7 +106,7 @@ Some of your users might have installed the Skype browser extension, which detec
 
 Nope. So far there have been no critical bugs within our code that we've fixed from version to version. There are some nice changes that reduce your stress, but updating your HTML or CSS to the new versions is probably more effort than it's worth. 
 
-However, the `.htaccess` and Build Script you probably didn't edit and therefore can be dropped into your existing sites without much trouble. So feel free to update those, and also update your Modernizr and jQuery versions to the latest versions they have. But remember to thoroughly test following any changes you make.
+However, the `.htaccess` you probably didn't edit and therefore can be dropped into your existing sites without much trouble. So feel free to update those, and also update your Modernizr and jQuery versions to the latest versions they have. But remember to thoroughly test following any changes you make.
 
 
 **Has your question not been answered here? Please ask it in on [StackOverflow](http://stackoverflow.com/questions/tagged/html5boilerplate).**
