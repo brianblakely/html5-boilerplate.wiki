@@ -12,7 +12,7 @@ Host your site on a server other than Apache? You're likely to find the correspo
 
 ## Twitter Bootstrap integration
 
-_coming soon_
+Create a custom build using [Initializr](http://www.initializr.com/)
 
 
 ## Little details
