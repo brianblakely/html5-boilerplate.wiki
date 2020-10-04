@@ -20,7 +20,7 @@ A series of `if` statements detecting the IE browser version and applying the re
 
     .this_element { float:right; margin-top: 10px; *margin-top: 5px; }
 
-Hacks like these are commonly used to overcome bugs in the IE6/7 rendering engines. If you are using conditional classnames on the `html` element, you could write your CSS like this:
+Hacks like these are commonly used to overcome bugs in the IE6/7 rendering engines. If you are using conditional classnames on the `html` element, you can write your CSS like this:
 
     .this_element { float:right; margin-top: 10px; }
     .ie6 .this_element { margin-top: 5px; }
@@ -50,7 +50,7 @@ The charset should also come before the `<title>` tag, due to [[potential XSS ve
 The meta tag for compatibility mode [needs to be before all elements except title and meta](http://h5bp.com/f "Defining Document Compatibility - MSDN"). And that same meta tag can only be invoked for Google Chrome Frame if it is within the [[first 1024 bytes |http://code.google.com/p/chromium/issues/detail?id=23003]].
 
 
-### Make sure the latest version of IE is used
+### Make sure the that the latest version of IE is used
 
 Versions 8 and 9 of Internet Explorer contain multiple rendering engines. So even if a site visitor is using IE8 or IE9, it’s possible that they're not using the latest rendering engine their browser contains. To fix this, use:
 
@@ -97,7 +97,7 @@ HTML5 Boilerplate 2.0 uses a custom build of Modernizr which also includes Yepno
 
 [Respond](https://github.com/scottjehl/Respond) is a media query polyfill that allows IE6, 7, 8 and other browsers that do not support media queries to render @media rules you specify in your CSS using JavaScript. 
 
-If you provided a basic style first and provided detailed styling rules based on the device widths to target mobile and desktop browsers, it would mean desktop browsers that do not support media queries would not get those styles (basically IE6, 7, and 8). But with Respond, all of these browsers can render the styles you specify in media queries which means you can continue to do _Mobile First_ designs that work in all desktop browsers. 
+If you provided a basic style first and provided detailed styling rules based on the device widths to target mobile and desktop browsers, it would mean desktop browsers that do not support media queries would not get those styles (basically IE6, 7, and 8). But with Respond, all of these browsers can render the styles you specify in media queries which means you can continue to do _Mobile First_ designs that would work in all desktop browsers. 
 
 
 #### Yepnope
